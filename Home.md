@@ -9,40 +9,40 @@ Whirligig World is a planet pack mod for Kerbal Space Program which replaces the
 
 ***Kaywell***
 * **Shol**
-* 2 Wolda
+* *2 Wolda*
 * **Tyepolbynar**
-  * Jifgif
-  * Imterril
+  * *Jifgif*
+  * **Imterril**
   * Tannor
   * Etrograd
-  * Aerious
-* 1 Wers
-  * 1 Vizea
+  * *Aerious*
+* *1 Wers*
+  * *1 Vize*a
 * **Mesbin System**
   * **Mesbin**
-    * Statmun
-    * Thresomin
+    * *Statmun*
+    * *Thresomin*
     * Graymun
     * **Kerbmun**
-    * Troymin
+    * *Troymin*
   * **Derbin**
     * Derminmus
 * **Valyr**
-  * Denna
-  * Plaph
+  * *Denna*
+  * *Plaph*
   * **Oshan**
   * Manonam
-    * Didd
+    * *Didd*
 * **Egad**
-  * Yeerbor
-* 3 Rik
+  * *Yeerbor*
+* *3 Rik*
 * **Reander**
   * **Lito**
   * Yalthe
   * Yokane
   * Dakkonme
   * Totooa
-  * Mally
+  * *Mally*
   * Yawer
 * ***Gememma***
   * Ammenon
@@ -57,4 +57,4 @@ Whirligig World is a planet pack mod for Kerbal Space Program which replaces the
     * Jancy
     * Tatian
   * Pragnik
-* 1P/Fophie
+* *1P/Fophie*
