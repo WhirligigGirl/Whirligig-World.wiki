@@ -1,0 +1,60 @@
+# Welcome to the Whirligig World Database. 
+This wiki contains technical information, worldbuilding lore, behind-the-scenes design notes, and in-game information about the planets and worlds of Whirligig World.
+
+![Whirligig World (Where we're going, we won't want wings)](https://i.imgur.com/xX4qSTM.png)
+
+Whirligig World is a planet pack mod for Kerbal Space Program which replaces the stock solar system and introduces a new one, all accessible from the surface of an airless absurd pancake planet. 48 celestial bodies in total as of v0.8.0 make up the Kaywell/Gememma binary system. There are two stars, fourteen planets, seventeen major moons, and fifteen minor planets.
+
+# Celestial Bodies:
+
+***Kaywell***
+* **Shol**
+* 2 Wolda
+* **Tyepolbynar**
+  * Jifgif
+  * Imterril
+  * Tannor
+  * Etrograd
+  * Aerious
+* 1 Wers
+  * 1 Vizea
+* **Mesbin System**
+  * **Mesbin**
+    * Statmun
+    * Thresomin
+    * Graymun
+    * **Kerbmun**
+    * Troymin
+  * **Derbin**
+    * Derminmus
+* **Valyr**
+  * Denna
+  * Plaph
+  * **Oshan**
+  * Manonam
+    * Didd
+* **Egad**
+  * Yeerbor
+* 3 Rik
+* **Reander**
+  * **Lito**
+  * Yalthe
+  * Yokane
+  * Dakkonme
+  * Totooa
+  * Mally
+  * Yawer
+* ***Gememma***
+  * Ammenon
+  * **Lowel**
+    * **Ollym**
+  * **Gannovar**
+  * **Mandrake/Rutherford System**
+    * **Mandrake**
+    * **Rutherford**
+    * Lozon
+    * Beagrid
+    * Jancy
+    * Tatian
+  * Pragnik
+* 1P/Fophie
