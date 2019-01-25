@@ -2,11 +2,11 @@ Whirligig World contains a patch for [Kronometer](https://github.com/StollD/Kron
 
 The sidereal rotation period of Mesbin, the **Day**, is equal to 1701 Earth Seconds.
 
-There are 14 Days in a Fortnight. Each Fortnight is equal to approximately 6 hours and 37 minutes, close to a Kerbin-Day.
+There are 14 Days in a **Fortnight**. Each Fortnight is equal to approximately 6 hours and 37 minutes, close to a Kerbin-Day.
 
-There are 141 Fortnights in a Quarter, which is equal to a Quarter of an Orbit.
+There are 141 Fortnights in a **Quarter**, which is equal to one fourth of an Orbit.
 
-There are 563.8948 Fortnights in a sidereal orbital period, an Orbit. An Orbit lasts approximately 155 Earth days.
+There are 563.8948 Fortnights in a sidereal orbital period, an **Orbit**. An Orbit lasts approximately 155 Earth days.
 
 Because the motions of the heavens have such a minor impact on the lives of Kerbals living inside Mesbin, there is no fuss with leap years. The missing 5.9 hours are simply ignored and the fourth quarter is slightly shorter than the other quarters.
 
