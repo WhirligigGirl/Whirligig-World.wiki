@@ -17,9 +17,15 @@ A "Day" functions like an hour to the Mesbinite Kerbal. As such, the clock is se
 To recap:
 
 1.063125 Mesbin-Seconds per Earth-Second.
+
 40 Mesbin-Seconds per Moment.
+
 40 Moments per Day
+
 14 Days per Fortnight
+
 141 Fortnights per Quarter
+
 4 Quarters per Orbit (minus some change)
+
 or 563.8948 Fortnights per Orbit.
