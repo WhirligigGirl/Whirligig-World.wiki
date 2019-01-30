@@ -24,8 +24,10 @@ To recap:
 
 14 Days per Fortnight
 
-141 Fortnights per Quarter
+141 Fortnights per Quarter.
 
 4 Quarters per Orbit (minus some change)
 
 or 563.8948 Fortnights per Orbit.
+
+Quarters are not displayed in-game, but they are used to track the libration of the Sun throughout the year. Since the game starts at year zero and the argument of perihelion, longitude of the ascending node, and mean anomaly are all zero, this means that the year starts at the vernal equinox.
