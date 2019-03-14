@@ -1,4 +1,4 @@
-_**This is a placeholder for some better formatted lore pages, this is just a paste of all the crap I've said about Mesbin and Whirligig World over the past year or so.**_
+_**This is a placeholder for some better formatted lore pages, this is just a paste of all the crap I've said about Mesbin and Whirligig World over the past year or so. But first, some stuff from the KSP forum thread.**_
 
 From the KSP Forum Thread:
 
@@ -328,4 +328,179 @@ OR STATMUN HISTORY 2: (Mesbin has lost its atmosphere by the time Statmun forms)
 * Statmun is formed from the still-molten core of proto-statmun, at a very low circular orbit.
 * Its orbit is unstable over geological timescales due to perturbations from the other moons and from Mesbin's continents. 
 * Now in geostationary orbit, Statmun is held in place due to the fact that 1:1 resonance is an island of stability in an ocean of instability caused by gravitational disturbances from Mesbin's continents.
+
+----------
+
+Oct/23/2018
+
+if I did my job correctly (and I don't think I did), then you'd feel no slope on Mesbin's surface unless it was due to an actual slope on the heightmap or noise. That is, Mesbin should be in hydrostatic equilibrium, where the centrifugal force and gravitational force balance out and the apparent gravity is perpindicular to the surface.
+
+However, the hydrostatic equilibrium shape for an object like Mesbin in KSP, where the mass is all concentrated in the core, is not an oblate spheroid. It is probably lens shaped, but since I don't have any way of actually computing the exact shape I need, I just assume it's an oblate spheroid anyway. It might be closer to level with principia since I make the gravitational field oblate with principia.
+
+In game, even if I get the surface perpindicular to the apparent gravity correctly, Kerbals would still seem to stand and walk as if it's sloping, because the game doesn't understand how to walk. It's also why if you built an o'neill cylinder, Kerbals would try to walk on their heads.
+
+----------
+
+Oct/24/2018
+
+Space Engine seems to think that an eclipse seen from Ollym by Lowel of Kaywell would look f[redacted]g awesome
+
+![https://media.discordapp.net/attachments/366324807832305675/504721559940890655/scr00425.jpg?width=300&height=155](https://media.discordapp.net/attachments/366324807832305675/504721559940890655/scr00425.jpg?width=300&height=155)
+
+Adstriduum: "You make your systems in Space Engine?"
+
+I model my atmospheres in Space Engine before using the OhioBob calculator so I get accurate temperature and greenhouse effects.
+Space Engine's greenhouse calculator is the only one I could find, because calculating greenhouse effect is hella difficult.
+
+And I am totally gonna have a companion Space Engine system for Whirligig World when I finish it.
+currently it's hacked together and not quite accurate.
+
+---------
+
+Oct/25/2018
+
+@PART[GooExperiment]:FOR[aWhirligigWorld]
+
+{
+
+    %title = CavernGoo™ Containment Unit
+
+    %description = Cavern goo was discovered during a spelunking expedition into a newly discovered cave. The cave was closed off from the surface and held a thick hydrogen-helium atmosphere. The cave had deep vertical shafts which lead down to mesbothermal vents, and had pools of liquid water all around. On closer inspection, the liquid water turned out to be a living organism. The explorers rejoiced that they had discovered a new life form native to Mesbin! It quickly became a delicacy, and while some scientists argue that eating mystery goo is highly moraly questionable due to the probability of the mysterious cave goo being sentient, others argue that it makes a delicious sauce. Anyway, mystery goo seems to react wildly to different stimuli, so perhaps it can tell us something about various alien environments.
+
+}
+
+yes.: "Quality worldbuilding."
+
+-------------
+
+Oct/28/2018
+
+![https://media.discordapp.net/attachments/366324807832305675/506265382508691456/unknown.png?width=348&height=316](https://media.discordapp.net/attachments/366324807832305675/506265382508691456/unknown.png?width=348&height=316)
+
+note: the scale is correct here
+
+the orbit isn't.
+
+------------
+
+![https://media.discordapp.net/attachments/366324807832305675/506473864805744651/xBCS038.png?width=225&height=225](https://media.discordapp.net/attachments/366324807832305675/506473864805744651/xBCS038.png?width=225&height=225)
+
+------------
+
+Oct/29/2018
+
+Derbin could be a really cool steampunk setting actually if it's alive.
+
+you'd have habitable plateaus and altiplanos and mountains with hot, toxic death down below, and so effectively have continents and islands separated by seas of atmosphere. Which of course means you'd sail in AIRSHIPS!
+
+which actually makes me want to make it have a denser (higher molecular weight) atmosphere so airships are easier.
+
+*[Ed note: Derbin is not *quite* this in the current version, but in another world...]*
+
+----------
+
+" I eventually intend to have "astrophotographs" of all of the planets, essentially crummy telescopic views that aren't technically spoilers."
+
+-----------
+
+Nov/02/2018
+
+SnailsAttack: " is/was mesbin recently geologically active or does the kaywall system just not have that many large asteroids because mesbin seems like it should be absolutely littered with colossal impact site"
+
+It's very geologically active.
+
+volcanoes, tectonics, etc.
+The craters are only as pristine as they appear because all of them are recent and there's no aerodynamic erosion.
+
+---------
+
+11/02/2018
+
+for going interplanetary, starting as high as possible is the ideal.
+
+BUT
+
+without refueling or anything, it's best to start from a low orbit.
+
+starting from Mesbin's surface, your parking orbit before going interplanetary should be as low as possible for maximum use of oberth effect.
+
+now the implications for mining and refueling are different, though. Starting from the fuel station, being in a high orbit is ideal.
+
+At a certain point, it then becomes more efficient to almost de-orbit and then burn at periapsis. Probably around halfway to Derbin is when that method becomes economical.
+
+it turns out that you can't really effectively gravity assist off of the planet you're leaving from alone, BUT
+Derbin is heavy and distant enough that it can be useful as a gravity assist
+particularly in braking from interplanetary velocity.
+
+but note that interplanetary delta-v is often dwarfed by mesbin's escape velocity.
+
+SnailsAttack: "oh yeah derbin is going to be really important in capturing into mesbin’s orbit once I start heading further out"
+
+slowing down into lower orbits can be done with kerbmun gravity assists and kerbmun aerobraking
+
+you might be able to gravity assist down to graymun and slowly change the orbit to reach down to the station, but there's no way of reducing your orbit to below that of a graymun transfer orbit. Statmun is far too small to meaningfully change your orbit. Even Graymun is so small that it would take dozens of assists to move! (The SOI is barely as high as the surface is from the core!)
+
+Having a fuel station around Kerbmun may be useful for interplanetary missions.
+
+In my mind I always imagined an arcitecture like uh
+
+Launch the interplanetary rocket unmanned
+
+dock it to the fuel station.
+
+then launch the SSTO crew shuttle to the fuel station.
+
+crew moves to interplanetary rocketship, and does mission.
+
+Interplanetary rocketship flies home to fuel station
+
+crew flies down on SSTO crew shuttle. Interplanetary rocket is refueled or scrapped or whatever.
+
+But now maybe instead of returning to the initial fuel station, you return it to a station in Kerbmun orbit, after aerobraking there. Dock to the station, take a Crew Orbital Shuttle down to the low orbit station, transfer crew to SSTO crew shuttle.
+
+If the interplanetary rocket is reused, then it must be flown up to on orbital shuttle.
+
+delta-v is so tight in low Mesbin orbit that a two-stop approach may be warranted.
+
+I kind of want to add another small asteroid to Mesbin just as a solid ground to put a fuel station on, something between Graymun and Kerbmun. [Ed note: This is the reasoning behind the creation of Thresomin and Troymin]
+
+SnailsAttack: "huh"
+
+"yeah a kerbmun station could be useful but it has almost 1.1 surface gees
+
+"not sure i wanna dip down into another gravity well
+
+"or try to refuel it
+
+"it does have aerobraking potential though
+
+"i'm not sure if mesbin would fare well with another asteroid
+
+"might get a bit crowded
+
+"i kinda like having to hop around between planets through its absurd gravity well
+kerbmun could have its gravity lowered maybe but that'd negate some of the potential it has for gravity assists"
+
+Adstriduum: "I always get disorientated by how fast the moons orbit
+i look at graymun and think 'why is it moving so fast?'"
+
+a high altitude Kerbmun Station is good actually, Snails.
+better than low alt
+
+SnailsAttack: "Just not sure how to get fuel out to it"
+
+You bring an asteroid there :p 
+
+or heck, why not make a futuristic In-Situ Mining SSTO that does what the KSP tries not to have to do and just brings fuel up to the station on a spaceplane.
+refine fuel on the surface, set up a basic "Kerbmun Space Port" and have that spaceport launch fuel into Kerbmun orbit
+
+Snails: "*How*"
+
+requires more delta-v than launching fuel into Mesbin orbit, but way, way, way less than bringing it in from elsewhere in the system.
+I'll leave that up to you but it is possible
+Not like a space center you can launch from to be clear
+
+Snails: "no clue how i can make that economical but alright"
+
+It'd be a big investment, but in theory it pays for itself if you use it properly.
 
