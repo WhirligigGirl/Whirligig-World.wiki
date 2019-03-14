@@ -1,8 +1,6 @@
 _**This is a placeholder for some better formatted lore pages, this is just a paste of all the crap I've said about Mesbin and Whirligig World over the past year or so. But first, some stuff from the KSP forum thread.**_
 
-From the KSP Forum Thread:
-
-![https://i.imgur.com/xX4qSTM.png](https://i.imgur.com/xX4qSTM.png)
+From the KSP Forum Thread, here is the basis of the lore:
 
 Two centuries ago, explorers from the far off planet Kerbin left their home to colonize other star systems. Preliminary transit data suggested the third planet of Kaywell's star had an oxygen atmosphere and water. It did not.
 
@@ -504,3 +502,295 @@ Snails: "no clue how i can make that economical but alright"
 
 It'd be a big investment, but in theory it pays for itself if you use it properly.
 
+---------
+
+Nov/03/2018
+
+(at Snails) **THERE WILL BE NO EASY MODE**
+
+yes.: "Kerbmun Space Program is easy mode. Even then, plane-based SSTOs are pretty much impossible because of the pitifully low Oxygen content. Not that it would matter much."
+
+actually KSP doesn't simulate that... yet
+and Kerbmun currently has 1 atmosphere of pressure
+I eventually want to create a mod which turns intake air into an atmospheric resource and have air intakes become resource harvesters.
+
+GrandProtectorDark: "Isn't that what stock is already doing?"
+
+no.
+
+It's just oxygen = true
+
+the oxygen is tied directly to the pressure
+
+on Kerbin, oxygen is, we assume, 0.2 atm partial pressure, same as earth
+
+on a planet with 0.6 atm, it's 0.12.
+
+i can't make a 100% O2 atmosphere and have it affect the jets
+
+i.e., have an atmosphere where wings barely work but jets work fine.
+
+GPD: "No, I mean, aren't air intakes already resource harvesters?"
+
+not really
+
+well they are resource intakes but it's specifically an intakeAir thing
+
+it can't be configured to harvest from the environment.
+
+GPD: "What do you mean? In what way to you mean it different than Intake ATM?"
+
+currently, intakes just say "right, here's the atmospheric pressure. Is there oxygen? Great. I can work, tell me what the atmospheric pressure is and I'll generate IntakeAir"
+
+I want to make intakes that say "right, let me just suck up this atmosphere. Ooh! There's IntakeAir in this atmosphere, I can collect that! How much can I take up? Let me just read the percentage here... 0.2 atmosphere. Nominal!"
+
+------
+
+Nov/04/2018
+
+So I am also going to add two new proper celestial body satellites which have been discovered to be somewhat useful or even neccessary.
+
+Proximinmus and Troymun [ed note: Thresomin and Troymin]
+
+I don't really have much details on em. Troymun will be a Kerbmun trojan.
+
+actually they've been renamed
+
+Proximin and Troymin
+
+anyway Proximin will be between Statmun and Graymun.
+
+ALTHOUGH
+
+I am wondering if a station slightly ABOVE graymun instead of slightly BELOW it would be more useful
+
+SnailsAttack: "slightly above maybe to get a good refueling station further out"
+
+The idea with Troymin is that it's much easier to get propellant to Kerbmun orbit from Troymin than it is to get it there from Kerbmun's surface--so it enables, without having to add a satellite of Kerbmun itself, Kerbmun to become a stopping point when returning from interplanetary travel.
+
+SnailsAttack: "tbh i dunno if the mesbin system needs 2 more moons. maybe a really neat one as a kerbmun Trojan but it doesn’t need much more."
+
+I have been wanting to add more satellites to Mesbin against my best interests
+
+BUT
+
+I've found a legitimate reason for them
+
+Snails: "its position would make it a fun challenge to bring mined fuel to kerbmun"
+
+![https://media.discordapp.net/attachments/366324807832305675/509081131082317839/unknown.png?width=710&height=198](https://media.discordapp.net/attachments/366324807832305675/509081131082317839/unknown.png?width=710&height=198)
+
+Troymin.
+
+--------
+
+Nov/11/2018
+
+SnailsAttack: (quoting an old old old old KSP Forum thread by NovaSilisko)"[Mandrake & Rutherford: Possibly the strangest pair of planets this side of the galaxy, Mandrake and Rutherford are two brilliant blue gas planets orbiting one another, named for their siamese twin discoverer(s), Mandrake & Rutherford Kerman. How they formed is unknown, as is how long this configuration will last. Better hurry up!] looks like someone's borrowing ideas"
+
+Adstriduum: "nova and greg are friends so i don't believe that there is a problem with that."
+
+
+------------
+
+Nov/13/2018
+
+(at Snails) no stop playing Kerbmun it's for losers and it's not ready yet :v 
+
+Snails, later: 
+
+![https://media.discordapp.net/attachments/366324807832305675/512130503827259392/Screen_Shot_2018-11-14_at_12.03.34_AM.png?width=300&height=169](https://media.discordapp.net/attachments/366324807832305675/512130503827259392/Screen_Shot_2018-11-14_at_12.03.34_AM.png?width=300&height=169)
+
+"What's up ya ovoid f[redacted]k"
+
+"and Graymun"
+
+--------
+
+11/15/2018
+
+[Ed note: "canonically" speaking, Mesbin has quite an awful lot of moonlets waiting to be discovered. Here's what less than a hundredth of them looks like]
+
+![https://media.discordapp.net/attachments/366324807832305675/512777348265934868/unknown.png?width=223&height=226](https://media.discordapp.net/attachments/366324807832305675/512777348265934868/unknown.png?width=223&height=226)
+
+![https://media.discordapp.net/attachments/366324807832305675/512777417790849050/unknown.png?width=27&height=28](https://media.discordapp.net/attachments/366324807832305675/512777417790849050/unknown.png?width=27&height=28)
+
+Adstriduum: "Quite a bit of rocks there Greg :D"
+
+SnailsAttack: "Good luck staying in orbit."
+
+[ed note: later...]
+
+![https://media.discordapp.net/attachments/366324807832305675/512790464290881565/unknown.png?width=247&height=226](https://media.discordapp.net/attachments/366324807832305675/512790464290881565/unknown.png?width=247&height=226)
+
+-------------
+
+Dec/08/2018
+
+![https://images-ext-1.discordapp.net/external/cWIPMN8ajTw9woIdxUDwATp2gWj4FzDizFD03rBZ0I0/https/cdn.discordapp.com/attachments/385997468988342283/520989616799744024/20181208_104629.jpg?width=300&height=218](https://images-ext-1.discordapp.net/external/cWIPMN8ajTw9woIdxUDwATp2gWj4FzDizFD03rBZ0I0/https/cdn.discordapp.com/attachments/385997468988342283/520989616799744024/20181208_104629.jpg?width=300&height=218)
+
+[Ed note: Mandrake and Rutherford (a really crappy drawing of them by my standards anyway. by me.) BradleyTheRadley from the KerbalCulture subreddit drew this (non-canon) variant:]
+
+![https://i.imgur.com/ZrjyJBCg.jpg](https://i.imgur.com/ZrjyJBCg.jpg)
+
+NovaSilisko's first solar system concepts included twin binary ice giants Mandrake and Rutherford. The thing Adstriduum is quoting above is Nova's original description
+
+It's funny though because while he did remember M & R as planets,  he totally forgot the siamese twin thing was his idea and not mine.
+
+WW's M&R are very different from the original concept in terms of stated mass and radius values.
+
+-------------
+
+12/18/2018
+
+![https://media.discordapp.net/attachments/366324807832305675/524771155668762624/20181218_211221.jpg?width=300&height=224](https://media.discordapp.net/attachments/366324807832305675/524771155668762624/20181218_211221.jpg?width=300&height=224)
+
+[Ed note: A sketch of an underground lava tube city on Mesbin.]
+
+Snails: "ooh lava tubes. damn a depressurization of that thing would b wild."
+
+Snails: "suc."
+
+Me to GPD: " wasn't it you who wanted to see underground kerbal cities? This probably isn't quite what you had in mind, but there is a sketch above
+in WW lore there was a tragic depressurization event caused by faulty atmosphere sensors which are the barometers used on spacecrafts."
+
+Snails: "kerbals : use the barometers responsible for a tragic depressurization event ever again. actually yeah that sounds pretty kerbalish"
+
+there are also other kinds of cities, where you essentially build the habitats aboveground and cover them in dirt. Of course, there was that one time when the city planning council forgot to install the connector tubes before filling in the dirt, resulting in a buried ghost town for several decades.
+
+SnailsAttack: "artemis-style"
+
+Me: 
+
+![https://media.discordapp.net/attachments/366324807832305675/524773397025259521/20181218_212139.jpg?width=300&height=224](https://media.discordapp.net/attachments/366324807832305675/524773397025259521/20181218_212139.jpg?width=300&height=224)
+
+SnailsAttack: "lmfao. current mood is a kerbal in the upper floor of whatever that thing was. what if mesbin had a super-low orbiting asteroid that just like. would knock the shit out of anything in its path on occasion. but have so much inertia that itd just keep goin. not sure if thats possible. might b"
+
+There are a handful of moonlets in geostationary orbits which cross lowlands of Mesbin before rising back up into safe space. They're not stable orbits by any means, but there are enough that this tragedy occurred to the Overland Hotel and Resort, a hotel built by the Mesomesbin Relaxation Company.
+
+As it happens, the asteroid dealt a double-whammy
+
+the reduced orbital speed meant that on the next orbit, it smashed into a mining operation several dozen kilometers to the west.
+
+The mining company had a moment of bittersweetness as a chunk of precious metals had landed on their footstep... killing 60 kerbal workers.
+
+The tracking and possible redirection of "straglers" is one of the reasons for the establishment of the Mesbin Space Probe Company.
+
+Snails: "huh. can a moonlet be in geostationary orbit and still dip down toward the lowlands every once in a while"
+
+in theory yes
+
+in practice, Mesbin's fake atmosphere will actually interfere with this.
+
+However, I do spawn in straggler asteroids (most end up on impact orbits on the first orbit)
+
+Snails: "Huh. Mesbin is a scary f[redacted]g place to live."
+
+!
+
+for sure.
+
+Snails: "its got lava. volcanoes. high gravity. vacuum caves. no atmosphere. asteroid strikes with an absolute ridiculous kinetic energy. a shitload of rocks orbiting around it."
+
+not just vacuum caves.
+
+Snails: "poisonous and also high-pressure caves. yeah those f[redacted]ers aswell"
+
+yes.
+
+note that on large vertical caves, natural weather systems are possible
+
+it has been known to rain inside Mesbin. (like NASA's VAB without the HVAC units)
+
+SnailsAttack: "would external radiators be needed to yeet excess heat into space from the planet's geothermal energy to keep the interior habitable"
+
+Me, regarding "yeet":
+
+![https://media.discordapp.net/attachments/366324807832305675/524777886025121797/unknown.png?width=300&height=182](https://media.discordapp.net/attachments/366324807832305675/524777886025121797/unknown.png?width=300&height=182)
+
+Internal temperatures in the caves can get quite high, and yes, this does require external radiators to cool down. never thought of that but you're right about radiators.
+
+Adstriduum: nice worldbuilding.
+
+SnailsAttack: "it's strangely f[redacted]n captivating."
+
+yes.: "Works about humanity or any other relatable species trying to get by in an exotic environment are one of my favorites."
+
+SnailsAttack: "and mesbin's the ultimate one of those^"
+
+yep.
+also have I mentioned the trains?
+
+[ed note: I love trains.]
+
+Snails: "what would they do for power. nope but i saw one in the pic. i'm sure trains would be the best form of transportation"
+
+power is solar boilers or geothermal boilers, occasionally nuclear reactors.
+
+trains are generally run underground or at least on track tunnels on the surface but covered in dirt.
+
+they are run in a near vacuum for aerodynamic efficiency, and they are powered by steam
+
+sometimes the steam is fed from station to station pre-heated by geothermal boilers or whathaveyou.
+
+sometimes the train is a nuclear thermal locomotive
+
+Internal combustion engines were more or less bypassed due to the lack of suitable fuels, and electric motors are extremely expensive with current manufacturing tolerances.
+
+so we get mesbinf[redacted]ing steampunk.
+
+the surface expeditions I've mentioned in the past have generally been solar-thermal or nuclear-thermal steam tanks, not on-foot expeditions.
+
+actually solar thermal doesn't make sense for the same reason solar electric cars don't make sense in the real world.
+not enough insolation.
+
+Sylandrophol: "where would lithium/rare earth metal stuff be found on mesbin? i'm assuming mesbin is of similar composition of like either the moon or ganymede"
+
+Crust is like that of the Moon but with all the metal ores of Earth.
+essentially (for simplicity's sake), most minerals are about as common on Earth as on Mesbin, except where the minerals are generated by life. so no limestone for example
+
+yes.: "Is the entirety of the Kaywell system short on Phosphorus?"
+
+just Mesbin system.
+
+SnailsAttack: "because mesbin absolutely f[redacted]ing hates kerbals"
+
+(the original idea for Vitals Mining was that you'd go and bring back vitals from the other planets, before I realized that even one shipment would reasonably REK the economy and I scrapped the idea
+
+SnailsAttack: "what'a the poor bastards even got stacked in their favor?"
+
+Mesbin's got water! Locked up in minerals and in liquid form in caves. And they could make a space elevator out of conventional materials. Not much ice on Mesbin. No surface ice except at the poles, and internal supplies of water are kept nice and warm by tidal heating. The poles don't have oceans.
+
+the Kerbals brought several species of animals and plants from Kerbin.
+I'll be using names evocative of their analogues on Earth, because worldbuilding new life forms from Kerbin is outside of the scope of WW.
+They have basic livestock such as cattle, chickens, and pigs.
+They also have brought dogs of a few different breeds with them.
+Algae-based food is the main staple of the Mesbinite diet, only the upper class will regularly dine on meat and "conventional" vegetables.
+
+yes.: "Did they happen to bring mini-wardogs with them?"
+
+![https://media.discordapp.net/attachments/366324807832305675/524782947547742220/kerbal_animal__wardog__by_gregroxmun_dcqndmu-pre.jpg?width=169&height=226](https://media.discordapp.net/attachments/366324807832305675/524782947547742220/kerbal_animal__wardog__by_gregroxmun_dcqndmu-pre.jpg?width=169&height=226)
+
+[ed note: that image comes from a kerbin-based worldbuilding post I made on r/KerbalCulture]
+
+SnailsAttack: "burn it."
+
+yes.: "It's xenofauna. Deal with it."
+
+alas no, though the colony ships did include digital copies of the DNA of many many more species than were actually brought along
+
+Snails: "it's f[redacted]ing nightmare fuel is what it is mate"
+
+like most of the ship's records, they were lost on Mesbin.
+
+the middle class can generally have vegetables on special occasions, and very rarely even meat.
+
+Equus (horses) were brought along too, and show some limited use as beasts of burden.
+
+vegetables include tree nuts (trees and all manner of other "decorative" plant species were brought along), as well as wheat, rice, potatoes, and some fruits.
+
+insects and rats were brought along by accident.
+
+Snails: "do plants need bottleneck elements"
+
+yeah, or at least, if they don't, they're not nutritious enough to survive on. But they do need it.
