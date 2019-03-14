@@ -794,3 +794,384 @@ insects and rats were brought along by accident.
 Snails: "do plants need bottleneck elements"
 
 yeah, or at least, if they don't, they're not nutritious enough to survive on. But they do need it.
+
+Snails: "~~company that kidnaps kerbals to turn them into fertilizer~~"
+
+(fantastic lore, that)
+
+a known crime. Not super uncommon.
+
+Snails: "Sounds like Cannibalism with extra steps."
+
+QFC, the Questionable Fertilizer Company (officially, the Quarry Freedom Company).
+
+Snails: "plant-stealing might happen every once in a while though. recreational gardens remain under constant surveillence for would-be thieves"
+
+recreational gardens are of course only used by the rich, and generally heavily supplemented with artificial plants.
+
+GrandProtectorDark: "What does the commoner get?"
+
+Snails: "...like in terms of what sorta garden things are open to em or what?"
+
+oh yeah like for sure gardens are open to the public. having a garden that uses up precious Vitals for decoration that normal people aren't even allowed to see? you'd have a riot on your hands!
+
+GPD: "What recreational options does the lower class have?
+How is their access to fauna/flora"
+
+books and films are popular among the lower class.
+many of the lower class work as farmers (mostly in the algal goop production, but occasionally in the production of vegetables)
+
+many cities/caves have urban ecosystems built of the insects, birds, rats, and stray pets.
+so there's usually some animals
+
+and small dogs are a good replacement for a second child if you don't have the money to pay a vitals tax.
+
+GPD: "How you talk about real vegetables, kerbals workin on those would already be considered a higher importance, i would guess."
+
+SnailsAttack: "how could kerbals like theoretically venture to the poles? exosuits could enable movement but it'd still hurt like f[redacted]k. maybe a big cushioned bed in a rover?"
+
+Kerbals haven't gone past 9 Gee as of the start of the game.
+
+SnailsAttack: "1gee already hurts like hell. See how uncomfortable you are right now? your butt hurts and i've made you aware of it."
+
+I was already aware of my uncomfort
+
+![https://media.discordapp.net/attachments/366324807832305675/524788958505336842/unknown.png?width=104&height=145](https://media.discordapp.net/attachments/366324807832305675/524788958505336842/unknown.png?width=104&height=145)
+
+GPD: [the poles could be explored with] "unmanned drones."
+
+6G is as far as the inhabited lands go.
+
+![https://media.discordapp.net/attachments/366324807832305675/524789237359312896/unknown.png?width=114&height=220](https://media.discordapp.net/attachments/366324807832305675/524789237359312896/unknown.png?width=114&height=220)
+
+there are no complex computers at WW game start. remember that the Kaputnik is the state of the art and it's really a glorified calculator
+
+Snails: "kerbals are already sorta advantaged over us for surviving high-gee environments. they're stocky, and have long arms for gorilla-like movement. assisted walking on all 4s."
+
+GPD: "Is there any kind of ground movement mechanism that could realistically work in 13g?"
+
+about 30 percent of the population lives between 2-3 gees, about 20 percent lives between 3-6 gees, and 50 percent lives between 1.3 to 2 gees.
+
+in Mission of Gravity, Charles Lackland has a space suit
+
+which is probably an exosuit.
+
+but he walks bipedally.
+
+in Mission of Gravity, the native mesklinites are like centipedes
+
+SnailsAttack: "why would kerbals live anywhere but the equator? gravity hurts. the equator is huge"
+
+because there's only so much usable land in terms of easy-to-colonize caves. And besides, the equator is where rocks fall from the sky sometimes!
+
+[at this point the conversation diverges as we try to explain to SnailsAttack what a bearing is.]
+
+-----------
+
+12/20/2018
+
+[Regarding what caused the Manifest Destiny to crash]
+
+They thought mesbin was spherical and this that their low sciemce-gathering pass on Mesbin would be safe
+
+That's how the manifest destiny crashed
+
+Snails: "oh I read in an earlier thing ye said that they were aiming to orbit kerbmun as a space station and was going off of that"
+
+They were trying to land
+But there would have been an orbiting station too
+
+GPD: "Wait, Did that station go splat or what happend to it?"
+
+SnailsAttack: "the station was the colony ship
+idk that’s what he said in an early thing you can search for it with the name of his ship"
+
+The station would have been largely made out of the crewed section of the ship.
+
+GPD: "You kinda made it sound like as if there was a seperate station send in advance"
+
+That's not a bad idea tbh
+it would be kind of cool to put up a derelict station spawn around Kerbmun!
+
+----------
+
+Regarding Tyepolbynar
+
+![https://images-ext-2.discordapp.net/external/03pdktSgG-UihSs3SLirjI__8cZkOVlGKhseLQaGqtY/https/i.imgur.com/HHCdegj.png?width=238&height=225](https://images-ext-2.discordapp.net/external/03pdktSgG-UihSs3SLirjI__8cZkOVlGKhseLQaGqtY/https/i.imgur.com/HHCdegj.png?width=238&height=225)
+
+yes.: "What's it supposed to mean, anyway?"
+
+it comes from ancient kerbal and it means "the tie that poll'd bynar."
+
+--------
+
+Jan/01/2019
+
+STATMUN HAS NO FUEL
+
+thresomin does
+
+Statmun is literally solid iron with a bit of dust and rust
+
+Snails: "yeah you can combust that"
+
+not in ksp you can't.
+
+anyway, the whole point of the system architecture was to make it easier to launch from Mesbin to interplanetary. On Mesbin it's trivial to launch fuel tankers into low orbit.
+
+Kerbmun of course would find it a lot more difficult.
+
+--------
+
+Jan/05/2019 - Jan/06/2019
+
+yes.: "How's the climate like at Mesbin's poles?"
+
+temperate, but don't be fooled. You'd pop your ears going from laying to standing, and you'd break your bones and have a heart attack at the same time.
+
+SnailsAttack: "omg."
+
+--------
+
+[Ed note: Kerbin and Mun and all of Mesbin's moons by mistake.]
+
+![https://media.discordapp.net/attachments/366324807832305675/533820500317569025/unknown.png?width=664&height=406](https://media.discordapp.net/attachments/366324807832305675/533820500317569025/unknown.png?width=664&height=406)
+
+---------
+
+Jan/20/2019
+
+Clonos: "Just realised that spin rhymes with Mesbin"
+
+It is a coincidence
+Kerbin rhymes with mesbin
+That is not a coincidence
+
+---------
+
+Jan/30/2019
+
+Images from a Shol probe [Ed note: Modified in photoshop to look like they were taken by a spacecraft camera with different filters]
+
+![https://media.discordapp.net/attachments/366324807832305675/540332240681304098/SholProbe_RAW.png?width=722&height=406](https://media.discordapp.net/attachments/366324807832305675/540332240681304098/SholProbe_RAW.png?width=722&height=406)
+
+the images were taken at different times when the color filters were swapped out. This specific camera is the PR camera and takes images at a normal field of view.
+
+![https://media.discordapp.net/attachments/366324807832305675/540337398110879754/SholProbe_Edited.png?width=722&height=406](https://media.discordapp.net/attachments/366324807832305675/540337398110879754/SholProbe_Edited.png?width=722&height=406)
+
+Cleaned up.
+
+Snails: "hows it all red like that? are the planet’s gases hot enough to ionize? or something"
+
+it's hot enough to glow red. still gas, not a plasma.
+
+This picture is from the Telephoto Science Camera. The filters are Red, Yellow, and Blue, so this is false color.
+
+![https://media.discordapp.net/attachments/366324807832305675/540339072863043584/Shol_Telephoto1_Assembled.png?width=427&height=369](https://media.discordapp.net/attachments/366324807832305675/540339072863043584/Shol_Telephoto1_Assembled.png?width=427&height=369)
+
+The infrared camera photographed the far side of Shol. (False color)
+
+![https://media.discordapp.net/attachments/366324807832305675/540341571892150293/Shol_IR_1.png?width=252&height=226](https://media.discordapp.net/attachments/366324807832305675/540341571892150293/Shol_IR_1.png?width=252&height=226)
+
+More pictures:
+
+![https://media.discordapp.net/attachments/366324807832305675/540626651378089987/Shol_Probe2.png?width=453&height=406](https://media.discordapp.net/attachments/366324807832305675/540626651378089987/Shol_Probe2.png?width=453&height=406)
+
+From the second flyby:
+
+![https://media.discordapp.net/attachments/366324807832305675/540632979601358859/screenshot321A.png?width=722&height=406](https://media.discordapp.net/attachments/366324807832305675/540632979601358859/screenshot321A.png?width=722&height=406)
+
+From the engineering camera:
+
+![https://media.discordapp.net/attachments/366324807832305675/540633390026850304/screenshot318A.png?width=722&height=406](https://media.discordapp.net/attachments/366324807832305675/540633390026850304/screenshot318A.png?width=722&height=406)
+
+Some of the camera scan lines were lost for some of the exposures in this image:
+
+![https://media.discordapp.net/attachments/366324807832305675/540634735962095636/screenshot248A.png?width=597&height=406](https://media.discordapp.net/attachments/366324807832305675/540634735962095636/screenshot248A.png?width=597&height=406)
+
+Another Engineering Cam shot:
+
+![https://media.discordapp.net/attachments/366324807832305675/540635040279953418/screenshot275A.png?width=722&height=406](https://media.discordapp.net/attachments/366324807832305675/540635040279953418/screenshot275A.png?width=722&height=406)
+
+Here's a two-color image. The blue channel was unusable so I just used the green channel twice, making it appear two-toned grey and red.
+
+![https://media.discordapp.net/attachments/366324807832305675/540637133304627212/Image23.png?width=406&height=406](https://media.discordapp.net/attachments/366324807832305675/540637133304627212/Image23.png?width=406&height=406)
+
+Here's what it looked like with the stuck color filter wheel:
+
+![https://media.discordapp.net/attachments/366324807832305675/540637205282947072/Image24A.png?width=406&height=406](https://media.discordapp.net/attachments/366324807832305675/540637205282947072/Image24A.png?width=406&height=406)
+
+you can see the yellow where the plastic holder for the filter obscured part of the blue view letting only the red+green=yellow light through, and the purple region where the full visible spectrum beamed into the camera on the blue pass
+
+here's the raw blue channel:
+
+![https://media.discordapp.net/attachments/366324807832305675/540637646544830551/Blue19.png?width=406&height=406](https://media.discordapp.net/attachments/366324807832305675/540637646544830551/Blue19.png?width=406&height=406)
+
+The secret: take three screenshots one or two seconds apart.
+split their channels to RGB in your photo editing program of choice.
+use the red of the first shot, the green of the second, and the blue of the first.
+then you can sprinkle in whatever noise you want, try to collimate the images if they're not quite lined up, and then combine from RGB.
+
+after the end of the mission, we used Shol to eject us on an orbit that would cross Valyr, and flew by Oshan.
+The probe was not designed for the darker parts of the solar system, so its cameras are not really fit for this. This picture, largely a failed experiment, used a long exposure on the greyscale and three RGB-filtered exposures for color, with digitally enhanced saturation.
+
+![https://media.discordapp.net/attachments/366324807832305675/540629452724502528/SholProbe_OshanValyr.png?width=453&height=406](https://media.discordapp.net/attachments/366324807832305675/540629452724502528/SholProbe_OshanValyr.png?width=453&height=406)
+
+a much clearer image can be seen with just the RGB channels
+
+![https://media.discordapp.net/attachments/366324807832305675/540629724397961238/SholProbe_OshanValyr2.png?width=453&height=406](https://media.discordapp.net/attachments/366324807832305675/540629724397961238/SholProbe_OshanValyr2.png?width=453&height=406)
+
+Engineering Cam of Oshan and Valyr:
+
+![https://media.discordapp.net/attachments/366324807832305675/540630848160923650/screenshot390A.png?width=440&height=406](https://media.discordapp.net/attachments/366324807832305675/540630848160923650/screenshot390A.png?width=440&height=406)
+
+It's grainy because the gain had to be turned up--the camera was designed to operate in the blinding light near the sun, not beyond Mesbin.
+
+These images were fun to make, because I was actually flying the mission and pretending to take pictures from the probe, then put them "back together" to make a somewhat authentic probe-like picture.
+
+-------------
+
+Feb/06/2019
+
+![https://media.discordapp.net/attachments/366324807832305675/542813133362692119/20190206_160146.jpg?width=321&height=406](https://media.discordapp.net/attachments/366324807832305675/542813133362692119/20190206_160146.jpg?width=321&height=406)
+
+The planets of Whirligig World to scale. For reference, if this were at RSS scale, Jupiter would fit right in between the sizes of Reander and Tyepolbynar. Shol is huge! Sometime I should do dedicated art of just Shol to really hammer home how puffy this thing is. It's nearly as big as Gememma!
+
+---------
+
+Feb/06/2019
+
+GrandProtectorDark: "How much about Atmospheric rocketry is forgotten over the time there after the crash"
+
+They are practically starting rocket science over from tsiolkovsky-era knowledge. They know the basics about rocket science, but the engineering is completely gone. before the space program, solid fuel rockets had been used in warfare.
+
+GPD: "As usual"
+
+aerodynamics is not well understood at all
+
+they never have to make anything streamlined because train tunnels can be vacuumed out to avoid drag and no one goes very fast in a pressurized area
+
+they know streamlining is a factor. but think straight cones, not curvy bodies
+
+anyway airplanes are not known aside from "hey they had flying machines on Kerbin"
+
+the head of aerospace is of course a middle schooler girl with ADD who kept making paper planes in class
+
+this is *canon*
+
+GPD: "Are kerbal hyperloops a thing on Mesbin?"
+
+hyperloops: maybe? I think their tech is maybe a little limited for hyperloops. It'd be more expensive than it would be worth.
+
+GPD: "Wait, how did they preserve the Knowledge of Papier Airplanes?"
+
+she just figured it out
+
+she started with paper balls
+
+then moved on to passing notes by folding them into straight sticks
+
+and then discovered aerodynamic lift
+
+yes.: "What sort of paper do they use?"
+
+SnailsAttack: "probably some artificial stuff"
+
+They have tree seeds with them that are grown in some nice neighborhoods, and in my headcanon, kerbals can grow from trees (I have this whole writeup on my take on partial plant kerbal biology)
+
+but
+
+they probably use some kind of bioplastic paper, much cheaper to make
+
+though
+
+it's nowhere near as cheap as it is on Kerbin/Earth
+
+luckily, paper doesn't include any of the extremely expensive vital elements, so any algae used in the production of biopaper can be recycled.
+
+Yes.: "Valyr Space Program-Green Valyr with an aeronautics-centric start. 50% less funds due to lack of motivation(why colonize other bodies when we're living in paradise?). Lowell Space Program-Motivated by the presence of Ollym, but part prices are tripled due to Lowell being a resource-deprived body."
+
+I don't see why Valyr would be more of a paradise than Kerbin, and seeing that Valyr is a super-earth, I don't think it's wise to reduce funding by a whopping 50%
+
+Lowell is not a resource-deprived body, it's just losing its water. Lower funds would be sensible though given that it's smaller.
+no no no I don't think I'll be doing either any time soon.
+the next step is probably Derbin Space Program as it's the next logical alternate history after Kerbmun.
+the U.S.C. Manifest Destiny crashed into Mesbin because their approach to Kerbmun went too close to Mesbin, which was thought to be spherical until the last minute. But had they noticed the mistake earlier, they could have colonized Kerbmun, and thus we have Kerbmun Space Program. But what if they course corrected at the last minute instead of early enough or too late? Then they'd go flying past Kerbmun and into Derbin.
+If I ever pull a Before Kerbin/After Kerbin I could like
+have Lowel be green and not have canals, and rejigger the system backwards in time a few million years or so, and do Lowel Space Program.
+
+SkyPhoenix999: "It says that the kerbals were sent out to colonize the system but ended up on Mesbin. Did kerbin die or something or was it just a failed mission the kerbals sent out just because"
+
+in my headcanon, (but not in WW canon because I want to leave it open to interpretation if someone wants to fly a Kaywell interstellar mission with IC from Kerbin), Kerbals had become a multiplanetary species, having already successfully colonized Laythe and starting to colonize Duna and Eve, by the time kerballed interstellar exploration begins.
+
+probes had been sent to many nearby stars for about a century already, and data was just starting to come back from the last of them
+
+and resources pumped into space industry made the prospect of interstellar space missions possible.
+
+I figure probably there was a mission to Barnard which mirrors Rocheworld, but not a colony.
+
+and Kerbmun was selected for one of the first fleet of colony ships after a sail probe determined it to be a fantastic destination.
+
+-------------
+
+Feb/21/2019
+
+Adstriduum: "Speaking of things that are thin... Would you still give Mesbin a thin set of rings?"
+
+Probably not. It has a "diffuse ring system." In the form of many many many moonlets.
+
+SnailsAttack:
+
+![https://media.discordapp.net/attachments/366324807832305675/548366877592911872/unknown.png?width=360&height=270](https://media.discordapp.net/attachments/366324807832305675/548366877592911872/unknown.png?width=360&height=270)
+
+-----------
+
+02/26/2019
+
+WW vacuum-style rocket sketch:
+
+![https://media.discordapp.net/attachments/366324807832305675/550017408908263436/20190226_131211.jpg?width=303&height=406](https://media.discordapp.net/attachments/366324807832305675/550017408908263436/20190226_131211.jpg?width=303&height=406)
+
+MythicalDonuts: "I just had an idea. Completely nuclear SSTO from Mesbin."
+
+Possible, with Kerbal Atomics. But not with the stock LV-N Nerv. Nowhere *near* enough TWR. In actual fact the best launch structure you could do on Mesbin would be a space elevator. You could probably even build one between Mesbin and Statmun.
+
+I mean, not in-game, to be clear.
+
+SnailsAttack: "oh that'd be awesome. Turn Statmun into an orbital... space... platform thing."
+
+anyway a Mesbin-Statmun space elevator would be constructed from Steel, after setting up the factory on Statmun. The steel cables would first be extended up away from Statmun, where mass collected by ion-powered tugs stealing moonlets from their orbit would be placed to keep the cables taught. (If it goes straight up from Mesbin and ends at Statmun, there isn't enough centrifugal force to keep the structure taught, and it would need to be a very tall steel tower in high gravity for most of its length.) Then steel cables would fasten the Up Tether to the Down Tether, which is then lowered to Mesbin's surface and attached to the tower base.
+
+Essentially you're building a space elevator that goes beyond geostationary orbit (as all space elevators must do) and connecting it to Statmun coincidentally.
+
+the whole tether might even be built in space next to Statmun, and only actually connected (and it can be literaly welded to statmun's metal) just before connecting it to Mesbin.
+
+it would still be built by factories making use of Statmun's huge amounts of iron.
+
+Statmun Station could then be fed building materials that are rare on Statmun, like organic compounds, and ships constructed at the Statmun Assembly Building. Then they could ride elevator cars up the Up Tether, which at this point might be constructed of more interesting materials like carbon nanomagic, and flung up to meet another tether at Thresomin where it can dock with a station and receive propellant, and then get flung out into a higher orbit. Building tethers on Graymun may be difficult because it's so massive, so the next stop might be Troymin, where you could catch the Down Tether, and ride up to get flung off to escape velocity on the Up Tether.
+
+having this infrastructure would really open up the solar system to Mesbinite Kerbals.
+
+GrandProtectorDark: "Once mesbinites have a reliable way to leave mesbin, wouldn't they want to immediatly evacuate to an proper homeworld?"
+
+Mesbin is still their home.
+
+sure there are better places to go in this homeworld than their homeworld
+
+but this isn't like a single generation has passed and there's nothing but rickety settlements
+
+by this point, Mesbin will have had nearly a thousand years of history and culture.
+
+For the next hundred years, Mesbin will still be the major economic power in the Kaywell system
+
+GPD: "I was more thinking about stories about worlds with a blue sky, free of any rock cealings Being actually withing reality now."
+
+there will be a LOT of tourism as soon as possible, but people will always end up coming home.
+
+because it's just that, their home
+
+Kerbmun will be the first to be settled. You can't breathe there without oxygen masks, but there IS plenty of oxygen there to collect and put in the tanks for breathing
+
+it's a little warmer than Kerbin and the changes in temperature will be foreign to most Mesbinites who live in well climate-controlled space-age cities.
+
+but all you need to live is the technology to produce oxygen
