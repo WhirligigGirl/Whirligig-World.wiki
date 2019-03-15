@@ -31,18 +31,62 @@ Behold the Kaputnik Mk0 Electromechanical Program Executor and Four-Function Cal
 
 **and now from discord:**
 
----------
+04/26/2018
 
-Aug/31/18
+I had a funny idea for part of the backstory of the Mesbin Space Probe Company
 
-One bit of Whirligig World canon that I have is that for a few years, the planet Mesbin's leading expert in aerodynamics was a middle-school-age girl with something like ADD and/or high-functioning-autism, who accidentally discovered paper airplanes and kept making them in class.
+so it's been generations since anyone has ever had to know what an airplane is. and it was not considered high priority information to save during the starship crash, given that Mesbin was after all airless. so very little is known about airplanes and for the most part no one cares. trains, tunnels, and groundcars are the way to get around, and that's fine and accepted. Flying machines are the domain of the space probe company though. but no one really considers them valid vehicles for people-moving. But then say you're a school child and you're trying to pass notes in class
+you're sat next to your friend at first and you can just hand them notes. This is fine until the teacher moves you apart.
+You still need to fill the void with communication so this time you ball up your paper and toss it a few desks over. Fine, but it arrives all crumpled up and the funny doodles you drew don't look as cool
+ 
+NovaSilisko: reinvent the airplane with paper toys?
+ 
+so you figure out that if you just fold the paper lengthwise a few times, you can throw it pretty far without it getting
 
-since she couldn't find any books in the archives about gliding aside from a few little references, she researched the phenomenon on her own.
+yeah
 
-Luckily her older brother's ex-babysitter's dog's mom's owner's wife's father is the chief scientist at MSPC, so eventually her idea reached the Space Probe Company right when it was needed--as they were looking into exploring Kerbmun.
-as a result, the first aircrafts deployed onto Kerbmun should look something like paper airplanes.
+that's basically it
 
---------
+but I will continue the story anyway
+
+...without it getting so ugly and crumpled.
+
+One day in your Kerbin studies class you hear about airplanes. This captures your imagination at just the right moment, because eventually note darts are enough to get you moved all the way to different corners of the room. now you can't throw your darts far enough! Not under Mesbin gravity, for sure! You and your best friend are inseparable though. you have to figure out how to pass notes at a distance. so one night you stay up late trying to make a paper airplane. it takes a few nights of experimentation but you finally get one that will fly far enough. It's a convoluted mess and requires cutting and gluing
+ 
+NovaSilisko: wait but they already know about airplanes from school in general
+ 
+just "oh they used to fly in the air but we don't have use for such things now"
+
+they wouldn't have taught how airplanes work or anything. nothing more than a stock photo and a sentence or two. After class, you show your friends your new invention, and they think it's cool and want to see more, and figure out how to build them. but kerbal children, like human children, are not good at following instructions, so the convoluted mess is difficult to replicate
+ 
+NovaSilisko: you're making me wish i could get the RC plane parts i've been wanting
+ 
+over the next few weeks you build better designs that fly further, straighter, and with simpler directions. you hear in the news that the MSPC is starting to seriously consider exploring the atmospheric moon of Kerbmun. you find it mildly interesting as any child who follows the Space Probe Company does. the next day something clicks in your mind
+
+"we could use note planes on Kerbmun"
+
+You try to find books about airplanes or note planes in the library. there is very, very little about it. Some works of fiction which depict airplane travel, but very little in the way of technical details. you realize you're pretty much the only one who knows about this kind of thing, and you make it your goal to find someone who matters at the Mesbin Space Probe Company and tell them about note planes. 
+
+By happy coincidence, your best friend's mother's dog's brother's owner's husband is the administrator of MSPC.
+
+Eventually you realize, as your ego expands, that you are the expert on note planes.
+ 
+NovaSilisko: dog's brother's owner's
+ 
+The scientists and engineers, they just don't see what you're talking about
+
+they can't imagine what use this could be. it's just a toy. But you decide to prove your worth. You build a robotic plane and show up at the MSPC again with a serious proposal a few months later. The administrator was in a good mood and lets you demonstrate the robotic note plane from the top of the Vehicle Assembly Chamber under pressure.
+
+you manage to glide it all the way to a specific spot on the ground. the plane breaks, but now you finally have the administrator's attention.
+
+and so in true Kerbal fashion, you're put in charge of a team of engineers with a budget that makes your allowance seem like mulch to try and develop a steerable landing vehicle for Kerbmun
+ 
+...
+ 
+"You" are Charlene "Charlie" Kerman, a 7th grade student who has just founded C7 Aerospace. (The Mesbin version, not the Kerbin version.)
+
+
+------------
 
 SnailsAttack: "does Mesbin have a magnetosphere?"
 
@@ -396,9 +440,9 @@ Oct/25/2018
 
 {
 
-    %title = CavernGoo™ Containment Unit
+%title = CavernGoo™ Containment Unit
 
-    %description = Cavern goo was discovered during a spelunking expedition into a newly discovered cave. The cave was closed off from the surface and held a thick hydrogen-helium atmosphere. The cave had deep vertical shafts which lead down to mesbothermal vents, and had pools of liquid water all around. On closer inspection, the liquid water turned out to be a living organism. The explorers rejoiced that they had discovered a new life form native to Mesbin! It quickly became a delicacy, and while some scientists argue that eating mystery goo is highly moraly questionable due to the probability of the mysterious cave goo being sentient, others argue that it makes a delicious sauce. Anyway, mystery goo seems to react wildly to different stimuli, so perhaps it can tell us something about various alien environments.
+%description = Cavern goo was discovered during a spelunking expedition into a newly discovered cave. The cave was closed off from the surface and held a thick hydrogen-helium atmosphere. The cave had deep vertical shafts which lead down to mesbothermal vents, and had pools of liquid water all around. On closer inspection, the liquid water turned out to be a living organism. The explorers rejoiced that they had discovered a new life form native to Mesbin! It quickly became a delicacy, and while some scientists argue that eating mystery goo is highly moraly questionable due to the probability of the mysterious cave goo being sentient, others argue that it makes a delicious sauce. Anyway, mystery goo seems to react wildly to different stimuli, so perhaps it can tell us something about various alien environments.
 
 }
 
