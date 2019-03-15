@@ -1,0 +1,38 @@
+*This is a Lore Page describing some of the Kerbals in Whirligig World lore*
+
+# Fophie Kerman.
+
+*Fophie Kerman was an astronomer specializing in nebular spectroscopy, who was among the discoverers of the Great Comet. She was the first to track its orbit and predict its next appearance, and 30 years after her death, the comet 1P was named after her--1P/Fophie.*
+
+#Bilburry Kerman
+
+*Bilburry was a kaywellian astronomer living in Podbaston City who devoted his short, diseased life to understanding the nature of stars. His work on sunspots was transformative, and as the first Mesbinite to suggest that perhaps Kaywell and other stars were not "burning masses of swamp cheese" and were, in fact, being powered by nuclear reactions. During his solar observations, he also discovered a tiny asteroid transiting the disk of Kaywell, and then projected that it would later go in front of Shol. He would never live to see his asteroid, Wolda, confirmed--the atmosphere of Podbaston City was tragically vented into space by a malfunctioning AtMoCo sensor.*
+
+#Gadgaster Mesoman
+
+Gadgaster Mesoman was a science fiction writer who popularized the notion of intelligent life living in the gas giants, and his space opera series Tyepolbynar Strikes. Tyepolbynar was known only as The Bright Planet before this series--in the context of the books, Tyepolbynar was the local name of the planet according to its flying inhabitants. Gadgaster was a member of the Mesbin Astronomical Society's Public Relations Department, and he contributed to the official descriptions of some of the planets.
+
+#Criswayan Kerman
+
+Criswayan Kerman was an eccentric astronomer who discovered the Valyrian moons Denna, Plaph, Oshan, and Manonam, and was in general very obsessed with the Valyr system in general. His antisocial and--frankly--weird nature obscured his intellect from most. His favorite snack was Plaphoglin.
+
+#Billy-Bobrik Kermbo
+
+Billy-Bobrik, astronomer and certified rich man, was a science communicator and philanthropist. His company, International Crayon Distributors, made him a multi-millionaire, and he spent a large amount of his fortune on astronomical public outreach. He founded the Billy-Bobrik Observatory, a very large public observatory, and accidentally renamed the planet Adjar to the modern "Egad."
+
+#Durderry Galibash Barlennan the Third Kerman
+
+A planetary astronomer who lead the effort to determine the nature of the "ghost satellite" now known as Yawer. He owned three small amateur-operated observatories. He spoke the conlang "Driddish," which was invented by himself and his friends and henceforth spoken by several small city-states across Mesbin.
+
+#Gememma Kerman
+
+The historical astronomer Gememma was an astrologer in her youth, before she became an atheist, skeptic, and abandoned astrology. She was one of the first astronomers to study the sky scientifically rather than for mere navigational purposes. She was known to have seven husbands and three wives, arranged into a complicated and experimental family which was quite unorthodox for her time. Her most important astronomical discoveries include the parallax measurements used to determine which of the many stars in the sky Kerbin orbited and her proof that the star Rodocer was in fact a dim red dwarf very close to Kaywell and not a bright and distant red giant. She was lynched by a gang of ravenous astrologers who were distraught that their Rodocer-centric predictions were disrupted by this result.
+
+#Annie Kerman
+
+Annie Kerman was a solar and stellar astronomer who spent most of her time looking at Gememma. Her light curve data would be used to determine the existence of the planet Ammenon.
+
+#Crimmenon Kerman
+
+Crimmenon was an astronomy graduate student whose thesis involved the discovery of the planet Ammenon using Annie Kerman's light curve data. His discovery earned him a fair degree of astronomical fame, but he ended up quitting astronomy due to the stress and becoming a poet.
+
