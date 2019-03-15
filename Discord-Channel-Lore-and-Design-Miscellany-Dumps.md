@@ -902,6 +902,36 @@ WW's M&R are very different from the original concept in terms of stated mass an
 
 -------------
 
+[Ed note: in which I discover that my plan to have a "mineable money" mechanic in the form of Vital Elements, things like sulfur and phosphorus which are neccessary for Kerbal/human life but rare on Mesbin, is unrealistic.]
+
+Decided not to do the 2.5m tank at all
+
+because upon calculating how much funds a full tank would be
+
+910 funds per five kilograms of the stuff.
+
+actually
+
+I'm starting to reconsider the whole thing
+
+because like
+
+even one full tank would like
+
+crash the economy
+
+let me do a quick calculation
+
+so like
+
+when you consume phosphorus it doesn't get turned into something else, it just leaves you
+
+but on Mesbin everything is recycled
+
+so 17258400 servings per container really means 17258400/3=5,752,800 new Kerbals
+
+-------------
+
 12/18/2018
 
 ![https://media.discordapp.net/attachments/366324807832305675/524771155668762624/20181218_211221.jpg?width=300&height=224](https://media.discordapp.net/attachments/366324807832305675/524771155668762624/20181218_211221.jpg?width=300&height=224)
