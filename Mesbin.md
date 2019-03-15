@@ -72,7 +72,7 @@ Mesbin has a complex and rich satellite system, the entire system containing eig
 
 * **Kerbmun**: A Kerbin-sized habitable world with oceans, continents, and some oxygen.
 
-* **Troymin**: A minor moon orbiting in the same orbit as Kerbmun as a trojan. Composed of rock with significant volatile ores as well.
+* **[Troymin](https://github.com/GregroxMun/aWhirligigWorld/wiki/Troymin)**: A minor moon orbiting in the same orbit as Kerbmun as a trojan. Composed of rock with significant volatile ores as well.
 
 * **Derbin**: The binary companion to Mesbin, a super-kerbin-mass Venus-like planet.
 
