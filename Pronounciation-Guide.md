@@ -93,10 +93,10 @@ Lozon: Loh Zahn / Loz on.
  
 Beagrid: Bee Grid.
  
-Jancy: Jan See / Yan See.
+Jancy: Jan See / Yan See. 
  
 Tatian: Ta sheean / Ta tee ahn. It either rhymes with Martian or it is a shorter version of the name Tatiana.
  
-Pragnik: Prag Nick. (Unreleased as of 12/18/2018)
+Pragnik: Prag Nick. The "nik" was meant to evoke "sputnik," as it was originally envisioned as a trojan of Reander.
  
-Fophie: Foe Fee. Rhymes with Sophie.
+1P/Fophie: Foe Fee. Rhymes with Sophie.
