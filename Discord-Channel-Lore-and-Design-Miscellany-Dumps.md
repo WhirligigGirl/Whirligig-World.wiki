@@ -583,6 +583,188 @@ It'd be a big investment, but in theory it pays for itself if you use it properl
 
 ---------
 
+GM. So I've been thinking about Gameplay things
+
+GM. I think I have discovered a possible need for one or even two additional small bodies orbiting Mesbin.
+
+GM. The asteroid moonlets are flawed--you can't garuantee they have a good amount of ore in them.
+and it's annoying and expensive to just hunt around until you find them
+
+GM. although that arguably warrants like, a moonlet explorer space probe which just surveys a bunch of E-type moonlets to find ones with plenty of ore.
+
+GM. Statmun can have no ore--it's solid metal! And while originally I didn't want Statmun to have ore for gameplay reasons anyway, I am kind of wishing it could. :v
+
+GM. I think having several fuel stations going outward for interplanetary missions may be useful. And you can't rely on asteroids.
+
+GM. Even disregarding the unreliability, ARM asteroids also have limited ore reserves.
+(And seem to be quite buggy currently anyway)
+
+GM. So I think I might add two new satellites of conventional rocky composition, very small ones with negligible gravity and mediocre science points, more or less for the express purpose of being locations for fuel bases.
+
+GM. What do you think?
+
+NS. could put rocky lumps of different colors to statmun and put ore in them
+
+NS. but
+
+NS. statmun is REALLY hard to get to
+
+GM. AFAIK you can't have resource maps
+
+NS. way more than i ever thought
+
+NS. oh dammit
+
+GM. what do you mean?
+
+GM. it's not that hard.
+
+NS. okay hard to stay on :v
+
+GM. yeah
+
+GM. that's true
+
+GM. but getting to the poles is fairly trivial
+
+GM. so what do you think of the new moons idea.
+
+NS. oh yeah
+
+NS. i think that could work
+
+GM. given that you are against additional bodies in general
+
+NS. unless you wann do a higher density of asteroids i guess
+
+GM. nah that gets annoying.
+
+NS. or, i dunno, move derbin close enough that derminmus becomes an easier early game target. but that might be a bit risky
+
+GM. I wish I could configure the damn asteroids. It's so annoying that there is virtually no modding capability for asteroids. They have so much potential if they're moddable! the best I can do is define orbits and size distributions, i.e., have belts with only E types. I might do that for Mesbin, tilt the asteroids in favor of heavier sizes.
+gonna do that now actually. [Ed note: you get your wish eventually]
+
+NS. ...
+
+NS. you could
+
+NS. put some below statmun
+
+NS. like
+
+NS. just above the terrain
+
+GM. Oh hey that'd be cool.
+
+NS. i know they'd deorbit. but that would be kind of entertaining
+
+GM. I can't go below the fake atmosphere because I'm pretty sure KSP would clean them up. but I can try it. put rare asteroids just above the mountains going up to the atmosphere edge, and another less rare group below Statmun.
+it would be an amazing navigational hazard.
+
+NS. like i said though, with them being so low, below stationary, they would realistically deorbit. maybe that happens already really.
+
+GM. yep. the ring is not stable over long timescales anyway. I also kind of want to make Statmun trojans.
+
+NS. one of Mesbin Space Center's early jobs was radar tracking of deorbiting asteroids. sometimes one dips low enough to get bumped into a very low orbit by statmun.
+
+GM. Mesbinsyncronous Orbits are stable, so there'd be a scattering of asteroids in MSO, with a clustering of stuff in Statmun's trojan points because those are the orbits that never eventually wander into Statmun.
+
+NS. and the occasional mountain-scraper.
+
+GM. Fan theory: The first mesbinite-made object to achieve orbit was a chunk of a radio tower that was hit by a class-E Mesbosyncronous Mountain Scraper. wait no.
+
+GM. Canon: ^^
+
+...
+
+GM. If Statmun is Aetheris Mons then the other mesbostationary rocks are the foothills.
+
+NS. tfw you can look at stuff in stationary orbit with binocs
+
+GM. you can do that on earth if you have radio-powered binoculars :stuck_out_tongue:
+
+GM. *radio-powered*
+
+GM. *totally the correct terminology*
+
+GM. I never really tried it, but with Distant Object Enhancements and tracking a bunch of asteroids, the sky would be so f[redacted]g cool to watch. [Ed note. I did eventually try it. With stock-sized asteroids it was pretty meh]
+
+GM. I think diffuse rings are so much cooler than normal rings for a homeworld. they're not an inevitable navigation hazard, you can steer through them. each moonlet is on a stable orbit over geopolitical timescales. they won't totally f[redacted]k up the night sky or drastically increase the seasonal temperature swings.
+
+NS. yeah, and plus in habitable regions rings like saturn's are less likely
+
+GM. solar tides, right.
+
+NS. and temperature, and solar wind, I would think.
+
+GM. I'm skeptical that solar wind is that big a deal for all but the finest dust. What about temperature? I mean sure icy rings are not plausible...
+
+NS. no ice. It would be darker material.
+
+GM. I'd assume rock anyway. The rings would be as dark as the moon.
+
+GM. But the moon is BRIGHT at night. And rings are waaaaay larger in the sky.
+
+GM. Versus moonlets, which are just lovely bright "planets" [Ed note: planets in the wandering star sense]
+
+GM. There'd be a catalog of all the moonlets. Maybe the largest of them would be considered moons of their own. Damn, what if they all had names, and dedicated amateur astronomers like you and I would memorize the characteristics of enough of them to be able to point the bright ones out when they're up. :v 
+
+NS. can you manually define asteroids?
+
+GM. Yeah.
+
+NS. Oh man, you should do that then. A few manually defined ones. And name them.
+
+GM. That could be fun actually.
+
+NS. i imagine statmun being discovered very early on. before anyone really realized the others were there.
+
+GM. it was discovered by Mesbin explorers, who thought it was a mouintain. Then they got closer.
+
+GM. then they got closer and they saw it detach from the horizon
+
+GM. and they were like "wait what the f[redacted]k?"
+
+NS. yessss. i love that idea to bits.
+
+GM. But because they had no astronomical education--back then almost no one did except for navigators who only knew practical things--they kept calling it a mountain--Aetheris Mons, the Sky Mountain. In fact mesbographers still mark it down as a mountain, despite astronomers recognizing it as a moon. Technically statmun is part of Mesbin, but only as much so as the other moons are--being formed from the Mesbin Synestia. Astronomers and Mesbographers have often had long "discussions" on the subject of the moonhood or mountainhood of Statmun.
+
+NS. It's a moontain.
+
+GM. Astronomers conceded that if Statmun were to be found to have originated from Mesbin *after* the dissipation of the synestia, somehow, then it could be considered a mountain.
+
+NS. -Tedrik Kerman, who was then thrown out.
+
+NS. (just a randomass kerman name.)
+
+GM. *your face is a randomass kerman name*
+
+NS. Randomass Kerman. 
+
+...
+
+GM. max inclination of 10 degrees for the rare mountainscrapers to make them more terrifying
+
+NS. oh holy lord.
+
+GM. plus chance that if they generate a periapsis too low, they'll end up missing the equatorial bulge!
+
+NS. you know, this is a situation where you actually COULD use things to just blow up the asteroids. they're going so slowly it would significantly alter all the trajectories of the debris
+
+GM. Hey come up with 8 names for Mesbin moonlets go
+
+NS. fart butt
+
+GM. NO STOP
+
+GM. GOnna stop your right there.
+
+GM. Bad.
+
+GM. Bart Futt.
+
+---------
+
 Nov/03/2018
 
 (at Snails) **THERE WILL BE NO EASY MODE**
