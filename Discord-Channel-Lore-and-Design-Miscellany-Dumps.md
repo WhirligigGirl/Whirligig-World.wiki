@@ -1418,3 +1418,20 @@ I think probably there's a "call-themselves-communist-really-authoritarian" nati
 The space program is officially the Mesbin Space Probe Company, which implies it's a capitalist agency in a capitalist nation.
 
 but I've also used Mesbin Space Probe Conglomerate, which is more neutral. or Mesbin Space Probe Commission, which is definitely some kind of government thing. Maybe I should do a few different space program flags.
+
+SnailsAttack: "ooh another lore splurge. gregory seizes the means of production"
+
+-----------------
+
+March/14/2019
+
+I have determined that anyone who desires to play Whirligig World at full RSS scale is an absolute madman. furthermore, I have determined that they absolutely must be allowed to do so.
+
+----------
+
+3/14/19
+
+LOLEPiC243: "So whats the lore explanation for kerbals living on Mesbin?"
+
+Gregrox (me): "^this."
+
