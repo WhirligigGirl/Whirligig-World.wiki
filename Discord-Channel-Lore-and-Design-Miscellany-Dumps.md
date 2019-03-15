@@ -242,12 +242,12 @@ That middle purpose was intended to be the real moneymaker--it specifically refe
 
 ***ROLL CALL***
 
-Hubert Alfonso Kermanov II: The head of rocket development.
-Bailey Kerman: The PR head.
-Billybobdin "Bean Counter" Kerman: Accounting.
-Annie Lan Mesman: Operations and Engineering.
-Lamhab Of Brendelbury: Mission Control Director.
-Mandrake and Rutherford: The conjoined twin heads of Astronomy and discoverers of the planets which bear their name.
+* Hubert Alfonso Kermanov II: The head of rocket development.
+* Bailey Kerman: The PR head.
+* Billybobdin "Bean Counter" Kerman: Accounting.
+* Annie Lan Mesman: Operations and Engineering.
+* Lamhab Of Brendelbury: Mission Control Director.
+* Mandrake and Rutherford: The conjoined twin heads of Astronomy and discoverers of the planets which bear their name.
 
 -------------
 
