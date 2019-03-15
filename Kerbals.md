@@ -4,7 +4,7 @@
 
 ![https://i.imgur.com/ZrjyJBCg.jpg](https://i.imgur.com/ZrjyJBCg.jpg)
 
-*By BradleyTheRadley of r/KerbalCulture.
+*By BradleyTheRadley of r/KerbalCulture.*
 
 ![https://media.discordapp.net/attachments/366324807832305675/520996206680342543/MandrakeAndRutherford.png?width=492&height=564](https://media.discordapp.net/attachments/366324807832305675/520996206680342543/MandrakeAndRutherford.png?width=492&height=564)
 
