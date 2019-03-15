@@ -36,6 +36,8 @@ Discovery: Homeworld. (Known since crash)
 
 # Atmospheric Properties
 
+![https://media.discordapp.net/attachments/366324807832305675/503624846706475038/Screen_Shot_2018-10-21_at_1.44.52_PM.png?width=1003&height=564](https://media.discordapp.net/attachments/366324807832305675/503624846706475038/Screen_Shot_2018-10-21_at_1.44.52_PM.png?width=1003&height=564)
+
 *Mesbin's atmosphere is restricted to a deep crater basin on the north pole. Only a very thin exosphere surrounds the rest of the planet up to 10 km from the equator. For almost all intents and purposes, **Mesbin is an airless planet**.*
 
 Composition:
@@ -51,4 +53,4 @@ Composition:
 * Polar Temperature: -28.15 Celsius.
 
 * Atmosphere limit = 77,000 meters from polar surface.
-* Exosphere limit = 984,827 meters from polar surface. 10,000 meters from equator.
+* Exosphere limit = 984,827 meters from polar surface. 10,000 meters from equator. This is the altitude that must be crossed to enter "space" according to career-mode contracts and the timewarp system.
