@@ -24,7 +24,7 @@ Aerious: Air Ee Us. Named to include all full-time vowel letters in english, and
  
 1 Vizea: Vie Zee Ah. V sound refers to Vesta, the solar system object it is heavily based upon.
  
-Mesbin: Mez ben. Named as a portmanteau of Mesklin (Mez Klen) and Kerbin (Kerr-Ben). Mesklin is the original, classic spinning super-earth created by Hal Clement in 1954.
+Mesbin: Mez ben. Named as a portmanteau of Mesklin (Mez Klen) and Kerbin (Kerr-Ben). Mesklin is the original, classic spinning super-earth created by Hal Clement in 1954. Its inhabitants are known as Mesbals (Mez-bahls) or Mesbinites (Mez-ben-eye'ts)
  
 Statmun: Stat muhn / moon. Named for its stationary appearance from the surface of Mesbin.
  
@@ -75,7 +75,7 @@ Mally: Mal-lee / Molly.
  
 Yawer: Yaw er / Yauer. Named after the fact that it is "yawing" (turning the same way a spacecraft or aircraft might yaw) very quickly.
  
-Gememma: Jem Emm Ah / Jem Emma. Named by picking a random female Kerbal name. Gememma specifically means "Gememma's Star." The Kerbin Kerbals called it Kaywell B, the Mesbinites had long called it "Rodocer," confusing it with a totally different red giant star, and it was Mesbinite Gememma Kerman who first discovered the planetary nature of the star.
+Gememma: Jem Emm Ah / Jem Emma. Named by picking a random female Kerbal name. Gememma specifically means "Gememma's Star." The Kerbin Kerbals called it Kaywell B, the Mesbinites had long called it "Rodocer," (Row-doe-serr) confusing it with a totally different red giant star, and it was Mesbinite Gememma Kerman who first discovered the planetary nature of the star.
  
 Ammenon: Am Men On. Butchered version of the name of my friend Annie, who like Ammenon, is both hot and cool. ;)
  
