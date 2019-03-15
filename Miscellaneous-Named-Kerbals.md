@@ -36,3 +36,27 @@ Annie Kerman was a solar and stellar astronomer who spent most of her time looki
 
 Crimmenon was an astronomy graduate student whose thesis involved the discovery of the planet Ammenon using Annie Kerman's light curve data. His discovery earned him a fair degree of astronomical fame, but he ended up quitting astronomy due to the stress and becoming a poet.
 
+#Lowel Kerman
+
+Lowel Kerman was an amateur astronomer and science communicator who had no shortage of absurd ideas, ranging from canals on Egad and Oshan, to the probably spurious and accidental claim of a planet orbiting Gememma. Although the planet Lowel bears his name, astronomy historians usually agree that although he claimed to discover it, it was not actually discovered until Giovan Kerman made his observations.
+
+#Giovan Kerman
+
+Giovan Kerman was the director of the Welgood Royal Observatory, and the probable discoverer of Lowel. His main work was in cataloguing star clusters.
+
+#Bickorabne Kerman
+
+Bickorabne was a planetary astronomer who searched for celestial bodies around Gememma and Reander. His discovery of two satellites around Mandrake and Rutherford was met with celebration.
+
+#Beagrid Kerman
+
+Beagrid Kerman was the mother of Bickorabne Kerman, and the namesake of the satellite Beagrid.
+
+#Newfort Kerman
+
+Newfort was the lead astronomer at the Dolgoch Observatory, who proposed the existence of a Gememman Aether, and accidentally discovered Pragnik.
+
+#Stern Kerman
+
+Stern Kerman was an astronomer at the Donklan Equatorial Observatory, who made many discoveries relating to outer kaywell system minor bodies.
+
