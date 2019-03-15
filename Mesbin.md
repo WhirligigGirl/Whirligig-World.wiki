@@ -54,3 +54,44 @@ Composition:
 
 * Atmosphere limit = 77,000 meters from polar surface.
 * Exosphere limit = 984,827 meters from polar surface. 10,000 meters from equator. This is the altitude that must be crossed to enter "space" according to career-mode contracts and the timewarp system.
+
+# Moons
+
+Mesbin has a complex and rich satellite system, the entire system containing eight bodies.
+
+![https://media.discordapp.net/attachments/366324807832305675/512376912211869696/Screen_Shot_2018-11-14_at_4.20.36_PM.png?width=1003&height=564](https://media.discordapp.net/attachments/366324807832305675/512376912211869696/Screen_Shot_2018-11-14_at_4.20.36_PM.png?width=1003&height=564)
+
+*Mesbin, Graymun, and Derbin seen from the mountains of Kerbmun.*
+
+
+* **Statmun**: A small moon 12 km across, made out of a monolithic chunk of iron, stuck in a mesbin-stationary orbit. It contains absolutely no volatile ore, and can not be used for In-Situ refueling.
+
+* **Thresomin**: A small 3 km across moon, (or perhaps the largest moonlet), made of rock with some volatile ores, orbiting in a 3:1 resonance with Statmun and Mesbin's rotation.
+
+* **Graymun**: A Mun-sized moon.
+
+* **Kerbmun**: A Kerbin-sized habitable world with oceans, continents, and some oxygen.
+
+* **Troymin**: A minor moon orbiting in the same orbit as Kerbmun as a trojan. Composed of rock with significant volatile ores as well.
+
+* **Derbin**: The binary companion to Mesbin, a super-kerbin-mass Venus-like planet.
+
+* **Derminmus**: The small chocolate-minty satellite of Derbin, and again quite rich in volatiles.
+
+*The moonlet system of Mesbin, when (too) many asteroids are tracked*
+
+![https://media.discordapp.net/attachments/366324807832305675/512790464290881565/unknown.png](https://media.discordapp.net/attachments/366324807832305675/512790464290881565/unknown.png)
+
+Mesbin also contains several moonlet groups of small asteroid-like objects thought to have originated from the body that Statmun was once a part of. These chunks of metal and rock orbit between Mesbin's exosphere and Graymun, with a few stragglers further out and a few terrifying diving asteroids which skim the surface of Mesbin. The latter group has caused some damage to Mesbinite surface settlements in the past, and one of the duties of a Mesbin Space Program is the tracking and redirection of potentially hazardous moonlets. These moonlets provide a significant source of raw materials including the volatile ore neccessary to refine rocket fuel, and as such they make excellent fuel stations.
+
+The minor moons Thresomin and Troymin are also excellent fuel stations for those space programs that don't wish to trifle around with little moonlets--from their spectrums it has been determined that they are rich in volatile ores!
+
+# Geology
+
+Mesbin is an internally active world with active volcanism, plate tectonics, and other geological processes.
+
+![https://media.discordapp.net/attachments/366324807832305675/512746934419587075/Screen_Shot_2018-11-15_at_4.52.35_PM.png?width=701&height=564](https://media.discordapp.net/attachments/366324807832305675/512746934419587075/Screen_Shot_2018-11-15_at_4.52.35_PM.png?width=701&height=564)
+
+*The Great Canyon*
+
+
