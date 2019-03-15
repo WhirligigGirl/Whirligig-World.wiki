@@ -1175,3 +1175,246 @@ Kerbmun will be the first to be settled. You can't breathe there without oxygen 
 it's a little warmer than Kerbin and the changes in temperature will be foreign to most Mesbinites who live in well climate-controlled space-age cities.
 
 but all you need to live is the technology to produce oxygen
+
+GPD: "But is it habitable (as in if you kickstart plantlife somehow?)"
+
+There's already grass on land, probably some things that you would call bugs, and a rich marine ecosystem
+
+Kerbals will find it easy to terraform. there's enough CO2 for plants to survive easily, and there's plenty of kerbin plant species to plant. As trees and kerbin-grass cover the landscape, (ruining the native environments, of course), Kerbmun will get greener and over time it will become more breathable
+
+GPD: "Some good old Planetary ecosystem factory reset"
+
+it will take a while for that to happen on its own, so Kerbals might set up oxygen-producing factories which convert ocean water into hydrogen and oxygen. The hydrogen must be safely stored or used up by nuclear rockets in space, not on Kerbmun itself or in too low an orbit
+
+One problem stopping Kerbals from colonizing Kerbmun with Kerbin plant life is their reliance on elements which are rare in the Mesbin system, such as phosphorus and sulfur (Vital Elements, if you remember that old plan)
+it will have to be shipped in from elsewhere in the Kaywell system.
+
+but eventually Kerbmun will truly be a second Kerbin.
+
+GPD: "Why are they so rare in the system?"
+
+just bad luck
+
+The next logical step after Kerbmun will be Valyr. It doesn't (and will probably never) have a breathable atmosphere, it's all hydrogen. but there IS water
+
+a LOT of it
+
+even if it is a bit more like bleach than water
+
+again, like Kerbmun, there is a native aquatic ecosystem, but very little is living on the land.
+
+Valyr's oceans are very deep, and only around shores do you get coral reef-like ecosystems where there's enough sunlight for plants to live. They convert methane gas into hydrogen gas, animals do the reverse.
+
+Valyr is easy to land stuff on, but incredibly difficult to launch from
+
+GPD: "Wait. 'Animals' that [breathe] methane. That works?"
+
+according to a paper I read once, yes. instead of carbon dioxide and oxygen, you can use methane and hydrogen for an analogous process. This applies to planets with majority hydrogen atmospheres.
+
+Oshan will also be colonized at the same time as Valyr. Its ice is frozen at the surface for the most part, but the ice is very thin in places, and cool saltwater can be easily extracted. The glacial seas are very shallow, so despite the ice there's a lot of photosynthesis and life going on. In my headcanon, this is the place you're most likely to find sentient or sapient animals.
+
+Snails: "Oh Oshan has life?"
+
+It's got oxygen :D 
+
+GPD: "Will kerbals have a talk with humanoid polar bears"
+
+not polar bears. more like seals. aquatic things. think dolphins. sea creatures with some tool use and society, but no civilization.
+
+I won't elaborate too much because sentient life on Oshan is not hard-canon, just headcanon. It's up to your imagination as much as mine at this point.
+
+Egad isn't a very nice place to live, if even a little bit of atmosphere makes it through the airlock cycles, you could get chlorine poisoning. Still, there's plenty of subterranean water and ice, and lots and lots of polar ice, so maybe there will be a small settlement or base, a scientific nature preserve.
+
+Lito's atmosphere will protect from Reander's saturnian levels of radiation. Dakkonme and Totooa are good enough places to put up bases for scientific research, as is Yawer, but these will be less bustling settlements as industrial and scientific colonies. Huge amounts of power can be generated between Yalthe and/or Yokane and Reander's surface, in a process which is also possible on Io/Jupiter. While those moons are unlikely to have permanent settlements of any kind, they are geologically very interesting places that will see many expeditions. Harvesting electrical power from the magnetic field between Yalthe and Reander will net a colony on Lito or the other moons a LOT of economic power.
+
+Tannor, like the icy moons of Reander, will be reasonably good locations for settlements, with the added benefit of LOTS of solar power compared to the outer planets.
+
+Snails: "Bring sunglasses."
+
+Imterril is a terrible place for a colony in the near term. A HUGE amount of any colony's power must be spent on refrigeration, and there's nothing really interesting in that boiling water. Another place to be mostly ignored by settlers and explored only by short expeditions. Its bulk of volatiles is impressive, but it's the same composition as Tannor, and it's MUCH easier to get stuff from Tannor.
+
+Shol will be explored mostly through probes, there's really no reason to go down there unless you're a miner looking for near-Shol asteroids with metal motherlodes.
+
+(Or perhaps if you're getting a gravity assist, but it's hard to imagine needing one that you couldn't get from less dangerous destinations.)
+
+I forgot to mention Derbin and Derminmus
+
+Derminmus has some fairly unique minerals to the Mesbin system, and as much volatiles as Thresomin and Troymin, but with enough gravity you could actually stand up and build domed cities.
+
+Derbin is as hard to leave as Valyr, but it has some bonuses at the late stage of colonization--it has lots of water, albeit in the form of vapor--and the highlands are actually at habitable temperatures and pressures. The air is not breathable, but it's got lots of ores for building stuff and it may even have groundwater. Instead of using boats to cross oceans between continents, you would cross the hot clouds between the continents on airships. (Or just planes I guess :v)
+
+Graymun is about as easy to settle as Mesbin--it's not ideal, but the technology is already there and it's nearby.
+
+Well before all of Kaywell is colonized, Gememma's planets will begin to be colonized as well.
+
+Snails: "*gememma colonization delayed as the mesbinites groan and plan for reander infrastructure first*"
+
+Ammenon isn't a great place to go except for solar power, which is actually quite an issue around Gememma with its lower energy per photon. There will be settlements devoted to maintaining the solar energy collectors, and keeping them alive won't be too hard with all that water ice along the backside.
+
+Lowel is the best place to colonize outside of Kerbmun.
+
+In fact in some ways it's easier, a Kerbal could breathe on Lowel.
+
+Lowel used to be inhabited by a technological civilization--less advanced than the Mesbinites by this time. It also has a vast ecosystem, the only true land ecosystems in the whole binary system.
+it's mostly a desert as there's not much ocean to get rain from, but oases near lakes still thrive.
+
+And plants which even strongly resemble food grow along the canals--ancient irrigation systems built by the previous inhabitants of Lowel.
+
+There is much to be learnt about the ancient Lowellians.
+
+resembling paleontology more than archaelogy--the Lowellians have been gone for longer than modern Kerbals have existed as a species.
+
+SnailsAttack: "never thought your system would have more inhabited worlds than mine. would the lowellians have originated on lowel?"
+
+yes.
+
+well.
+
+;)
+
+Lowellians had invented space travel, and their satellites are some of the most well preserved artifacts of their civilization. Only a few remain in Lowel orbit--Ollym tends to disrupt the low orbits and Gememma disrupts the high orbits. but scattered in the rest of the Gememma system are remanants of probes and spacecrafts. perhaps there is some lost crewed mission, one chance to find a preserved Lowellian as they really were in ancient times.
+
+(I actually plan to add them as easter eggs)
+
+Lowel is the true gem of Gememma--and even Kaywell for that matter. Lowel would end up being preserved as a research planet despite it being the best planet for colonization in the whole system.
+
+Gannovar is a possibility for a colony. It's in the habitable zone and you'd be able to breathe there, but the only solid ground is glaciers which freeze and melt depending upon where Gannovar is in its eccentric orbit. And it's ocean for a good deal of the planet's volume. Colonies will float in Gannovar's oceans. There's life here, and a substantial amount of oxygen as a result, which implies that there must be a solid rocky surface and black smokers deep enough down--like what's inside Europa, Enceladus, (and Vall and Eeloo and Dakkonme and Totooa)
+
+if submarines can get down deep enough, they could mine the surface for building materials and the colony could be self-sustaining.
+
+Gannovar, Kerbmun, and Lowel are the only oceans you'd want to swim in at all--debatable for polluted Lowel.
+
+Beagrid is a possible candidate for life in the Mandrake/Rutherford system, but no better than Dakkonme. It and the other Mandrake/Rutherford satellites could be colonized if Saturn's big moons can be.
+
+Pragnik could be colonized if Pluto can be, too.
+
+Ollym can be colonized too, it's just as good as Mars, and a good place to build if you're afraid of touching Lowel--maybe even a place to terraform in the long term. Unlike Valyr and Derbin which have huge unweildy atmospheres, Ollym is a martian clean slate for the most part.
+
+So the main worlds of the future Kaywell/Gememma system will be Mesbin, Kerbmun, Derbin, and Valyr. These places have the potential to grow to be like additional Kerbins given time and developments. These will be more than colonies--they will be true homes, sovereign worlds with their own nations and cultures and histories.
+
+other worlds will be never quite get going, because they'll never be better to live in than the "home"worlds, and won't have the cultural and historical significance of Mesbin. Graymun, Derbin, Etrograd, Tannor, Egad, Lito. Some of these may still be important and have a significant civilian non-industrial population, and even tourism. Some of them will be nations of their own, not colonies, with their own militaries and scientific fleets. Gannovar, Ollym, and Ammenon in the Gememma system. 
+
+Oshan is somewhere between Main World and secondary world. Oshan never has as much of a stake in history as the Main Worlds will, but it is a world of its own. Here, kerbals will play out true colonialism, where unlike the rest of the system excepting Lowel, there's a real stake in industrial activities and settlements on Oshan--the lives and ecosystems of Oshan's aquatic life is at stake.
+
+Then there's minor settlements and industrial parks. Living there is more like living on an offshore oil rig or a space station that just happens to be on a planet. The minor planets and moons, and any potential gas giant floating habitats will be relatively unimportant, with few permanent residents.
+
+Over the timescales of solar system colonization, it's also entirely possible that other Kerbal populations across the Interstellar Consortium may come to contact Mesbin. and certainly limited interstellar probes will eventually be launched. maybe even recontact with Kerbin could be made
+
+Adstriduum: "Perhaps the Kerbals in [Adstriduum Planet Pack] will make first contact with the Mesbinites from Mesbin in the [Gregrox-Adstriduum Planet Pack] system"
+
+Snails: "*makes your system canon in my *[unrealistic]* pack just to bug the shit out of you.* and by extent
+taurus [a *very* unrealistic world.]"
+
+If your system is part of the interstellar consortium, I must acknowledge at least a version of it. I can headcanonize it into a more realistic version if I want though! I mean I don't have to acknowledge it, but I'd like to set a precedent of lore-compatibility in addition to gameplay compatibility.
+
+--------
+
+Feb/28/2019
+
+From Snails:
+
+![https://media.discordapp.net/attachments/366324807832305675/550561599501631508/Screen_Shot_2019-02-28_at_1.14.04_AM.png?width=252&height=393](https://media.discordapp.net/attachments/366324807832305675/550561599501631508/Screen_Shot_2019-02-28_at_1.14.04_AM.png?width=252&height=393)
+
+--------
+
+March/06/2019
+
+an example of a creative liberty I have taken
+
+I know now that the planetary formation of the Kaywell system is quite implausible.
+
+Super-Earths and gas giants don't usually co-exist in the form we see in WW.
+
+in addition, the planet directly before Gememma should be the smallest, as that orbit ought to have been wiped clear of planet-forming gas and dust long ago
+
+but the system is already mostly finished, it's waaaay too late for a redesign pass now.
+
+but I also do my best to make sure everything else is realistic wherever I can.
+
+the question of authenticity is, "does this planetary system adequeately simulate what it'd be like if there was a space program here?" Because obviously if you have a totally unstable system with arbitrary soi boundaries and impossible planets then there is no real-world counterpart to this, there's no educational value there.
+
+so I guess what I really mean is
+
+is it educational? And also, does it conflict with my education?
+
+a realistic solar system design can do two valuable things
+
+it can educate people who use it. It can tell you "this is how it would be if things were like this" and in some way this will relate to some real planets and moons somewhere in the universe.
+
+and on the other hand it can allow people who already know the things to be learned, to enjoy the thing without feeling like they have tonnes of nitpicks
+
+One of the things I really pride myself in with respect to realism is that it's somewhat educational
+
+which is kind of the heart and soul of KSP from my perspective
+
+just as playing on Kerbin will tell you how rockets and orbital mechanics works, playing on Mesbin will teach you some things about centrifugal forces and gravity and will sort of let you intuit the property of apparent gravity reduction near orbital velocity.
+
+Sometimes systems are built to demonstrate something in particular
+
+Tyepolbynar's moons sort of represent the range of possibilities for warm-jupiter moons. There's JifGif, which takes the cometary approach of deep-frying itself in a dark, non-volatile crust. then there's Imterril, which just entirely melted and vaporized into a steamball. then there's tannor, which was so reflective that it never went below freezing. and etrograd and aerious represent captured bodies
+
+----------
+
+March/08/2019
+
+Little bit of Whirligig World lore I thought about last night
+
+So like, from a legal perspective, Statmun is considered Aetheris Mons
+
+and thus a mountain on Mesbin
+
+and the way land claims work is that claims generally are columns of land going straight down to the core of Mesbin.
+
+so this dude gets a piece of land and innocently claims the land under Statmun as his own
+
+so now he owns statmun legally
+
+and he's like really anti-trespassing
+
+so whenever you fly to Statmun for the first time, the Kerbal--Gabbal Fredrodi Kerman--just decides to take pot shots at Statmun trying to hit your ship
+
+Most of the time he shoots straight at Statmun from directly beneath it
+
+but one time he stands just far enough west of statmun that when he fires his gun, the bullets crash back down at the same speed they were fired at, and he gets ded
+
+GPD: "Lol. That's one way to die I guess."
+
+It occurs to me that this method of land claiming might not actually work on Mesbin
+
+it works on Earth because people mostly just use the surface for habitation
+
+but on Mesbin, if you have a cave that like folds around and goes down and there's bits that "overlap" seen looking down towards Mesbin's center, then someone would own both bits of the cave
+
+maybe there's instead like
+
+you don't own the stuff by default, you own volumes, not areas, of Mesbin
+
+(and of course in the communist city-states no one owns land)
+
+GPD: "Wait. There your society is communist?"
+
+Zaffre: "Of course! That's how they get their launch dates on time."
+
+There's a few major nations and many many city states. there's a communist utopia in there somewhere ~~because that's how far left I am.~~
+
+GPD: "China communist or soviet communist?"
+
+Neither.
+
+neither are true communist, they're both more like fascism. not even close to communism really. in communism, the government is hands off. just like in a free-market capitalism. neither capitalism or communism proper has ever really been done on a large scale. communism is how small societies generally run. just by accident
+
+no one called it that, it's just the nature of how small groups of people operate transactions without money--no "barter" just social credit. the trick is, can communism work as a large-scale economic system? I don't know, but I am skeptical
+
+Thomas P.: "And thats why you cannot implement communism at the government level (and therefor why "communist" states aren't really communist): It is a form of society not a form of government"
+
+exactly
+
+Communism versus capitalism is about economy, not government. governments can be on a spectrum of hands off to hands on. A moderately strong government with some capitalism and some communism would be socialism. a super strong government with some capitalism and some communism might be considered fascism, or at least authoritarian. anyway there's all sorts of government and economic systems on Mesbin.
+
+mostly as small city states.
+
+I think probably there's a "call-themselves-communist-really-authoritarian" nations that's a major power, just because 1960s geopolitical analogy is fun for a space program game. maybe the southern nation that is aggressive towards mesomesbin from the Mission of Gravity MH-pack. there has to be a competing ideology somewhere--nations with democratic values and similar economic systems are generally friendly and allied. two authoritarian states may have the same ideology but hate each other, but doing that would mean the space program is owned by an authoritarian state and if that's your headcanon, then fine, but it's not mine.
+
+The space program is officially the Mesbin Space Probe Company, which implies it's a capitalist agency in a capitalist nation.
+
+but I've also used Mesbin Space Probe Conglomerate, which is more neutral. or Mesbin Space Probe Commission, which is definitely some kind of government thing. Maybe I should do a few different space program flags.
