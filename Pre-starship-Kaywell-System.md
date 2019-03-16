@@ -9,4 +9,4 @@
 * Kaywell Ae (Reander) Discovered by radial velocity.
 
 * Kaywell B. (Gememma). Discovered by direct imaging.
-* Kaywell Bb (Mandrake). Discovered by radial velocity.
+* Kaywell Bb (Mandrake and Rutherford). Discovered by radial velocity.
