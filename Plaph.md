@@ -5,10 +5,7 @@ Name: Plaph
 # Physical Properties
 
 * Diameter = 9000
-* Mass = Mass in kg.
 * Surface Gravity = 0.0045
-* Albedo = (If applicable)
-* Rotation Period = In seconds.
 
 # Orbital Properties
 
