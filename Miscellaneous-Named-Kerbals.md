@@ -60,3 +60,8 @@ Newfort was a physicist who proposed the existence of a Gememman Aether, and acc
 
 Stern Kerman was an astronomer at the Donklan Equatorial Observatory, who made many discoveries relating to outer kaywell system minor bodies. His insistence that Pragnik is, in fact, a planet, has stirred up a decades old and quite useless debate about the definition of planet vs dwarf planet vs minor planet.
 
+# Gabbal Fredrodi Mesbalite
+
+Gabbal Fredrodi Mesbalite was a landlord for the Izreek Appartment Complex and owned many hundreds of cubic kilometers of land, including the land directly underneath Statmun. According to the land ownership laws of the region, land ownership is defined by surface area, not volumes. Since Statmun is ~~geo~~mesbographically considered a mountain (Aetheris Mons), he therefore claims ownership of Statmun.
+
+When he heard of the first spacecrafts to visit Statmun, he attempted to shoot them out of the sky with his shotgun. The subsequent bullet rain killed him.
