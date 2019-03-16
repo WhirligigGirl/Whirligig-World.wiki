@@ -93,5 +93,3 @@ Mesbin is an internally active world with active volcanism, plate tectonics, and
 ![https://media.discordapp.net/attachments/366324807832305675/512746934419587075/Screen_Shot_2018-11-15_at_4.52.35_PM.png?width=701&height=564](https://media.discordapp.net/attachments/366324807832305675/512746934419587075/Screen_Shot_2018-11-15_at_4.52.35_PM.png?width=701&height=564)
 
 *The Great Canyon*
-
-
