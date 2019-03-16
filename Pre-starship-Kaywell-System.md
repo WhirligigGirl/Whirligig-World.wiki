@@ -6,7 +6,7 @@
 * Kaywell Ad (Mesbin) Discovered by transit.
 * -Kaywell Ad I (Derbin) Discovered by transit.
 * Kaywell Af (Valyr) Discovered by radial velocity.
-* Kaywell Be (Reander) Discovered by radial velocity.
+* Kaywell Ae (Reander) Discovered by radial velocity.
 
 * Kaywell B. (Gememma). Discovered by direct imaging.
 * Kaywell Bb (Mandrake). Discovered by radial velocity.
