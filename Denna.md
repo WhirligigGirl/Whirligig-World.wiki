@@ -7,14 +7,11 @@ Name: Denna
 * Diameter = 10000
 * Mass = Mass in kg.
 * Surface Gravity = 0.0055
-* Albedo = (If applicable)
-* Rotation Period = In seconds.
 
 # Orbital Properties 
 
 * Parent Body = Valyr
 * Semi Major Axis = 6,750,400 meters
-* Orbital Period = *
 * Eccentricity = 0.0001
 * Inclination = 0.001 degrees
 * Mean Anomaly At Epoch = 0 degrees
