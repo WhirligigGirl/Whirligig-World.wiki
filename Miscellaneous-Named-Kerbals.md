@@ -2,7 +2,7 @@
 
 # Fophie Kerman.
 
-*Fophie Kerman was an astronomer specializing in nebular spectroscopy, who was among the discoverers of the Great Comet. She was the first to track its orbit and predict its next appearance, and 30 years after her death, the comet 1P was named after her--1P/Fophie.*
+*Fophie Kerman was an astronomer specializing in nebular spectroscopy, who was among the discoverers of the Great Comet. She was the first to track its orbit and predict its next appearance, and 30 years after her death, the comet 1P was named after her--1P/Fophie.* She had only one arm and no legs due to contracting a fungal disease in her youth.
 
 # Bilburry Kerman
 
@@ -50,13 +50,13 @@ Bickorabne was a planetary astronomer who searched for celestial bodies around G
 
 # Beagrid Kerman
 
-Beagrid Kerman was the mother of Bickorabne Kerman, and the namesake of the satellite Beagrid.
+Beagrid Kerman was the mother of Bickorabne Kerman, and the namesake of the satellite Beagrid. Her favorite hobbies are knitting and cave-painting.
 
 # Newfort Kerman
 
-Newfort was the lead astronomer at the Dolgoch Observatory, who proposed the existence of a Gememman Aether, and accidentally discovered Pragnik.
+Newfort was a physicist who proposed the existence of a Gememman Aether, and accidentally discovered Pragnik while searching for his aether with the Dolgoch Observatory's telescopes. When he lost a quite hefty bet regarding the existence of the Gememman Aether, he was forced to quit his job to pursue a more profitable job as an Agricultural Engineer.
 
 # Stern Kerman
 
-Stern Kerman was an astronomer at the Donklan Equatorial Observatory, who made many discoveries relating to outer kaywell system minor bodies.
+Stern Kerman was an astronomer at the Donklan Equatorial Observatory, who made many discoveries relating to outer kaywell system minor bodies. His insistence that Pragnik is, in fact, a planet, has stirred up a decades old and quite useless debate about the definition of planet vs dwarf planet vs minor planet.
 
