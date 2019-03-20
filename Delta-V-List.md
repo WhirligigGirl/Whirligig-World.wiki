@@ -21,6 +21,7 @@ Until I get a finalized Delta-V map, here is an empirical list of the delta-v to
 * Flyby: 2477 m/s
 * Orbit: 1137 m/s
 * Total: 3614 m/s
+* Landing: 637 m/s
 
 **TROYMIN**
 * Flyby: 3861 m/s
@@ -48,3 +49,4 @@ Until I get a finalized Delta-V map, here is an empirical list of the delta-v to
 * Nominal Flyby is a flyby which puts the apoapsis of the transfer orbit at the altitude of the target body. It may be possible to get a close flyby or collision with a lower transfer apoapsis (and thus lower delta-v) depending upon the specifics of the transfer.
 * Visiting planets below Mesbin should require no more than the Kaywell-Sundive Delta-v, and visiting planets above Mesbin should require no more than the Kaywell-Escape Delta-v.
 * These numbers don't account for plane change maneuvers which may be necessary.
+* Landing Delta-V on Thresomin, Troymin, and Statmun are all negligible, on the order of a few dozen meters per second or less. Landing Delta-V on Kerbmun and Derbin are negligible due to atmospheres. Therefore, only Graymun's landing delta-v is shown (And is an overestimate of what is needed with a more efficient landing profile than what I used)
