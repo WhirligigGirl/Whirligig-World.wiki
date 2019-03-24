@@ -101,3 +101,20 @@ Until I get a finalized Delta-V map, here is an empirical list of the delta-v to
 * Landing: Less than 1024 m/s with Aerobraking
 * Takeoff: 1044 m/s
 
+**Manonam**
+
+* Landing or Takeoff: 355 m/s
+
+**Egad**
+
+* Landing: Negligible with Aerobraking
+* Takeoff: 2028 m/s
+
+**Yeerbor**
+
+* Landing or Takeoff: 173 m/s
+
+**Lito**
+
+* Landing: Considerably less than 2494 m/s with Aerobraking.
+* Takeoff: 2589 m/s
