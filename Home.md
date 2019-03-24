@@ -5,6 +5,21 @@ This wiki contains technical information, worldbuilding lore, behind-the-scenes 
 
 Whirligig World is a planet pack mod for Kerbal Space Program which replaces the stock solar system and introduces a new one, all accessible from the surface of an airless absurd pancake planet. 48 celestial bodies in total as of v0.8.0 make up the Kaywell/Gememma binary system. There are two stars, fourteen planets, seventeen major moons, and fifteen minor planets.
 
+# Miscellaneous Articles:
+
+* Settings.cfg: https://github.com/GregroxMun/aWhirligigWorld/wiki/Settings.cfg-File-and-Options
+* Delta-V List: https://github.com/GregroxMun/aWhirligigWorld/wiki/Delta-V-List
+* Asteroid Changes: https://github.com/GregroxMun/aWhirligigWorld/wiki/Asteroids
+* Kronometer Calendar/Clock: https://github.com/GregroxMun/aWhirligigWorld/wiki/Kronometer-Support-and-The-Mesbin-General-Calendar
+* Name Pronounciation Guide: https://github.com/GregroxMun/aWhirligigWorld/wiki/Pronounciation-Guide
+
+
+# Lore Articles:
+
+* Mandrake Kerman and Rutherford Kerman: https://github.com/GregroxMun/aWhirligigWorld/wiki/Mandrake-Kerman-and-Rutherford-Kerman
+* Miscellaneous Named Kerbals: https://github.com/GregroxMun/aWhirligigWorld/wiki/Miscellaneous-Named-Kerbals
+* Discord Channel Lore and Design Miscellany Dumps: https://github.com/GregroxMun/aWhirligigWorld/wiki/Discord-Channel-Lore-and-Design-Miscellany-Dumps
+
 # Celestial Bodies:
 
 ***Kaywell***
