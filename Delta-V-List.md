@@ -50,3 +50,54 @@ Until I get a finalized Delta-V map, here is an empirical list of the delta-v to
 * Visiting planets below Mesbin should require no more than the Kaywell-Sundive Delta-v, and visiting planets above Mesbin should require no more than the Kaywell-Escape Delta-v.
 * These numbers don't account for plane change maneuvers which may be necessary.
 * Landing Delta-V on Thresomin, Troymin, and Statmun are all negligible, on the order of a few dozen meters per second or less. Landing Delta-V on Kerbmun and Derbin are negligible due to atmospheres. Therefore, only Graymun's landing delta-v is shown (And is an overestimate of what is needed with a more efficient landing profile than what I used)
+
+#Liftoff/Landing Delta-v
+
+*Approximate delta-v for liftoff/landing on various planets and moons in the system. Calculated with a Liftoff Calculator based upon equations found on Nyrath's Atomic Rockets website, so take these (especially the atmospheric values) with a grain of salt.*
+
+**Imterril**
+
+* Landing: Negligible with Aerobraking
+* Takeoff (Atmosphere Approx): 21 km/s
+* Takeoff (Vacuum): 2611 m/s
+
+**Tannor**
+
+* Landing or Takeoff: 800 m/s
+
+**Etrograd**
+
+* Landing or Takeoff: 360 m/s
+
+**1 Wers**
+
+* Landing or Takeoff: 125 m/s
+
+**1 Vizea**
+
+* Landing or Takeoff: 66 m/s
+
+**Graymun**
+
+* Landing or Takeoff: 721 m/s
+
+**Kerbmun**
+
+* Landing: Negligible with Aerobraking
+* Takeoff: 3300 m/s
+
+**Derbin**
+
+* Landing: Negligible with Aerobraking
+* Takeoff: 8738 m/s
+
+**Valyr**
+
+* Landing: Negligible with Aerobraking
+* Takeoff: 7630 m/s
+
+**Oshan**
+
+* Landing: Less than 1024 m/s with Aerobraking
+* Takeoff: 1044 m/s
+
