@@ -24,7 +24,7 @@ Unfortunately as of now there is no way to change the name of asteroid spawns to
 
 **CARBONACEOUS ASTEROID**
 
-*These asteroids are found generally in the middle and outer system. Largely rocky in composition, these asteroids also contain large amounts of water ice and carbon. The asteroids 1 Wers and 3 Rik are both Carbonaceous asteroids. Thresomin and Troymin share similarities with these asteroids as well.*
+*These asteroids are found generally in the middle and outer system. Largely rocky in composition, these asteroids also contain large amounts of water ice and carbon. The asteroids 1 Wers, 3 Rik, and the moon Yeerbor are all Carbonaceous asteroids. Thresomin and Troymin share similarities with these asteroids as well.*
 
 * Density: 2.3 g/cm^3
 * Minimum Diameter: 0.35 meters
@@ -51,3 +51,25 @@ Unfortunately as of now there is no way to change the name of asteroid spawns to
 * Maximum Diameter: 150 meters
 * Ore Range: 0.5% - 5%
 * Major CRP Resources: MetallicOre, RareMetals, ExoticMinerals, Rock, Silicates.
+
+# Asteroid Orbital Groups
+
+Asteroids can be found across the system in various populations.
+
+**Mesbin**: Mesbin has a diffuse ring system of thousands of moonlets of Metallic, Stony, and Carbonaceous composition. Most of the moonlets are focussed in a ring between Statmun and Graymun, but there are a few "stragglers" that orbit below Statmun on orbits which come dangerously close to striking the surface, and a few that orbit in excited orbits beyond Graymun. Thresomin is considered to be the largest of this population. Mesbin also has Trojan camps 60 degrees ahead of and behind its orbit. 1 Wers/Vizea is the largest of the trojan population (for any planet).
+
+**The Main Belt**: A belt of mostly metallic and stony asteroids exists between Shol and Tyepolbynar. It is the largest population of debris in the system.
+
+**Trojans**: Shol has trojan camps of metallic and stony asteroids. The stony asteroids may have enough ore to be useful for refueling down at Shol. Shol has no moons or moonlets of its own, save for the possibility of capturing a Main Belt asteroid. Tyepolbynar, Mesbin, and Valyr also have trojan asteroids of stony, carbonaceous, and metallic compositions. Reander's trojans are mostly carbonaceous and icy in composition.
+
+**Trans-Planetary Asteroids:** In our solar system, these might be called Centaurs--or perhaps Near-Earth-Asteroids. These asteroids are found on eccentric, inclined orbits between Mesbin, Valyr, and Egad. They are mostly stony, though there are a few metallic, carbonaceous, and even icy asteroids.
+
+**Egad-Reander Belt**: A belt between Egad and Reander. This asteroid belt is split into two populations, a denser outer population of mostly carbonaceous and icy asteroids with a few stony asteroids, and an inner population of mostly stony asteroids with a few carbonaceous and metallic asteroids.
+
+**Comets**: Comets are icy asteroids which are found on eccentric, inclined orbits. They may be found beyond Gememma--which have periods so long they're considered aperiodic, or nearby Gememma or closer, in which they are considered Periodic comets. 1P/Fophie is the only known large member of this group.
+
+**Gememma-Orbiting**: Gememma has a few populations of asteroids of its own. Below Ammenon are the Sub-Ammenon Objects, which are mostly metallic and stony. The scattered belt is a cloud of objects between Ammenon and Mandrake/Rutherford. They may have inclinations from 0 to 90 degrees and may be of any composition, with stony and metallic asteroids more common lower down and icy and carbonaceous asteroids more common further up. Gememma also has icy comets in eccentric orbits.
+
+**Trans-Lowel/Ollym**: These objects are found on orbits which cross Lowel and Ollym and share roughly the same inclination and low eccentricities.
+
+**Trans-Mandrake/Rutherford**: Mostly Carbonaceous and Icy asteroids which orbit near Mandrake/Rutherford.
