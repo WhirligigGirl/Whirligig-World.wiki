@@ -62,7 +62,7 @@ Asteroids can be found across the system in various populations.
 
 **Trojans**: Shol has trojan camps of metallic and stony asteroids. The stony asteroids may have enough ore to be useful for refueling down at Shol. Shol has no moons or moonlets of its own, save for the possibility of capturing a Main Belt asteroid. Tyepolbynar, Mesbin, and Valyr also have trojan asteroids of stony, carbonaceous, and metallic compositions. Reander's trojans are mostly carbonaceous and icy in composition.
 
-**Trans-Planetary Asteroids:** In our solar system, these might be called Centaurs--or perhaps Near-Earth-Asteroids. These asteroids are found on eccentric, inclined orbits between Mesbin, Valyr, and Egad. They are mostly stony, though there are a few metallic, carbonaceous, and even icy asteroids.
+**Trans-Planetary Asteroids:** In our solar system, these might be called Near-Earth-Asteroids. These asteroids are found on eccentric, inclined orbits between Mesbin, Valyr, and Egad. They are mostly stony, though there are a few metallic, carbonaceous, and even icy asteroids.
 
 **Egad-Reander Belt**: A belt between Egad and Reander. This asteroid belt is split into two populations, a denser outer population of mostly carbonaceous and icy asteroids with a few stony asteroids, and an inner population of mostly stony asteroids with a few carbonaceous and metallic asteroids.
 
