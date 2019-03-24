@@ -2,9 +2,11 @@ Whirligig World makes several major changes to the stock [asteroid](https://wiki
 
 Asteroids now come in more varied sizes (up to ten times larger) and come in varied, more realistic densities. Each type of asteroid has different amounts of Ore, and when Community Resources Pack is installed, different levels of various resources.
 
-# Unrealism Patch
+Moving the largest and most massive E-class asteroids is now an exercise in futility without very high-power propulsion systems, while moving more reasonably sized A-class asteroids is a suitable challenge.
 
-The WhirligigWorld/settings.cfg file contains a setting which allows the user to reduce the density and size scales of asteroids to more stockalike density. The different asteroid densities and compositions remain, but the densities are multiplied by 0.01 to get more in line with the default asteroid density of 0.03 g/cm^3.
+**Unrealism Patch**
+
+...Unless you don't like a realistic challenge. The WhirligigWorld/settings.cfg file contains a setting which allows the user to reduce the density and size scales of asteroids to more stockalike density. The different asteroid densities and compositions remain, but the densities are multiplied by 0.01 to get more in line with the default asteroid density of 0.03 g/cm^3.
 
 # Identifying Asteroids
 
