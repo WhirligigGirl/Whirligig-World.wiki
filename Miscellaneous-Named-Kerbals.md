@@ -2,11 +2,11 @@
 
 # Fophie Kerman.
 
-*Fophie Kerman was an astronomer specializing in nebular spectroscopy, who was among the discoverers of the Great Comet. She was the first to track its orbit and predict its next appearance, and 30 years after her death, the comet 1P was named after her--1P/Fophie. She had only one arm and no legs due to contracting a fungal disease in her youth.*
+Fophie Kerman was an astronomer specializing in nebular spectroscopy, who was among the discoverers of the Great Comet. She was the first to track its orbit and predict its next appearance, and 30 years after her death, the comet 1P was named after her--1P/Fophie. She had only one arm and no legs due to contracting a fungal disease in her youth.
 
 # Bilburry Kerman
 
-*Bilburry was a kaywellian astronomer living in Podbaston City who devoted his short, diseased life to understanding the nature of stars. His work on sunspots was transformative, and as the first Mesbinite to suggest that perhaps Kaywell and other stars were not "burning masses of cave cheese" and were, in fact, being powered by nuclear reactions. During his solar observations, he also discovered a tiny asteroid transiting the disk of Kaywell, and then projected that it would later go in front of Shol. He would never live to see his asteroid, Wolda, confirmed--the atmosphere of Podbaston City was tragically vented into space by a malfunctioning AtMoCo sensor.*
+Bilburry was a kaywellian astronomer living in Podbaston City who devoted his short, diseased life to understanding the nature of stars. His work on sunspots was transformative, and as the first Mesbinite to suggest that perhaps Kaywell and other stars were not "burning masses of cave cheese" and were, in fact, being powered by nuclear reactions. During his solar observations, he also discovered a tiny asteroid transiting the disk of Kaywell, and then projected that it would later go in front of Shol. He would never live to see his asteroid, Wolda, confirmed--the atmosphere of Podbaston City was tragically vented into space by a malfunctioning AtMoCo sensor.
 
 # Gadgaster Mesoman
 
