@@ -2,7 +2,7 @@
 
 # Fophie Kerman.
 
-*Fophie Kerman was an astronomer specializing in nebular spectroscopy, who was among the discoverers of the Great Comet. She was the first to track its orbit and predict its next appearance, and 30 years after her death, the comet 1P was named after her--1P/Fophie.* She had only one arm and no legs due to contracting a fungal disease in her youth.
+*Fophie Kerman was an astronomer specializing in nebular spectroscopy, who was among the discoverers of the Great Comet. She was the first to track its orbit and predict its next appearance, and 30 years after her death, the comet 1P was named after her--1P/Fophie. She had only one arm and no legs due to contracting a fungal disease in her youth.*
 
 # Bilburry Kerman
 
