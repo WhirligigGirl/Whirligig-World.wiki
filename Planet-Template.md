@@ -6,7 +6,7 @@ Name: Name.
 
 *description text from WhirligigWorld/KopernicusFiles/System/00-System/Descriptions.cfg*
 
-#Physical Properties
+# Physical Properties
 
 * Diameter = Radius * 2, in meters.
 * Mass = Mass in kg.
@@ -14,7 +14,7 @@ Name: Name.
 * Albedo = (If applicable)
 * Rotation Period = In seconds.
 
-#Orbital Properties
+# Orbital Properties
 
 * Parent Body = Parent
 * Semi Major Axis = In meters. (In kau--1/10th of an au)
@@ -25,7 +25,7 @@ Name: Name.
 * Argument of Periapsis = In Degrees
 * Longitude of Ascending Node = In Degrees
 
-#Atmospheric Properties
+# Atmospheric Properties
 
 (If applicable)
 
@@ -44,7 +44,7 @@ Other:
 * Temperature ASL: Celsius
 * Atmosphere Limit: in meters.
 
-#Moons
+# Moons
 
 * **Moon_1**
 * **Moon_2**
