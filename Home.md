@@ -16,6 +16,7 @@ Whirligig World is a planet pack mod for Kerbal Space Program which replaces the
 
 # Lore Articles:
 
+*Just for fun* 😉 
 * Mandrake Kerman and Rutherford Kerman: https://github.com/GregroxMun/aWhirligigWorld/wiki/Mandrake-Kerman-and-Rutherford-Kerman
 * Miscellaneous Named Kerbals: https://github.com/GregroxMun/aWhirligigWorld/wiki/Miscellaneous-Named-Kerbals
 * Discord Channel Lore and Design Miscellany Dumps: https://github.com/GregroxMun/aWhirligigWorld/wiki/Discord-Channel-Lore-and-Design-Miscellany-Dumps
