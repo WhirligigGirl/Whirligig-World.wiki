@@ -8,7 +8,7 @@ Whirligig World is a planet pack mod for Kerbal Space Program which replaces the
 # Miscellaneous Articles:
 
 * Settings.cfg: https://github.com/GregroxMun/aWhirligigWorld/wiki/Settings.cfg-File-and-Options
-* Delta-V List: https://github.com/GregroxMun/aWhirligigWorld/wiki/Delta-V-List
+* Delta-V Table and List: https://github.com/GregroxMun/aWhirligigWorld/wiki/Delta-V-Table
 * Asteroid Changes: https://github.com/GregroxMun/aWhirligigWorld/wiki/Asteroids
 * Kronometer Calendar/Clock: https://github.com/GregroxMun/aWhirligigWorld/wiki/Kronometer-Support-and-The-Mesbin-General-Calendar
 * Name Pronounciation Guide: https://github.com/GregroxMun/aWhirligigWorld/wiki/Pronounciation-Guide
