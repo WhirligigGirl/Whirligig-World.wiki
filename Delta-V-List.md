@@ -1,4 +1,4 @@
-Until I get a finalized Delta-V map, here is an empirical list of the delta-v to various locations in the system, found with Manuever Nodes from a space station in a 1,000,000 meter (from Polar Sea Level) orbit.
+Until I get a finalized Delta-V map, here is an empirical list of the delta-v to various locations in the system, found with Manuever Nodes from a space station in a 1,000,000 meter (from Polar Sea Level) orbit. Interplanetary transfers are found with the Transfer Window Planner mod.
 
 **MESBIN**
 * Launch to Low Orbit: 2300 m/s
@@ -40,6 +40,56 @@ Until I get a finalized Delta-V map, here is an empirical list of the delta-v to
 * Orbit: 2017 m/s
 * Total: 6195 m/s
 
+**WERS**
+* Ejection: 4280 m/s
+* Insertion: 1302 m/s
+* Total: 5582 m/s
+
+**TYEPOLBYNAR**
+* Ejection: 4323 m/s
+* Insertion: 7072 m/s (Aerobraking Possible)
+* Total: 11395 m/s
+
+**SHOL**
+* Ejection: 6083 m/s
+* Insertion: 13988 m/s (Aerobraking and Easy Gravity Braking Possible)
+* Total: 200071 m/s
+
+**WOLDA**
+* Ejection: 4934 m/s
+* Insertion: 6547 m/s
+* Total: 11461 m/s
+
+**VALYR**
+* Ejection: 4306 m/s
+* Insertion: 2037 m/s (Aerobraking Possible)
+* Total: 6343 m/s
+
+**EGAD** (Aerobraking Possible)
+* Ejection: 4344 m/s
+* Insertion: 967 m/s
+* Total: 5310 m/s
+
+**RIK**
+* Ejection: 4632 m/s
+* Insertion: 2129 m/s
+* Total: 6764 m/s
+
+**REANDER**
+* Ejection: 5164 m/s
+* Insertion: 3267 m/s (Moon Gravity Assists and Aerobraking Possible)
+* Total: 6430 m/s
+
+**FOPHIE**
+* Ejection: 13382 m/s
+* Insertion: 458 m/s
+* Total: 13840 m/s
+
+**GEMEMMA**
+* Ejection: 5789 m/s
+* Insertion (At 0.01 au): 4782 m/s (Gravity assists and Aerobraking possible at Planets.)
+* Total: 10571 m/s
+
 **KAYWELL**
 * Sundive: 6536 m/s
 * Escape: 4775 m/s
@@ -47,11 +97,13 @@ Until I get a finalized Delta-V map, here is an empirical list of the delta-v to
 **NOTES**
 * Minimum Flyby is the smallest burn that will result with your ship briefly intersecting the target's SOI. All except Kerbmun and Derbin are so close to their Nominal flyby that there's no real difference.
 * Nominal Flyby is a flyby which puts the apoapsis of the transfer orbit at the altitude of the target body. It may be possible to get a close flyby or collision with a lower transfer apoapsis (and thus lower delta-v) depending upon the specifics of the transfer.
-* Visiting planets below Mesbin should require no more than the Kaywell-Sundive Delta-v, and visiting planets above Mesbin should require no more than the Kaywell-Escape Delta-v.
+* Flying by planets below Mesbin should require no more than the Kaywell-Sundive Delta-v, and visiting planets above Mesbin should require no more than the Kaywell-Escape Delta-v.
 * These numbers don't account for plane change maneuvers which may be necessary.
 * Landing Delta-V on Thresomin, Troymin, and Statmun are all negligible, on the order of a few dozen meters per second or less. Landing Delta-V on Kerbmun and Derbin are negligible due to atmospheres. Therefore, only Graymun's landing delta-v is shown (And is an overestimate of what is needed with a more efficient landing profile than what I used)
+* Insertion Delta-v for other large planets can be minimized by inserting at higher orbits, or by utilizing gravity assists and aerobraking.
+* Fophie, Wers, Rik, Wolda, and Reander all have fairly variable transfer delta-v due to their inclinations and eccentricities. Using the Transfer Window Planner is best in these cases.
 
-#Liftoff/Landing Delta-v
+# Liftoff/Landing Delta-v
 
 *Approximate delta-v for liftoff/landing on various planets and moons in the system. Calculated with a Liftoff Calculator based upon equations found on Nyrath's Atomic Rockets website, so take these (especially the atmospheric values) with a grain of salt.*
 
