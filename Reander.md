@@ -10,7 +10,7 @@ Discovery (Kerbin): Radial Velocity.
 
 Rediscovery (Mesbin): Naked Eye Astronomy.
 
-*description text from WhirligigWorld/KopernicusFiles/System/00-System/Descriptions.cfg*
+*Reander is the outermost major planet of Kaywell, and is a giant planet composed of Hydrogen and Helium. Reander seems to be fairly typical of algorithmicaly-modeled solar systems, where gas giants tend to form only in the outer solar system. It is a lovely brown, white, and red banded appearance, with subtle swirls visible to ground-based telescopes.*
 
 # Physical Properties
 
@@ -47,6 +47,7 @@ Composition:
 Other:
 * Pressure: 15 atm
 * Atmosphere Limit: 790,000 meters
+* Temperature (Lowest): -162.15° Celsius (111 Kelvin, -259.87° Fahrenheit)
 
 # Moons
 
