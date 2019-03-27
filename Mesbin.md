@@ -6,7 +6,9 @@ Name: Mesbin.
 
 Designation: Kaywell A d.
 
-Discovery: Homeworld. (Known since crash)
+Discovery (Kerbin): Transit.
+
+Rediscovery (Mesbin): Homeworld. (Known since crash)
 
 *Mesbin is a uniquely shaped, massive planet. Its rotation period of 1,701 seconds is the fastest of any object in the solar system, and this allows it to be livable despite its incredible gravity. At the equator, its gravity is 1.29 gees. At the poles, the gravity is 13.24. The strange shape comes from the centrifugal force pushing material outward at the equator--and it is the centrifugal force that reduces equatorial gravity, not just the distance from the core. Mesbin was settled by a crashed colony ship: The U.S.C. Manifest Destiny, which came from another solar system over one thousand years ago. Slowly building up their civilization within underground caverns and lava tubes and introducing a stable subterranean ecosystem was not easy, but as evident by our existence today, they succeeded.*
 
