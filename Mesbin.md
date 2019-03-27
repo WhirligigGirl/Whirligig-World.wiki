@@ -61,6 +61,8 @@ Composition:
 
 Mesbin has a complex and rich satellite system, the entire system containing eight bodies.
 
+![Delta-V Map](https://camo.githubusercontent.com/3405aff1f7d5a219587cd915b8c1711d460f511b/68747470733a2f2f692e696d6775722e636f6d2f5558386f33774a2e706e67)
+
 ![https://media.discordapp.net/attachments/366324807832305675/512376912211869696/Screen_Shot_2018-11-14_at_4.20.36_PM.png?width=1003&height=564](https://media.discordapp.net/attachments/366324807832305675/512376912211869696/Screen_Shot_2018-11-14_at_4.20.36_PM.png?width=1003&height=564)
 
 *Mesbin, Graymun, and Derbin seen from the mountains of Kerbmun.*
