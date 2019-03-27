@@ -26,7 +26,7 @@ Rediscovery (Mesbin): Naked Eye Astronomy.
 * Semi Major Axis = 159,327,161,000 meters. (10.65 KAU.)
 * Orbital Period = 266,030,236.176 seconds. (3079 days, 1 hour, 17 minutes, 16.2 seconds.)
 * Eccentricity = 0.2201
-* Inclination = 1.9
+* Inclination = 1.9°
 * Argument of Periapsis = 200°
 * Longitude of Ascending Node = 214°
 * Mean Anomaly At Epoch = 45°
