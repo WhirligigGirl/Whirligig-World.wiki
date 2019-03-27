@@ -58,7 +58,7 @@ Other:
 
 *Reander's satellite system*.
 
-* **Lito**
+* **[Lito](https://github.com/GregroxMun/aWhirligigWorld/wiki/Lito)**
 
 * **Yalthe**
 * **Yokane**
