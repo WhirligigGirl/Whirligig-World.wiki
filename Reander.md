@@ -42,6 +42,11 @@ Composition:
 * Ammonia = 0.06%
 * Water = 0.052%
 
+Cloud layers:
+* 0.6-1 atm: Ammonia ice. (The pale brown, white clouds)
+* 1-2 atm: Ammonium Hydrosulfide (The dark brown and reddish clouds)
+* 3-7 atm: Water vapor (Hidden from space.)
+
 Other:
 * Pressure: 15 atm
 * Atmosphere Limit: 790,000 meters
