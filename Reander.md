@@ -33,8 +33,6 @@ Rediscovery (Mesbin): Naked Eye Astronomy.
 
 # Atmospheric Properties
 
-(If applicable)
-
 Reander: A standard Sudarsky Class I gas giant, jovian or saturnian. 
 			
 Composition:
