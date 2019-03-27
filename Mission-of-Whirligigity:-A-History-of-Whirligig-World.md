@@ -42,6 +42,8 @@ As far as I was concerned, I'd failed.
 
 I hadn't really worked as hard on it as I should have, though. There were a few bugs with it that are obvious in retrospect and the shape could have been fixed with a different heightmap. All was not lost.
 
+-----------
+
 Alas, I do not remember what drove me to create the *real* initial version of the Whirligig World planet mod. Those chatlogs are lost. What I *do* know is that some time during October 2017, I decided to try again at Whirligig World. I started from scratch, and instead of trying to replicate Mesklin faithfully, I had a *better* idea. *If you can't make an atmosphere work, why bother with it at all?*
 
 I built Mesbin for the first time on October 9th, 2017. It was cloned from my [Tylo Space Program](https://forum.kerbalspaceprogram.com/index.php?/topic/163109-13x-no-longer-supported-here-alien-space-programs-10-take-ksc-and-push-it-somewhere-else/) mod, which modified Kerbin to be exactly the same as Tylo, but with a space center.
@@ -60,8 +62,113 @@ At this point, Mesbin orbited Kerbol where Kerbin used to, and still had both of
 
 ![Wide boi title screen](https://i.imgur.com/vmqgbci.png)
 
-I soon decided to customize the Mesbin system further. By 9 O'clock I had the Derbin system (Derbin = Kerbin + Dirt or Durr or whatever) mocked up, with "Dermun" and "Derminmus," mere clones of Kerbin's moons orbiting it, and with two moons orbiting Mesbin as well. The Mercury-sized "Gramun" and the Kerbin clone "Kerbmun."
+I soon decided to customize the Mesbin system further. By 9 O'clock at night I had the Derbin system (Derbin = Kerbin + Dirt or Durr or whatever) mocked up, with "Dermun" and "Derminmus," mere clones of Kerbin's moons orbiting it, and with two moons orbiting Mesbin as well. The Mercury-sized "Gramun" and the Kerbin clone "Kerbmun."
 
 ![A brown version of Kerbin orbiting Mesbin](https://i.imgur.com/S4dx0wK.png)
 
-At first, Kerbmun was a clone of Kerbin with all the foliage removed.
+At first, Kerbmun was a clone of Kerbin with all the foliage removed, orbiting Mesbin at about 0.1 Lunar Distances. I later changed Kerbmun's terrain to a procedural "Billows" noise, but kept the land control coloration settings.
+
+![Kerbmun in more or less its current form](https://i.imgur.com/hDheJpc.png)
+
+Kerbmun, in more or less its current form, was built on the first day.
+
+![A brightened view of Mesbin, with rings!](https://i.imgur.com/VJ7oShs.png)
+
+One of the interesting early developments of Whirligig World was the rings of Mesbin. I had initially given Mesbin some rings below the orbit of Statmun, thin little things really. I ended up having to remove them due to graphical issues but... the strangest thing happened the *very next day*
+
+![Dwarf Planet Haumea has a Ring](https://i.imgur.com/eV81mu3.png)  
+![A render of Haumea with a ring](https://i.imgur.com/uRYIDCF.png)
+
+The very day after I added and then removed rings from Mesbin, the headlines about Haumea, our own solar system's whirligig world, and the result from a stellar occultation that shows that it has a thin little ring system, not too different in appearance from the thin rings of Mesbin. I was so surprised by that stunning coincidence that it really stuck with me the past year+.
+
+![A black, brown, and green minor world](https://i.imgur.com/HYOlWw5.png)
+
+Derminmus, which has also not been significantly changed since its first conception, is a browner, dirtier Minmus.
+
+Now one of the interesting things about rapidly rotating planets like Mesklin and Mesbin is that their geostationary orbit altitude is very close to their surface. In Mesklin's case it's perhaps a few hundred kilometers high. And what better way to represent that than by putting a new little moon right in mesbin-stationary orbit. That was the early version of Statmun, made at 9 in the morning on the 10th.
+
+![A Kerbal X rocket on the surface of Statmun, with Mesbin in the background](https://i.imgur.com/odSh5wp.png)  
+*Ah, this view never gets old.*
+
+I posted this picture to the KSP Subreddit, the first public unveil of Mesbin and Whirligig World to the world.
+
+![A heavily cratered moon-like body.](https://i.imgur.com/S5PZrcK.png)
+
+Dermun, which we now know as Graymun, is a body I was and still am quite proud of. It's a thing I had been meaning to do for some time by that point: a moon-like body that mimicked the flat maria of the Earth's Moon, with flatter dark regions and cratered light regions.
+
+![A contrast gray body with Mesbin in the background.](https://i.imgur.com/frWswNz.png)
+
+Gramun, whose terrain would later form the basis of Etrograd and whose orbit would be taken over by Dermun to become Graymun, was built on the night of October 10th.
+
+I was doing some of the first play-testing of the planet and its moons, flying rockets between the planets, and I realized that this system was genuinely a *lot* of fun to play with. Several large bodies, several moons to fly between, but lots of delta-v between them. That was when I decided to make this an entire solar system mod, not just a little side project.  
+The weekend before, I had visited the beach with my family and for some reason I asked my mother what a good name for a star would be. She said "Kaywell." And despite that being for a totally different project, I remembered that when naming the star of Whirligig World.
+
+The star was specially designed to allow Mesbin and Derbin to exist. They had to orbit far apart, so as not to disturb each other's moons, but they couldn't go flying off into deep space. I chose to base it off of an F-type star with a higher-than-average radius for its mass. The mass would be higher than the stock sun, but the luminosity would be even higher, and thus the habitable zone and thus Mesbin's orbit could be pushed far enough out that Mesbin's sphere of influence would be nice and big and it would support a distant Derbin.
+
+I also created the first new kaywell-orbiting planet, the Hot Jupiter "Shol" and its eccentric orbiting ball of salt and sand, Yeerbor.
+
+![A dark green gas giant with a bright white sphere in a low orbit](https://i.imgur.com/bvv1mNP.png)
+
+At this point in the worldbuilding process, I was somewhat intentionally thinking unrealistically, because since I had not yet reconciled the Mesbin system with scientific accuracy or stability I figured I might as well not care. This is a viewpoint that I never really liked and was glad to get rid of it. (And when I did, I also had to get rid of the unrealistic old Yeerbor. Yeerbor's name lives on as the eccentric moon of Egad in the current versions).
+
+![A yellow gas giant with three moons](https://i.imgur.com/qCXd0Oz.png)
+
+Reander was named after Meander, the original name for Jool. Its three moons were Yalthe, Mally, and Lito. It orbited at about twice the distance of Mesbin. Reander was secretly a solid planet with only the appearance of clouds for a few versions, and had an oxygen atmosphere, until that feature was quietly removed.
+
+![A yellow-white world with orange spots](https://i.imgur.com/82YLtAA.png)
+
+Yalthe was originally the same mass and atmosphere as Laythe, which explains the name. It's meant to represent this system's version of Io.
+
+![An elliptical icy world](https://i.imgur.com/ep18ujJ.png)
+
+Yawer, so named because it "yaws" like spacecrafts do quite quickly, was devised as a haumea analogue and it was little more than a reshaped stock Eeloo.
+
+![A brown world with large white ice caps](https://i.imgur.com/5xCm2FS.png)
+
+Adjar was named after Egar, the original name for Duna, which would have orbited Meander and would have had larger ice caps. It no longer orbits Reander in the current version of the game, and for a while its orbit was moved to be an eccentric very distant capture orbit of Reander.
+
+![A white cratered world with Reander in the background](https://i.imgur.com/MAePE8N.png)
+
+Lito was originally a slight variation on Tylo. It would have been *HUGE*, at the same mass as Kerbin but with a density of only 1 g/cm^3 (due to pure icy composition). As I recall, it was 1,000 km in radius. And all airless, just like Tylo.
+
+By this point I had started really playtesting the game in sandbox mode and career mode, building rockets and trying to fly them around. And I realized that I could make the game *just a bit* easier on players, by adding fuel stations to low orbit. Not literally--but I did add a scattered diffuse ring of random asteroids to Mesbin orbit, below the orbit of Statmun.
+
+![Many white orbit lines surrounding Mesbin](https://i.imgur.com/dogtVE5.png)
+
+On October 15th, after just 6 days of development, I was preparing to release Whirligig World. I came up with a backstory--that the interstellar colony ship K.S.S. Untitled Space Craft was going to try to colonize Kerbmun, but crashed into Mesbin instead, and I put up a faux-interstellar starship into orbit to photograph a pretend interstellar approach
+
+![Mesbin, Gramun, and an interstellar starship.](https://i.imgur.com/JqltX1t.png)
+
+I released the mod on GitHub and the [KSP forums](https://forum.kerbalspaceprogram.com/index.php?/topic/166563-080-162016-whirligig-world-planetary-system-an-absurd-homeworld-in-an-alien-solar-system-160151145131/&) with the first demo of the system. It was pretty barebones. Just Shol, (and Yeerbor,) the Mesbin system, Reander (Yalthe, Mally, Lito, yawer, and Adjar), and an asteroid on a hyperbolic orbit called Hypervelocity Rock (later called Fasteroid).
+
+-------------
+
+For a few months I was somewhat at a loss with what exactly to do with this system. It was still pretty empty at that point, and even after having added the asteroids Wolda, Wers, and Vizea, I didn't know what to do. I knew I wanted to have a red star (Called Kaywell B, then later called Primstell, and finally called Gememma) 
+
+So I mocked the whole system up as a Space Engine mod, and prototyped a totally new system with a new gas giant, a [super-earth](http://www.worlddreambank.org/L/LYR.HTM) based off of the works of Chris Wayan at [Planetocopia](http://www.worlddreambank.org/P/PLANETS.HTM), I moved Adjar onto its own kaywellian orbit, and I moved Reander outwards. I had also mocked up the red dwarf's system in-game, but since they still had placeholder textures I disabled the config files for each release.
+
+I made the Tyepolbynar System. It was a superjupiter system designed to showcase what happens to the icy moons of planets that migrate inwards. Three cases were shown: Jifgif, the tiny minor ice moon turned comet; Imterril, the earth-mass ice moon turned boiling water world, and Tannor, the icy moon that was white and reflective enough not to melt. (Each of the names of these moons were decided in advance before I knew they would be moons).
+
+![A giant planet with three moons](https://i.imgur.com/5GUI3Oa.png)
+
+I had to change Derbin's satellite system when I was first running tests with Principia. Derbin, despite by best efforts, would still get lost to kaywell orbit, and if I moved Derbin closer I'd also have to move its moons closer. I decided to just get rid of Dermun, and move Derminmus down to a lower orbit. The body that had been Dermun was renamed Graymun, and the body which was named Gramun would be moved to Tyepolbynar as Etrograd, a retrograde-orbiting moon.
+
+I later decided to revamp Mesbin. First came the physical revamp, where its density was increased, resulting in a much smaller planet with a much faster rotation period. Its gravity was set to what is now the standard: 1.28 gee at the equator, 13 at the poles. I would often go on long spiels on the Kopernicus discord about lore and worldbuilding and the science of the system. You can read some of them [here.](https://github.com/GregroxMun/aWhirligigWorld/wiki/Discord-Channel-Lore-and-Design-Miscellany-Dumps)
+
+![A drawing of Mesbin with continents and tectonic rifts and a blue spot on the pole](https://pbs.twimg.com/media/DleLMuyX0AAMcpd.jpg:large)
+
+I also wanted to revamp its physical appearance. Mesbin, being tectonically active would have continents and tectonic rifts and volcanoes, and it would have a polar basin with an atmosphere. 1 atmosphere of pressure, but crushed into the space of just a few kilometers by the immense gravity.
+
+![The new Mesbin](https://i.imgur.com/FadibU4.png)
+
+I kept a few of the original terrain features on this Mesbin, like some of the large craters and tectonic rifts that were already there, but the continents were based upon ones generated with the [tectonics.js](http://davidson16807.github.io/tectonics.js/) program.
+
+That lasted two versions before I decided to implement that polar atmosphere, and completely redid Mesbin again, using a new tectonics map and using none of the original heightmap features.
+
+![Mesbin as it is now, Graymun, and a Kerbal](https://i.imgur.com/uAXj4X6.png)
+
+A lot has happened since release and I've skipped over a lot of things. I haven't described my tech tree modifications, or how I designed the Gememma system, or how Gememma got to where it is. Perhaps I'll come back and explain that--but I've been writing for nearly two hours now and I'm getting a bit tired.
+
+Whirligig World is, as I type this, getting closer and closer to a 1.0 release. 0.9 will likely be released before the end of March, and it won't be too long after that before 1.0 is ready.
+
+I've recently started to play Whirligig World in a sandbox save (I've played a lot of early career mode off and on since the beginning of the mod's development), and I can't help but feel *really proud* of what I've built. I never really played it very much before now because I was tired of playing KSP. But Whirligig World breathed new life into KSP for me. It's really a different way of playing the game, and it's so much fun.
