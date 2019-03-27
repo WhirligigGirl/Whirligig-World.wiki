@@ -14,9 +14,9 @@ Rediscovery (Mesbin): Homeworld. (Known since crash)
 
 # Physical Properties
 
-* Polar Diameter = 2,785,218 meters
-* Equatorial Diameter = 4,734,872 meters
-* Mean Diameter = 3,760,046 meters
+* Polar Radius = 1,392,609 meters. 0.219 Earth Radii. 2.32 Kerbin Radii.
+* Equatorial Radius = 2,367,436 meters. 0.372 Earth Radii. 3.95 Kerbin Radii.
+* Mean Radius = 1,880,023 meters. 0.296 Earth Radii. 3.14 Kerbin Radii.
 * Mass = 3.777 x 10^24 kg. 0.6324 Earth Masses. 71.378 Kerbin Masses.
 * Polar Surface Gravity = 13.2364 Gee
 * Apparent Equatorial Surface Gravity = 1.286 Gee
