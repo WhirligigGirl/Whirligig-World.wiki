@@ -1,4 +1,4 @@
-[Lito](https://i.imgur.com/RHUW7EU.png)
+![Lito](https://i.imgur.com/RHUW7EU.png)
 
 *Northeastern Nearside Hemisphere of Lito*
 
