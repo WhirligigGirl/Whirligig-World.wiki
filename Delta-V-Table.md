@@ -1,10 +1,26 @@
 **Mesbin System Delta-V Table**
 
-*This table displays the ejection and insertion burn delta-v between all of the moons, as well as landing delta-v. Found both with manuever nodes and with the Transfer Window Planner mod.*
+*This table displays the ejection and insertion burn delta-v between Mesbin and all of its moons, as well as landing and liftoff delta-v. Found both with manuever nodes and with the Transfer Window Planner mod.*
 
 ![Delta-V Table](https://i.imgur.com/UX8o3wJ.png)
 
 [(Pretty space background version here.)](https://i.imgur.com/kt6ep7C.png)
+
+**Valyr System Delta-V Table**
+
+*This table displays the ejection and insertion burn delta-v between Valyr and all of its moons, as well as landing and liftoff delta-v.*
+
+![Delta-V Table](https://i.imgur.com/3QB37Pm.png)
+
+[(Pretty space background version here.)](https://i.imgur.com/Pp4qsE0.png)
+
+**Reander System Delta-V Table**
+
+*This table displays the ejection and insertion burn delta-v between all of Reander's moons, as well as landing and liftoff delta-v.*
+
+![Delta-V Table](https://i.imgur.com/GGkQD80.png)
+
+[(Pretty space background version here.)](https://i.imgur.com/cYioSaZ.png)
 
 **Mesbin-centric Delta-V**
 
