@@ -31,6 +31,8 @@ Rediscovery (Mesbin): Naked Eye Astronomy.
 * Longitude of Ascending Node = 214°
 * Mean Anomaly At Epoch = 45°
 
+Reander's orbit is quite eccentric due to the presence of Gememma. Reander's orbit should go between eccentric and circular over many Gememma orbital periods. Its current orbit represents approximately the most eccentric it gets.
+
 # Atmospheric Properties
 
 Reander: A standard Sudarsky Class I gas giant, jovian or saturnian. 
