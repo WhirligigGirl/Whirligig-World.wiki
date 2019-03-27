@@ -1,0 +1,73 @@
+![https://i.imgur.com/8AYQq7A.png](https://i.imgur.com/8AYQq7A.png)
+
+*Reander and its largest moon, Lito*
+
+Name: Reander
+
+Designation: Kaywell A e.
+
+Discovery (Kerbin): Radial Velocity.
+
+Rediscovery (Mesbin): Naked Eye Astronomy.
+
+*description text from WhirligigWorld/KopernicusFiles/System/00-System/Descriptions.cfg*
+
+# Physical Properties
+
+* Radius = 6,500,000 meters
+* Mass = 5.781 x 10^24 kg. 0.968 Earth Masses. 109.25 Kerbin Masses.
+* Surface Gravity = 0.93 Gee.
+* Albedo = 0.42.
+* Rotation Period = 17,161.5008 seconds. (4 hours, 46 minutes, 1.5 seconds.)
+
+# Orbital Properties
+
+* Parent Body = Kaywell
+* Semi Major Axis = 159,327,161,000 meters. (10.65 KAU.)
+* Orbital Period = 266,030,236.176 seconds. (3079 days, 1 hour, 17 minutes, 16.2 seconds.)
+* Eccentricity = 0.2201
+* Inclination = 1.9
+* Argument of Periapsis = 200°
+* Longitude of Ascending Node = 214°
+* Mean Anomaly At Epoch = 45°
+
+# Atmospheric Properties
+
+(If applicable)
+
+Reander: A standard Sudarsky Class I gas giant, jovian or saturnian. 
+			
+Composition:
+* Hydrogen = 87.187%
+* Helium = 12.5%
+* Methane = 0.201%
+* Ammonia = 0.06%
+* Water = 0.052%
+
+Other:
+* Pressure: 15 atm
+* Atmosphere Limit: 790,000 meters
+
+# Moons
+
+![A picture of Reander's satellite system](https://i.imgur.com/FFTtzPR.png)
+
+*Reander's satellite system*.
+
+* **Lito**
+
+* **Yalthe**
+* **Yokane**
+* **Dakkonme**
+* **Totoöa**
+* **Mally**
+
+* **Yawer**
+
+Reander's satellite system is one of the largest in the system, nearly rivaling Mesbin (or equaling Mesbin if you don't count Derminmus). By far the most satellite mass is in Lito, whose close orbit to Reander produces quickly changing tidal effects and perturbations on the orbits of Reander's satellites, heating them up internally. Lito's mass is so great that it may be possible in some circumstances to gravity-capture into low Reander orbit using it. The four other large moons are all around the size of Mun, with differing densities and surface gravities. Lito and Totoöa both have atmospheres.
+
+Reander is tidally locked to Lito, despite the latter being less than 1/100th the mass, its proximity to Reander produces a strong tidal tug. The moons are locked into a complex resonance chain which can be expressed as:
+
+Lito 9:1 Yalthe 3:2 Yokane 2:1 Dakkonme 2:1 Totoöa 1:1 Mally.
+
+Yawer, the outermost moon, is left out of this resonance. Mally is a trojan of Totoöa, and orbits 60 degrees ahead in their shared orbit.
