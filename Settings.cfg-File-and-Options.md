@@ -46,6 +46,19 @@ Once all of this is completed, you can go into the settings.cfg file and move th
 
 This setting enables or disables realistic asteroid densities as discussed in the Asteroids wiki page.
 
+# KronometerMode
+
+	//Pick MesbinClassic, MesbinKerbin, MesbinEarth, or Kerbmun.
+	//Default is MesbinKerbin.
+	//Requires the Kronometer plugin to be installed to do anything.
+	//This setting will determine which clock system is used.
+	//MesbinClassic: 1 day is equivalent to 1 hour, with 40 40-second long moments making up each day. 1.063125 seconds per second.
+	//MesbinKerbin: 1 Fortnight is split up into 6 hours, with 60 minutes per hour and 60 seconds per minute. 1.1025 seconds per second.
+	//MesbinEarth: 50 days are split up into 24 hours, with 60 minutes per hour, 60 seconds per minute. 0.984375 seconds per second.
+	//Kerbmun: 1 day is equal to the Kerbmun day, split into 30 hours, with 60 minutes per hour, 60 seconds per minute. 1.0093714 seconds per second.
+
+This setting allows you to choose which clock you use with the [Kronometer](https://github.com/StollD/Kronometer) plugin. It does nothing when Kronometer is not installed.
+
 # More Settings
 
 I have no plans to add more settings to the file at the time. I may consider increasing the scope of the Homeworld Swap option to include Derbin, Valyr, and/or Lito, if there's any demand for it. If you have any requests for optional features that could be added, let me know!
