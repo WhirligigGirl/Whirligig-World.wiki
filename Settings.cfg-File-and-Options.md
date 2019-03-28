@@ -57,7 +57,7 @@ This setting enables or disables realistic asteroid densities as discussed in th
 	//MesbinEarth: 50 days are split up into 24 hours, with 60 minutes per hour, 60 seconds per minute. 0.984375 seconds per second.
 	//Kerbmun: 1 day is equal to the Kerbmun day, split into 30 hours, with 60 minutes per hour, 60 seconds per minute. 1.0093714 seconds per second.
 
-This setting allows you to choose which clock you use with the [Kronometer](https://github.com/StollD/Kronometer) plugin. It does nothing when Kronometer is not installed.
+This setting allows you to choose which clock you use with the [Kronometer](https://github.com/StollD/Kronometer) plugin. It does nothing when Kronometer is not installed. More information about the different clock modes can be found [here](https://github.com/GregroxMun/aWhirligigWorld/wiki/Kronometer-Support).
 
 # More Settings
 
