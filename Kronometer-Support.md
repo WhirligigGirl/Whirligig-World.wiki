@@ -4,7 +4,7 @@ The Kronometer Mode can be switched in the file GameData/WhirligigWorld/Settings
 
 # MesbinKerbin (Kerbalized Mesbin Time)
 
-*This mode is most like the 6-hour stock clock. Its relationship with the astronomical mesbin day is more tenuous than the classic version, and the second length is a little too long compared to the earth-second, but it preserves the number of seconds per day.*
+*This is the default mode and is most like the 6-hour stock clock. Its relationship with the astronomical mesbin day is more tenuous than the classic version, and the second length is a little too long compared to the earth-second, but it preserves the number of seconds per day.*
 
 The fundamental unit of time, equivalent to the day, is the **FORTNIGHT**. There are 14 Mesbin Rotation Periods per fortnight. The fortnight is divided into 6 **HOURS**, which is divided into 60 **MINUTES**, and then again into 60 **SECONDS**
 
