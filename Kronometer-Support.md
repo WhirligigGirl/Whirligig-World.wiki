@@ -11,8 +11,8 @@ The fundamental unit of time, equivalent to the day, is the **FORTNIGHT**. There
 There are 563.894804 fortnights in an **ORBIT**, which is the 155 earth-day-long sidereal orbital period of Mesbin.
 
 If the year ends halfway through a day, the clock will go:  
-Year 1 Day 563 ==> Year 2 Day 0 (Instead of starting directly with Day 1).  
-Day 0 will last untill Day 365 would have ended, then Day 1 will start.
+Orbit 1 fortnights 563 ==> Orbit 2 fortnights 0 (Instead of starting directly with Day 1).  
+Day 0 will last until fortnights 563 would have ended, then fortnights 1 will start.
 
 So in short: 564 fortnights per orbit. 6 hours per fortnight. 60 minutes per hour. 60 seconds per minute.  
 Or in real time:
@@ -22,6 +22,16 @@ Or in real time:
 * Fortnight: 23814 seconds
 * Orbit: 13428590.860414151 seconds
 
+The Calendar has eight "months," or Dermonths, with either 71 or 70 fortnights, alternating back and forth. The first month has 71 fortnights. Each month is approximately equal to the sidereal orbital period of Derbin.
+* Mesmonth
+* Statmonth
+* Thresomonth
+* Graymonth
+* Troymonth
+* Kerbmonth
+* Derminmonth
+* Dermonth
+
 # MesbinEarth (Greenwich Mesbin Time)
 
 *This mode is most like the real world clock and is most intuitive for real world timing. Its relationship with the astronomical Mesbin day is more tenuous than the classic version, and the second length is a little too short compared to the earth-second, but it preserves the number of seconds per day.*
@@ -29,8 +39,8 @@ Or in real time:
 The fundamental unit of time, equivalent to the day, is the **FIFTYNIGHT**, abbreviated with the roman numeral **L** (and sometimes just called "Fiddy"). There are 50 Mesbin-rotation-periods within each fiftynight. The Fiftynight is divided into 24 **HOURS**, which is divided into 60 **MINUTES**, which is divided into 60 **SECONDS**. There are 157.890545 Fiftynights in a Mesbin-**ORBIT**. (The sidereal orbital period of Mesbin)
 
 If the year ends halfway through a day, the clock will go:  
-Year 1 Day 157 ==> Year 2 Day 0 (Instead of starting directly with Day 1).  
-Day 0 will last untill Day 365 would have ended, then Day 1 will start.
+Orbit 1 Fiftynight 157 ==> Orbit 2 Fiftynight 0 (Instead of starting directly with Fiftynight 1).  
+Fiftynight 0 will last until Fiftynight 157 would have ended, then Fiftynight 1 will start.
 
 So in short: 158 Fiftynights per Orbit. 24 Hours per Fiftynight. 60 Minutes per Hour. 60 Seconds per Minute.  
 Or in real time: 
@@ -39,6 +49,16 @@ Or in real time:
 * Hour: 3543.75 seconds
 * Fiftynight: 85050 seconds
 * Orbit: 13428590.860414151 seconds.
+
+There are eight months or "Dermonths," each about equal to the sidereal orbital period of Derbin. They either have 20 or 19 Fiftynights
+* Unicemder: 20
+* Bicemder: 19
+* Tricemder: 20
+* Quademder: 19
+* Quintemder: 20
+* Hexemder: 19
+* Septemder: 20
+* Octoder: 20
 
 # MesbinClassic (Mesbin Astronomical Clock)
 
@@ -51,8 +71,8 @@ There are 14 **FORTNIGHTS** in a day. That's 6.615 earth/kerbin-Hours. So the eq
 At the end of the year, there is a short Fortnight which is only 5.9 hours long. Instead of cutting off the day and beginning a new one early, the new year will begin early and it will be Day 0 (instead of Day 1)
 
 If the year ends halfway through a day, the clock will go:  
-Year 1 Day 563 ==> Year 2 Day 0 (Instead of starting directly with Day 1).  
-Day 0 will last untill Day 365 would have ended, then Day 1 will start.
+Orbit 1 Fortnight 563 ==> Orbit 2 Fortnight 0 (Instead of starting directly with Day 1).  
+Fortnight 0 will last until Fortnight 563 would have ended, then Fortnight 1 will start.
 
 So in short: 564 fortnights per orbit. 14 days per fortnight. 40 moments per day. 40 seconds per moment.   
 Or in real time:
@@ -61,6 +81,16 @@ Or in real time:
 * Day: 1701 seconds.
 * Fortnight: 23814 seconds.
 * Orbit: 13428590.860414151 seconds.
+
+The Calendar has eight "months," or Dermonths, with either 71 or 70 fortnights, alternating back and forth. The first month has 71 fortnights. Each month is approximately equal to the sidereal orbital period of Derbin.
+* Mesmonth
+* Statmonth
+* Thresomonth
+* Graymonth
+* Troymonth
+* Kerbmonth
+* Derminmonth
+* Dermonth
 
 # Kerbmun 
 
@@ -77,3 +107,9 @@ Or in real time:
 * Hour: 3633.73703 seconds
 * kDay: 109012.111 seconds
 * mesOrbit: 13428590.860414151 seconds
+
+There are four "months," which are really seasons. Each are 31 kDays long except for the last, which is 30.
+* Verne
+* Sama
+* Autu
+* Went
