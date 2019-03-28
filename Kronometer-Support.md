@@ -22,16 +22,6 @@ Or in real time:
 * Fortnight: 23814 seconds
 * Orbit: 13428590.860414151 seconds
 
-The Calendar has eight "months," or Dermonths, with either 71 or 70 fortnights, alternating back and forth. The first month has 71 fortnights. Each month is approximately equal to the sidereal orbital period of Derbin.
-* Mesmonth
-* Statmonth
-* Thresomonth
-* Graymonth
-* Troymonth
-* Kerbmonth
-* Derminmonth
-* Dermonth
-
 # MesbinEarth (Greenwich Mesbin Time)
 
 *This mode is most like the real world clock and is most intuitive for real world timing. Its relationship with the astronomical Mesbin day is more tenuous than the classic version, and the second length is a little too short compared to the earth-second, but it preserves the number of seconds per day.*
@@ -49,16 +39,6 @@ Or in real time:
 * Hour: 3543.75 seconds
 * Fiftynight: 85050 seconds
 * Orbit: 13428590.860414151 seconds.
-
-There are eight months or "Dermonths," each about equal to the sidereal orbital period of Derbin. They either have 20 or 19 Fiftynights
-* Unicemder: 20
-* Bicemder: 19
-* Tricemder: 20
-* Quademder: 19
-* Quintemder: 20
-* Hexemder: 19
-* Septemder: 20
-* Octoder: 20
 
 # MesbinClassic (Mesbin Astronomical Clock)
 
@@ -82,16 +62,6 @@ Or in real time:
 * Fortnight: 23814 seconds.
 * Orbit: 13428590.860414151 seconds.
 
-The Calendar has eight "months," or Dermonths, with either 71 or 70 fortnights, alternating back and forth. The first month has 71 fortnights. Each month is approximately equal to the sidereal orbital period of Derbin.
-* Mesmonth
-* Statmonth
-* Thresomonth
-* Graymonth
-* Troymonth
-* Kerbmonth
-* Derminmonth
-* Dermonth
-
 # Kerbmun 
 
 *Designed to work well for humans and kerbals to understand while living on the surface of Kerbmun, though it's not a bad clock to use if you're on Mesbin.*
@@ -107,9 +77,3 @@ Or in real time:
 * Hour: 3633.73703 seconds
 * kDay: 109012.111 seconds
 * mesOrbit: 13428590.860414151 seconds
-
-There are four "months," which are really seasons. Each are 31 kDays long except for the last, which is 30.
-* Verne
-* Sama
-* Autu
-* Went
