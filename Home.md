@@ -40,7 +40,7 @@ Whirligig World is a planet pack mod for Kerbal Space Program which replaces the
     * **Statmun**
     * **Thresomin**
     * **Graymun**
-    * **Kerbmun**
+    * **[Kerbmun](https://github.com/GregroxMun/Whirligig-World/wiki/Kerbmun)**
     * **[Troymin](https://github.com/GregroxMun/aWhirligigWorld/wiki/Troymin)**
   * **Derbin**
     * **Derminmus**
