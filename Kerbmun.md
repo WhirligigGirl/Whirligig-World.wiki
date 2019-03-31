@@ -31,7 +31,7 @@ Rediscovery (Mesbin): Folklore/General Knowledge and Naked Eye Object.
 
 # Atmospheric Properties
 
-*Kerbmun is like an earlier Kerbin. It's just starting its great oxygenation event. Most of the CO2 is locked up in the oceans, so the rise of land plants won't speed it up much more rapidly, but there's plenty of ocean life to breathe out the toxic waste gas.*
+*Kerbmun is like an earlier Kerbin. It's just starting its great oxygenation event. Most of the CO2 is locked up in the oceans, so the rise of land plants won't speed it up much more rapidly, but there's plenty of ocean life to breathe out that toxic waste gas--that is, oxygen.*
 
 Composition:
 * Nitrogen 94%
