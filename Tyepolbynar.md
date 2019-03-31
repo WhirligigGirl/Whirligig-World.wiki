@@ -2,9 +2,11 @@
 
 *Jifgif, Tyepolbynar, and Imterril.*
 
-Name: Tyepolbynar
+Name: Tyepolbynar (or Typoball)
 
-Designation: Kaywell Ac.
+Pronounciation: Tie Eh Pol By Nar (or Tie po ball.)
+
+Designation: Kaywell A c.
 
 Discovery (Kerbin): Radial Velocity.
 
