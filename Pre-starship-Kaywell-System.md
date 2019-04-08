@@ -4,9 +4,10 @@
 * Kaywell Ab (Shol) Discovered by transit.
 * Kaywell Ac (Tyepolbynar) Discovered by radial velocity.
 * Kaywell Ad (Mesbin) Discovered by transit.
+* -Kaywell Ad II (Kerbmun) Discovered by transit.
 * -Kaywell Ad I (Derbin) Discovered by transit.
 * Kaywell Af (Valyr) Discovered by radial velocity.
-* Kaywell Ae (Reander) Discovered by radial velocity.
+* Kaywell Ae (Reander) Discovered by radial velocity.    
 
 * Kaywell B. (Gememma). Discovered by direct imaging.
 * Kaywell Bb (Mandrake and Rutherford). Discovered by radial velocity.
