@@ -37,7 +37,7 @@ Discovery (Mesbin): Naked eye observations (thought to be a floating mountain)
 
 *Statmun close-up*
 
-Statmun was formed out of the densest, most solid bits of the metallic core of a Manonam (Pluto) sized moon that fell to close to Mesbin. This created a vast ring system as well, which eventually fell to the surface and now exists only as the diffuse ring system of tiny moonlets.
+Statmun was formed out of the densest, most solid bits of the metallic core of a Manonam (Pluto) sized moon that fell too close to Mesbin. This created a vast ring system as well, which eventually fell to the surface and now exists only as the diffuse ring system of tiny moonlets.
 
 Statmun's surface is mostly under negative gravity due to centrifugal forces and is below the Roche Limit. By all rights it ought to be torn apart, but it's held together by tensile strength--it is effectively one *massive* welded chunk of iron-nickel.
 
