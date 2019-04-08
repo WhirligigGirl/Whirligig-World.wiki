@@ -37,7 +37,7 @@ Whirligig World is a planet pack mod for Kerbal Space Program which replaces the
   * **1 Vizea**
 * **Mesbin System**
   * **[Mesbin](https://github.com/GregroxMun/aWhirligigWorld/wiki/Mesbin)**
-    * **Statmun**
+    * **[Statmun](https://github.com/GregroxMun/Whirligig-World/wiki/Statmun)**
     * **Thresomin**
     * **Graymun**
     * **[Kerbmun](https://github.com/GregroxMun/Whirligig-World/wiki/Kerbmun)**
