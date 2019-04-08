@@ -60,6 +60,26 @@ Or in real time:
 * Fortnight: 23814 seconds.
 * Year: 13428590.860414151 seconds.
 
+# Mesbin-28
+
+*A modification of Mesbin-classic to just use normal time units. A 28 minute day with 60 seconds per minute.*
+
+The fundamental unit of time, equivalent to the hour, is the **DAY**, the sidereal day of Mesbin, which is equal to exactly 1701 earth seconds or 28 earth minutes and 21 earth seconds. Each day is split into 28 **MINUTES** and each minute is split into 60 **SECONDS**.
+
+There are 14 **FORTNIGHTS** in a day. That's 6.615 earth/kerbin-Hours. So the equivalent of the "day" length, is not the actual mesbin day, but the fortnight. There are 563.894804 fortnights in an **Year**, which is the 155 earth-day-long sidereal orbital period of Mesbin.
+
+If the year ends halfway through a day, the clock will go:  
+Year 1 Fortnight 563 ==> Year 2 Fortnight 0 (Instead of starting directly with Day 1).  
+Fortnight 0 will last until Fortnight 563 would have ended, then Fortnight 1 will start.
+
+So in short: 564 fortnights per Year. 14 days per fortnight. 40 moments per day. 40 seconds per moment.   
+Or in real time:
+* Second: 1.01250 seconds.
+* Minute: 60.750 seconds.
+* Day: 1701 seconds.
+* Fortnight: 23814 seconds.
+* Year: 13428590.860414151 seconds.
+
 # Kerbmun 
 
 *Designed to work well for humans and kerbals to understand while living on the surface of Kerbmun, though it's not a bad clock to use if you're on Mesbin.*
