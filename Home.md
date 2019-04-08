@@ -56,7 +56,7 @@ Whirligig World is a planet pack mod for Kerbal Space Program which replaces the
 * **[Reander](https://github.com/GregroxMun/aWhirligigWorld/wiki/Reander)**
   * **[Lito](https://github.com/GregroxMun/aWhirligigWorld/wiki/Lito)**
   * **Yalthe**
-  * **Yokane**
+  * **[Yokane](https://github.com/GregroxMun/Whirligig-World/wiki/Yokane)**
   * **Dakkonme**
   * **Totooa**
   * **Mally**
