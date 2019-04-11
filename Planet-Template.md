@@ -8,7 +8,7 @@ Name: Name.
 
 # Physical Properties
 
-* Diameter = Radius * 2, in meters.
+* Radius = Radius in meters.
 * Mass = Mass in kg.
 * Surface Gravity = Gravity in Gee.
 * Albedo = (If applicable)
