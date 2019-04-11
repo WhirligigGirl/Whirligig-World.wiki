@@ -80,7 +80,7 @@ It is quite possible that swimming in that ocean are plants which breathe in met
 
 # Inspiration
 
-It bears noting that Valyr is based upon Lyr from Chris Wayan's weird website [*Planetocopia*](http://www.worlddreambank.org/P/PLANETS.HTM). "Planetocopia is a group of model worlds supporting intelligent life," and Lyr was designed to represent a super-earth-mass habitable planet. I highly recommend giving his worlds a read. But also fair warning, [I called it a "weird" website for a reason.](http://www.worlddreambank.org/K/KAKSHYAL.JPG)
+It bears noting that Valyr is based upon Lyr from Chris Wayan's weird website World Dream Bank/[*Planetocopia*](http://www.worlddreambank.org/P/PLANETS.HTM). "Planetocopia is a group of model worlds supporting intelligent life," and Lyr was designed to represent a super-earth-mass habitable planet. I highly recommend giving his worlds a read. But also fair warning, [I called it a "weird" website for a reason.](http://www.worlddreambank.org/K/KAKSHYAL.JPG)
 
 ![An image of Lyr from PLANETOCOPIA](http://www.worlddreambank.org/L/LYRCLDS.JPG)
 
