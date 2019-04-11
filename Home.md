@@ -44,7 +44,7 @@ Whirligig World is a planet pack mod for Kerbal Space Program which replaces the
     * **[Troymin](https://github.com/GregroxMun/aWhirligigWorld/wiki/Troymin)**
   * **Derbin**
     * **Derminmus**
-* **Valyr**
+* **[Valyr](https://github.com/GregroxMun/Whirligig-World/wiki/Valyr)**
   * **[Denna](https://github.com/GregroxMun/aWhirligigWorld/wiki/Denna)**
   * **[Plaph](https://github.com/GregroxMun/aWhirligigWorld/wiki/Plaph)**
   * **Oshan**
