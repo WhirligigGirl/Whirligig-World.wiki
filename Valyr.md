@@ -89,3 +89,5 @@ I had adapted the map of Valyr from a manual retracing of the Lyr map that had b
 The moons are also based on Lyr's. Rik and Fophie initially orbited Valyr, and alongside Plaph and Denna they made up Lyr's unnamed miscellaneous minor moons. There was also Oisin and Manannan which have been represented by Oshan and Manonam. Oisin was explored in great detail by Wayan in another post, and Manannan was simply a Pluto-sized rocky moon.
 
 So now you know the full story of this homage!
+
+(*You know, some day it might be nice to have a full Planetocopia Biosphere Variations Planet Pack mod.*)
