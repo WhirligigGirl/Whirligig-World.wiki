@@ -48,12 +48,14 @@ Composition:
 Other:
 
 * Pressure: 6.04 atmospheres.
-* Greenhouse Effect: 72.551°C. 
-* Temperature ASL: 11.758°C.
-* Atmosphere Limit: 55,000
+* Greenhouse Effect: 73°C. 
+* Temperature ASL: 8.85°C. (282 K, 47.93°F.)
+* Atmosphere Limit: 55,000 meters.
 
 # Moons
 
-* **Moon_1**
-* **Moon_2**
-* **Moon_3**
+* **Denna**
+* **Plaph**
+* **Oshan**
+* **Manonam**
+    * **Didd**
