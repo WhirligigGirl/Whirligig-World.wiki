@@ -16,7 +16,7 @@ Rediscovery (Mesbin): Folklore/General Knowledge and Naked Eye Object.
 * Mass = 5.278 x 10^22 kg. 0.008838 Earth Masses. 0.997 Kerbin Masses.
 * Surface Gravity = 1.06 Gee.
 * Albedo = 0.29.
-* Rotation Period = In seconds.
+* Rotation Period = 108134.285968 Seconds (1 day, 6 hours, 2 minutes, 14.29 seconds)
 
 # Orbital Properties
 
