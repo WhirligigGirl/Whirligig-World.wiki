@@ -23,7 +23,7 @@ Whirligig World is a planet pack mod for Kerbal Space Program which replaces the
 
 # Celestial Bodies:
 
-***Kaywell***
+***[Kaywell](https://github.com/GregroxMun/Whirligig-World/wiki/Kaywell)***
 * **1P/Fophie**
 * **Shol**
 * **2 Wolda**
