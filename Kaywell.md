@@ -2,7 +2,7 @@ Name: Kaywell, Kaywell's Star.
 
 Designation: Kaywell A
 
-Discovered (Kerbin): Naked Eye Star.
+Discovered (Kerbin): Naked Eye Star. (0th Magnitude)
 
 Rediscovered (Mesbin): ***AAAHHH MY EYES!***
 
@@ -23,11 +23,12 @@ Rediscovered (Mesbin): ***AAAHHH MY EYES!***
 * Main Sequence Lifetime = 2.65 Billion Years.
 * [Metallicity](https://en.wikipedia.org/wiki/Metallicity#Chemical_abundance_ratios) [Fe/H] = 0.66696 dex. (Approximately 4.6 times as metal rich as the Sun)
 
-# Astrometry (Interstellar Consortium)
+# Astrometry  
+(Interstellar Consortium, Kerbin-centric.)
 
 *The unit "ki" is the "kerbal interstellar." By default the unit is equal to 1.0 x 10^13 meters, but it can be reconfigured to be any size including 0.1 lightyears, sacrificing game stability for realism.*
 
-Kaywell's Star is one of the closest systems to the Kerbol system, and one of the brightest stars in the sky. *(If the ki = 0.1 ly)* it is comparable in brightness to the star Vega.
+Kaywell's Star is one of the closest systems to the Kerbol system, and one of the brightest stars in the sky. *If the ki = 0.1 ly* it is comparable in brightness to the star Vega.
 
 * Distance = 5.55 ki
 * Declination = 32° 44' 45.13" (32.7458°)
@@ -38,3 +39,19 @@ Kaywell's Star is one of the closest systems to the Kerbol system, and one of th
 * [Apparent Magnitude](https://en.wikipedia.org/wiki/Apparent_magnitude) (ki = 1e13 m) =  -9.90
 * Apparent Magnitude (ki = 0.1 ly) = -0.02
 
+# Planetary System
+
+![The Kaywell system's orbits](https://i.imgur.com/30RCOw3.png)
+
+*Kaywell has a very massive system of planets, with three giant planets and three Super-Earth planets. All planets have moons, except for Shol. There's also several known minor planets.*
+
+* Shol
+* Tyepolbynar
+* Mesbin/Derbin
+* Valyr
+* Egad
+* Reander
+
+# Stellar Companion
+
+Kaywell B, also known as Gememma, and erroneously as Rodocer, is a red dwarf star of type M8V. It orbits at an average distance of 33 kau, taking 44 years to do so. It also has several known planets. Gememma seems to be older than Kaywell, and thus is probably captured into orbit, though the exact capture dynamics are fairly poorly understood as Gememma's orbit is far less eccentric than would be expected.
