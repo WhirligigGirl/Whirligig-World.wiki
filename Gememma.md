@@ -1,6 +1,6 @@
 *To-do: get a picture of Gememma*
 
-Name: Gememma (Formerly and incorrectly "Rodocer")
+Name: Gememma (Formerly and incorrectly "Rodocer"), Kaywell's Star B.
 
 Designation: Kaywell B
 
@@ -28,3 +28,14 @@ Rediscovered (Mesbin): Naked eye star. Discovered to be nearby by astronomer Gem
 * Apparent Magnitude (Kerbin, ki = 1e13 m) = -2.2
 * Apparent Magnitude (Kerbin, [ki](https://forum.kerbalspaceprogram.com/index.php?/topic/177439-kopernicus-interstellar-consortium/) = 0.1 ly) = +7.6
 * Metallicity [Fe/H] = 0.1 dex.
+
+# Orbital Properties
+
+* Parent Body = Kaywell
+* Semi Major Axis = 492,000,000,000 meters. (32.88 kau)
+* Orbital Period = 1383853697.439 seconds. (43 years, 311 days, 9 hours, 51 minutes, 20 seconds)
+* Inclination = 3.22°
+* Eccentricity = 0.219
+* Argument Of Periapsis = 209°
+* Longitude of Ascending Node = 152°
+* Mean Anomaly at Epoch = 337°
