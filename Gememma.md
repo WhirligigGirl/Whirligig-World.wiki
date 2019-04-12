@@ -39,3 +39,13 @@ Rediscovered (Mesbin): Naked eye star. Discovered to be nearby by astronomer Gem
 * Argument Of Periapsis = 209°
 * Longitude of Ascending Node = 152°
 * Mean Anomaly at Epoch = 337°
+
+# Planetary System
+
+Gememma has several known planets orbits with scattered inclinations.
+
+* Ammenon.
+* Lowel/Ollym.
+* Gannovar.
+* Mandrake/Rutherford and moons.
+* Pragnik.
