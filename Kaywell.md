@@ -1,3 +1,5 @@
+*To-do: get a picture of Kaywell without burning the film.*
+
 Name: Kaywell, Kaywell's Star.
 
 Designation: Kaywell A
@@ -45,6 +47,7 @@ Kaywell's Star is one of the closest systems to the Kerbol system, and one of th
 
 *Kaywell has a very massive system of planets, with three giant planets and three Super-Earth planets. All planets have moons, except for Shol. There's also several known minor planets.*
 
+Planets:    
 * Shol
 * Tyepolbynar
 * Mesbin/Derbin
