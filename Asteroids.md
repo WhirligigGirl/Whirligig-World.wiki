@@ -75,3 +75,22 @@ Asteroids can be found across the system in various populations.
 **Trans-Lowel/Ollym**: These objects are found on orbits which cross Lowel and Ollym and share roughly the same inclination and low eccentricities.
 
 **Trans-Mandrake/Rutherford**: Mostly Carbonaceous and Icy asteroids which orbit near Mandrake/Rutherford.
+
+# Celestial Bodies
+
+For completeness, here's a list of celestialBody asteroids and minor bodies (immovable objects with terrain and gravity).
+
+* 1 Wers. Gravitational primary body of the first asteroid to be detected in the Kaywell system. Dwarf Planet.
+* 1 Vizea. The smaller companion of Wers, but its brighter surface means it is the brightest component of the binary and thus was first to be discovered.
+* 2 Wolda. Wolda was found orbiting Kaywell between Shol and Tyepolbynar.
+* Jifgif (Tyepolbynar). Contact-binary inner satellite of Tyepolbynar.
+* Aerious (Tyepolbynar). Large rubble-pile in unstable (or possibly dynamically stable) Tyepolbynar orbit.
+* Statmun (Mesbin). Metallic asteroid in mesbin-stationary orbit.
+* Thresomin (Mesbin). Carbonaceous/Stony asteroid in mesbin-3:1-orbit.
+* Troymin (Mesbin). Stony asteroid in Kerbmun trojan orbit.
+* Denna (Valyr). Greenish stony satellite of Valyr.
+* Plaph (Valyr). Stony satellite of Valyr.
+* Didd (Manonam). Tiny stony subsatellite of Manonam.
+* 3 Rik. Large carbonaceous asteroid.
+* Mally (Reander). Reddish icy satellite of Reander.
+* 1P/Fophie. Comet in periodic inclined eccentric Kaywell orbit.
