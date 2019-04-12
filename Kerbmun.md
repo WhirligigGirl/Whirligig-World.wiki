@@ -45,3 +45,17 @@ Other:
 * Greenhouse Effect: 10° Celsius.
 * Temperature ASL: 11.85° Celsius.
 * Atmosphere Limit: 69,000 meters.
+
+# Geology
+
+![Kerbmun's Biome Map](https://i.imgur.com/1nxrX11.png)
+
+Kerbmun's surface is largely covered by oceans of saltwater with salinity similar to Kerbin's (and Earth's). The landmasses are mostly broken up into six or seven continents, with a few large islands making up the rest of the landmass.
+
+The terrain is covered in soil very similar to that found on Kerbin (and Earth), and most of it contains a fairly large amount of moisture due to the presence of rainfall.
+
+Each pole has a water-ice cap.
+
+# Astrobiology
+
+Kerbmun's oxygen rich atmosphere was detected even from Kerbin when it and Mesbin would transit in front of Kaywell. Oxygen, being highly reactive, is expected to be found only in other compounds, excess molecular oxygen should be long gone. As a result, it is very likely that Kerbmun has some plant life generating oxygen through photosynthesis. There doesn't appear to be any land life, given the apparent brown barren surface, but in the water there could be microorganisms or even complex life!
