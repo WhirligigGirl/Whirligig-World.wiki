@@ -42,6 +42,10 @@ Rediscovered (Mesbin): Naked eye star. Discovered to be nearby by astronomer Gem
 
 # Planetary System
 
+![Lowel, Gannovar, Mandrake, and Pragnik's orbits. Ammenon too close to Gememma be pictured.](https://i.imgur.com/XeLiZyU.png)
+
+*Lowel, Gannovar, Mandrake, and Pragnik's orbits. Ammenon too close to Gememma be pictured.*
+
 Gememma has several known planets orbits with scattered inclinations.
 
 * Ammenon.
