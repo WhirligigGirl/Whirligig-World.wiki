@@ -23,7 +23,7 @@ Rediscovery (Mesbin): Homeworld. (Known since crash)
 * True Equatorial Gravity = 4.58 Gee
 * Albedo = 0.15
 * Rotation Period = 1,701 seconds. (28 minutes, 21 seconds.)
-* Temperature = Between -100 and 180 Celsius. (Shadow vs Light)
+* Temperature = Between -100 and 180 °Celsius. (Shadow vs Light)
 
 # Orbital Properties
 
@@ -31,10 +31,10 @@ Rediscovery (Mesbin): Homeworld. (Known since crash)
 * Semi Major Axis = 21,759,744,400 meters. (1.455 kau)
 * Orbital Period = 155.423 earth days.
 * Eccentricity = 0.089
-* Inclination = 2.2 degrees to equator.
-* Mean Anomaly At Epoch = 0 (By definition)
-* Argument of Periapsis = 0 (By definition)
-* Longitude of Ascending Node = 0 (By definition)
+* Inclination = 2.2° to equator.
+* Mean Anomaly At Epoch = 0° (By definition)
+* Argument of Periapsis = 0° (By definition)
+* Longitude of Ascending Node = 0° (By definition)
 
 # Atmospheric Properties
 
@@ -51,8 +51,8 @@ Composition:
 * Carbon Dioxide 0.05%
 
 * Pressure: 1.0 atm.
-* Greenhouse Effect: 42.98 Celsius.
-* Polar Temperature: -28.15 Celsius.
+* Greenhouse Effect: 42.98° Celsius.
+* Polar Temperature: -28.15° Celsius.
 
 * Atmosphere limit = 77,000 meters from polar surface.
 * Exosphere limit = 984,827 meters from polar surface. 10,000 meters from equator. This is the altitude that must be crossed to enter "space" according to career-mode contracts and the timewarp system.
