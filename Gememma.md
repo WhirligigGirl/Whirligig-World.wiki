@@ -44,8 +44,6 @@ Rediscovered (Mesbin): Naked eye star. Discovered to be nearby by astronomer Gem
 
 ![Lowel, Gannovar, Mandrake, and Pragnik's orbits. Ammenon too close to Gememma be pictured.](https://i.imgur.com/XeLiZyU.png)
 
-*Lowel, Gannovar, Mandrake, and Pragnik's orbits. Ammenon too close to Gememma be pictured.*
-
 Gememma has several known planets orbits with scattered inclinations.
 
 * Ammenon.
@@ -53,3 +51,7 @@ Gememma has several known planets orbits with scattered inclinations.
 * Gannovar.
 * Mandrake/Rutherford and moons.
 * Pragnik.
+
+![](https://i.imgur.com/TqtKiTB.png)
+
+*Looking down on the plane of Ammenon and Gannovar's orbits, up close.*
