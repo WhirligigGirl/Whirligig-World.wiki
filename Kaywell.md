@@ -1,4 +1,4 @@
-*To-do: get a picture of Kaywell without burning the film.*
+![The sun](https://i.imgur.com/axD6SN5.png)
 
 Name: Kaywell, Kaywell's Star.
 
