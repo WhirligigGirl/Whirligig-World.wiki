@@ -1,4 +1,4 @@
-*To-do: get a picture of Gememma*
+![Gememma](https://i.imgur.com/ByIiZhr.png)
 
 Name: Gememma (Formerly and incorrectly "[Rodocer](https://github.com/GregroxMun/Whirligig-World/wiki/Rodocer)"), Kaywell's Star B.
 
