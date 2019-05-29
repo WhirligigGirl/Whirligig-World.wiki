@@ -29,6 +29,8 @@ Behold the Kaputnik Mk0 Electromechanical Program Executor and Four-Function Cal
 
 ---------
 
+# Discord Stuff: Volume 1
+
 **and now from discord:**
 
 04/26/2018
@@ -1833,6 +1835,8 @@ Gregrox (me): "^this."
 
 ---------------
 
+# Discord Stuff: Volume 2
+
 *A story presented on Discord from 3/17/2019
 
 "Charlene, our Kerbmun Planes keep falling apart on entry, what are we going to do about it?"
@@ -1989,8 +1993,89 @@ Kerbals from Kerbin are perhaps aware of the Mesbin colony, but they have a prin
 
 ------------
 
+**APRIL 1st** 2019
 
+[Ed note: to be clear, this was an April Fool's Joke. I have to be clear because some people seemed to not realize.]
 
+I'm releasing 1.0 today!
+
+Let me show you the new feature:
+
+Gurren Lagann: "I bet it's even more realism."
+
+Of course    
+you know me    
+all realism all the time    
+
+New, realistic Graymun texture   
+![Graymun but with Mesbin's texture](https://media.discordapp.net/attachments/366324807832305675/562284287848611850/unknown.png?width=345&height=407)
+
+New, realistic Kerbmun texture    
+![Kerbmun but with Mesbin's texture](https://media.discordapp.net/attachments/366324807832305675/562284374905716746/unknown.png?width=448&height=407)
+
+New, realistic Valyr texture    
+![Valyr but with Mesbin's texture](https://media.discordapp.net/attachments/366324807832305675/562284481453621306/unknown.png?width=453&height=407)
+
+New, realistic Reander texture    
+![Reander but with Mesbin's texture](https://media.discordapp.net/attachments/366324807832305675/562284577763098627/unknown.png?width=533&height=407)
+
+New, realistic Ammenon texture    
+![Ammenon but with Mesbin's texture](https://media.discordapp.net/attachments/366324807832305675/562284658969018368/unknown.png?width=432&height=407)
+
+New, realistic Lowel and Ammenon textures    
+![Lowel and Ollym but with Mesbin's texture](https://media.discordapp.net/attachments/366324807832305675/562284754293096461/unknown.png?width=431&height=407)
+
+New, realistic Shol texture    
+![Shol but with Mesbin's texture](https://media.discordapp.net/attachments/366324807832305675/562284849247813638/unknown.png?width=404&height=407)
+
+New, realistic Imterril and Tyepolbynar texture    
+![Imterril and Tyepolbynar but with Mesbin's texture](https://media.discordapp.net/attachments/366324807832305675/562284985634258955/unknown.png?width=381&height=407)
+
+And of course a new, realistic Gememma texture    
+![Gememma but with Mesbin's texture](https://media.discordapp.net/attachments/366324807832305675/562285958527975425/unknown.png?width=389&height=407)
+
+SnailsAttack: ":o"    
+SnailsAttack: "those look AWESOME. wait. you didn't take this opportunity to do Mesbin??????????"
+
+That one isn't finished yet.
+
+Snails: "Oh okay. I'm gonna get back to work now."
+
+Gurren Lagann: "I knew it all along. New, realistic textures for everything. Everything was GPP-ized."
+
+[Ed note: not sure if he gets that it was an april fool's joke and that's all Mesbin's texture.]
+
+This date is a wonderful date to make realistic planets.
+
+-----------------
+
+04/09/2019
+
+![Cola and Cheese from the Lunar Desert](https://images-ext-2.discordapp.net/external/jNPa7bsWq8rg5_InS4AvRKSebjg8921rjdVux88oWv8/https/pbs.twimg.com/media/D3sOC35U4AEcZol.jpg%3Alarge?width=673&height=407)    
+The difference on Mesbin is that you don't get nearly as much Phosphorus and Sulfur.
+
+Snails: "just skip all them inbetween steps and spoon lunar regolith directly into your mouth"
+
+MythicalBagels: "Sounds tasty."
+
+Snails: "that’s not your insides being torn apart by spiky particulates of ejecta it’s just spice. that’s actually way more food than I would have thought u could get out of just rocks and stuff."
+
+keep in mind that's just by elemental composition. And a cubic meter is a LOT of dirt.
+
+SnailsAttack: "would take an awful lot of    
+industrial processing    
+probably a lot of ways to do it though    
+chemically, separation via centrifuge or filters, melting/burning"
+
+And then you have to do vastly more interesting chemistry to turn carbon, hydrogen, nitrogen, oxygen, and trace elements into things like sugars and proteins    
+The technology to manufacture even very basic nutrition from rock does not exist on Earth today, let alone pre-spaceflight Mesbin    
+But plants can work wonders with very simple compounds of those elements    
+Mesbin has always had at least decent electricity generation, and the dominant metal used everywhere is aluminium, as it comes from breaking apart the soil to get oxygen
+
+Snails: "wait really?    
+huh    
+I figured it wouldn’t be so hard    
+and was wondering why we still use plants besides the pre-existing infrastructure built around the things"
 
 
 
