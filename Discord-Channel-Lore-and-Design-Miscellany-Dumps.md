@@ -2077,8 +2077,414 @@ huh
 I figured it wouldn’t be so hard    
 and was wondering why we still use plants besides the pre-existing infrastructure built around the things"
 
+your body doesn't need just simple compounds that can be easily generated from chemistry, it needs really complex things like amino acids and proteins and all sorts of complicated junk.
 
+---------------
 
+04/11/2019
 
+LOLEPiC243: "how would the higher gravity on Valyr make society there different from Kerbmun?    
+I suspect Valyr for example would have more aerodynamic planes because the atmosphere is thicker but the gravity is higher too    
+And also the much longer flight times    
+As such, we could assume Valyr having a lot more Concorde like supersonic planes    
+But with more fuel to actually travel the distances."
 
+Valyr society wouldn't really be different due to the gravity. Buildings would be half the size, stairs would be wider. The main difference is Valyr's nonbreathable atmosphere. The water is more toxic until it's filtered out.
 
+Habitats on Valyr will be pressurized to the same pressure as the exterior, which is within the realm of human (and therefore kerbal) habitability. Nitrogen narcosis would probably occur at these pressures, so the habitats will mostly have helium (which is not rare on Valyr), with the same nitrogen and oxygen partial pressures as on Earth/Kerbin, perhaps with some regional differences. It may be wise to increase oxygen partial pressure to help account for the extra energy necessary to get around.
+It would probably be more like living on Mesbin, except you'd live aboveground just like on Kerbmun.
+All the water has to be filtered, all air must be electrolosyzed.
+
+LOLEPiC243: "Ooh I didn't know the toxic atmosphere detail interesting    
+Wait what is the temperature there?"
+
+Comparable to Earth. I don't remember exactly.
+
+LOLEPiC243: "If it's habitable for kerbals I could see them all walking around out with oxygen masks etc
+So what makes the water toxic?"
+
+It's basically bleach. [Ed note: not literally, I mean that it's very basic. It's ammonia-rich water.]
+
+LOLEPiC: "Ohk so its pH is very high. So would it even still be water at that point?"
+
+yeah still mostly water.
+
+oh right no oxygen masks btw.
+
+LOLEPiC: wot
+
+hydrogen/oxygen is too flammable
+
+LOLEPiC: "Oh it's a hydrogen atmosphere. So if your suit cracks you'll explode."
+
+You dont need a pressure suit, but you do need an airtight suit    
+something like a hazmat suit with a life support backpack
+
+LOLEPiC: "would Valyr still have a blue atmosphere if it's that composition?"
+
+yes    
+atmospheres are blue from rayleigh scattering    
+which is true of any colourless gas.
+
+The atmosphere is not toxic, so airlocks have grated floors to collect water from steam, and they just burn off excess hydrogen before filling the airlocks with helium/nitrogen/oxygen breathing mix, and burn off the oxygen when filling it back up with hydrogen. The methane will also burn.
+
+LOLEPiC: "ohk so it's breathable save for the hydrogen."
+
+No it's not *breathable*, it's just not a poison. any carbon monoxide produced from the methane/oxygen reaction can be scrubbed out, but CO and CO2 should mostly hang around the bottom of the habitat anyway since it'd be a lot heavier than the mostly helium breathing mix, which is why co2 scrubbers are always on the floors of habitats.
+
+Terraforming probably should not happen on Valyr. There's native life there that kinda needs the hydrogen.
+
+LOLEPiC: "multicellular?"
+
+aye, fishies. Nothing interesting on land. Which is why it does still make sense to settle the planet. The most complex land life in the Kaywell-A system is the grass on Kerbmun. Valyr has no oxygen. the exhalations in the atmosphere that tell you life is there is Methane.
+
+LOLEPiC: "would you did if you ate those fish?" [Ed note: "would you exhale methane" I think is what he means.]
+
+Methane and Hydrogen replace CO2 and Oxygen (but in different ratios obviously). the fish are entirely incompatible biochemistry. it might taste okay as long as you got rid of anything actually toxic. but no nutritional value from it.
+
+LOLEPiC: "Ohk so like eating rubber or plastic."
+
+I can imagine medicines and stuff, maybe even spices, being found in the life on Valyr. By default anything you eat would be bitter or dangerous from the basic ocean, but after you remove the ammonia, it could be fine. Certain similarities in the chemistry might exist, there might be some nutrients that are common between the two. by elemental composition it'd be very similar. but the actual compounds might be very different.
+
+LOLEPiC: "How deep are Valyrs oceans?"
+
+Pretty darn. But not deep enough for pressurized hot ice to form. There's still a sandy surface down there.
+
+Valyr's atmosphere is actually *mostly* nitrogen, but the hydrogen partial pressure is still quite high.
+
+-----------------
+
+04/12/2019
+
+No one: ...     
+Adstriduum:    
+![A copy of my sketchbook cover of all the WW planets but in Flat Design style](https://media.discordapp.net/attachments/366324807832305675/566447780785291275/unknown.png?width=325&height=407)
+
+-------------
+
+04/16/2019
+
+[Ed note: I was testing principia compatibility with the Mandrake/Rutherford system, finding that with the osculating elements given to principia, the system is very unstable]
+
+Well that's not... right.
+
+![Mandrake and Rutheford with very eccentric moons](https://media.discordapp.net/attachments/366324807832305675/567776513408368658/unknown.png?width=489&height=407)
+
+Troymin don't do this to me.
+
+![Troymin on an eccentric orbit which crosses Graymun and Kerbmun](https://media.discordapp.net/attachments/366324807832305675/567778768123330567/unknown.png?width=446&height=407)
+
+DRASTIC PROBLEMS CALL FOR DRASTIC MEASURES 😐     
+![principia ephemeris settings](https://media.discordapp.net/attachments/366324807832305675/567782697070755846/unknown.png?width=434&height=89)
+
+SnailsAttack: "I don't understand one word of that."
+
+![Ollym in an inclined, eccentric orbit of Lowel](https://media.discordapp.net/attachments/366324807832305675/567787484562325507/unknown.png?width=370&height=379)    
+![Ollym colliding with Lowel](https://cdn.discordapp.com/attachments/366324807832305675/567787665207066645/unknown.png)
+
+Well crap. It seems like Lowel and Ollym are genuinely unstable. Tides from Gememma pull Ollym into a more inclined orbit, and this also boosts up the eccentricity.
+
+GrandProtectorDark: "Wait. How is your system not stable? Of all modmakers, I'd expect your mods to be basically stable by default."
+
+Whirligig World had always been from the start my least stable design    
+or so I had thought    
+turned out I could get Mesbin system to work in principia without too much modification    
+and I always make it a point to consider the stability of any orbits I create    
+but sometimes physics surprises you    
+I hadn't considered how the inclined orbit of Lowel/Ollym would affect what should otherwise be a perfectly stable orbit.    
+
+SnailsAttack: "How about the Mandrake system?"
+
+it's falling apart due to the inclined orbit AND some other problem which I have yet to find the root of
+
+SnailsAttack: "Oh."
+
+------------------
+
+05/01/2019
+
+The next update, 0.10.0, will probably be the final development version before 1.0.0. And since it is still in development there's still time to make an important set of major changes to the planet pack.
+
+The trouble is, I never checked Principia compatibility for the last several versions of Whirligig World. And parts of the system fall apart. Now most people would probably just make a principia-specific patch to fix those problems and call it a day, but unfortunately I'm not most people. When I started work on Whirligig World, I thought it was uncharacteristically unrealistic for me, but over time I've polished it, made it more realistic, and found justifications for things that I thought were unrealistic. I've sunk a lot of thought and effort into making Whirligig World a realistic system, and I feel I would always regret pushing Whirligig World to 1.0 with an unstable system, too late to fix anything for fear of ruining people's games. The Principia patch therefore must apply to the stock physics as well (aside from the axial tilt.)
+
+Here's a list of stability problems with Whirligig World in Principia:
+
+* Troymin, supposed trojan of Kerbmun, orbiting Mesbin, gets its eccentricity increased until it flies by Kerbmun.
+    * Kerbmun's orbit does not seem to change as much as Troymin's does leading up to the flyby, which leads me to suspect it might be a problem with how the trojan is set up and not a problem with perturbations from Derbin, but I'm not sure. I would really like to preserve Troymin as a Kerbmun Trojan as best as possible, even if that means moving Kerbmun, but it's possible there's a better solution involving tweaking Kerbmun's orbit.
+* Ollym's orbit around Lowel is unstable.
+    * Due to Lowel's inclined orbit around the nearby red dwarf Gememma, Ollym's inclination and eventually inclination gets significantly pumped up until Ollym crashes into Lowel. (And then it continues to evolve because principia doesn't collide planets) This appears to be a real instability, not an integration problem. I suspect the only solution is to reduce the inclination of Ollym with respect to Lowel's orbit, which will of course destroy the unique axial tilt and equatorial ice belt of Lowel.
+* Mandrake and Rutherford's minor moons, despite being a Pluto/Charon/Moons clone in mass ratios and orbit ratios, will fall apart quickly.
+    * I suspect there is probably a way to fix the resonance since it should be identical to the one in real life.
+
+I haven't decided exactly what I'm going to do about Kerbin and Troymin, but it will probably involve a pretty major change in their orbit.
+
+As for Lowel and Ollym, I don't want to get rid of Lowel's ice belt and axial tilt, so instead I'm going to separate Lowel and Ollym into different orbits. I'm not sure if they'll stay together as trojans, if they remain nearby, or if I move Ollym further out to be more like a Mars analogue, but they're no longer going to be a binary.
+
+Mandrake and Rutherford's satellites ought to be stable since they're based upon the stable Pluto/Charon system. I can tell that part of the instability seems to be a pumping up of the moons' inclinations, likely from tides from Gememma, so Mandrake's orbit will be made much less inclined. If that doesn't solve the problem, and I suspect it won't, there may be some way I can change the specifics of how the orbits are defined so that they remain in their resonance and aren't thrown out by Rutherford. If not, I'll have to break up the Pluto analogy and further separate the orbits.
+
+In somewhat less user-affecting news, WW 0.10.0 will include a new prerequisite (which will come with the pack alongside Kopernicus-Expansions) called Scientific Revolution, which allows for a better way of defining science definitions. I'll also be tweaking the user experience of homeworld switching somewhat. I intend to separate the actual homeworld swap from the lore changes, and there will be three sets of lore (sci-defs, descriptions, science multipliers), Mesbin, Kerbmun, and Generic. Generic will be used for Interstellar Consortium, as well as rare cases when you're not sure if the player is from Mesbin, Kerbmun, or Kerbin.
+
+--------------------------------------------------
+
+05/01/2019
+
+So Troymin is stable in US2    
+so there's some weirdness with how I need to define the orbits in principia, and I don't know what it is.    
+a similar and insurmountable problem occurs with Mandrake and Rutherford. The system is provably stable, but it is not stable in principia because of how the orbits are defined.
+
+SnailsAttack: "sounds like a pretty dumb issue. i think a principia patch would be better than trying to drastically change the whole gememma system. i know thats not what ye wanted to do though. cuz it seems like your system should be stable under normal circumstances."
+
+I want to make things stable in the real world. no matter what I do with principia, Lowel and Ollym wouldn't be stable irl. it's not an integration error, it's inclination pumping.
+
+SnailsAttack: "oh well yeah those should definitely be adjusted. but if the mandrake system instability is principia's fault and not the real world's you should probably just have a principia patch for it rather than changing it for the non-principia version. well, unless it ends up being better for both"
+
+I might make a principia-specific patch for M&R, and maybe for Troymin if I can't get that to work. troymin -> kerbmun moon.
+
+Snails: "would probably be best. not sure how you'd fix lowel and ollym though given that they need(?) to be in gememma's habitable zone and not get disrupted by m&r. could push m&r further out"
+
+There's no planetary stability problems, it's all in the moons.
+
+Snails: "wouldnt making em further apart fix the moon instability though. making the planets themselves further apart i mean"
+
+Snails: "or join the dark side >:)"
+
+No, it wouldn't help.
+
+-----------
+
+05/01/2019
+
+[Ed note: egg is the developer of Principia]
+
+[Me to egg:]  the sim i was doing with troymin didn't use km scale tolerance. I dunno what it used, because i didn't disable auto accuracy or whatever the new version of that is    
+My assumption had been, and perhaps that's wrong, that if the sim had a low accuracy and more perturbations, then if it remained stable then it still proved that the thing would really be stable.
+
+egg: "yeah nope
+if the sim has low accuracy, whether it's more or less stable will heavily depend on the choice of integrator    
+not sure how pefrl will fare there, it's a bit off the beaten track    
+(it also heavily depends on the specifics of the system)    
+you have taken a robust integrator with Principia and set a very small timestep, so my expectation is that any difference with US2 will come from either integration error on the US2 side (overly large tolerance for the system + integrator) or different initial state"
+
+I have no idea why troymin shouldn't be possible (it should work perfectly on paper, so to speak) , so I'm more inclined to assume it's a different initial state
+
+egg: "oh yeah it ought to be possible    
+that is, a trojan ought to be possible    
+describing that thing by its orbital elements is asking for pain though"
+
+egg: "as for getting elements that work, the easiest might be to do it from first principles in the circular restricted 3-body problem and to compute osculating elements by hand from there."
+
+I haven't even got the dimmest clue how to go about that.
+
+[Ed note: some time passes, during which I "fix" troymin by tilting it to 30 degrees inclination.]
+
+egg about the 'dimmest clue': "asking an egg probably."
+
+egg: "I feel the 'tilt it 30 degrees' solution is a bit boring."
+
+[Ed note: I changed the system by making Ollym its own planet getting about as much light as Mars, decreasing the inclination of Mandrake's orbit so it's nearly in an ordinary plane. Still need to tilt troymin and move rutherford for the principia-specific orbits patch as of 5/29/2019]
+
+-------------
+
+05/04/2019
+
+![Blue shiny Mesbin](https://media.discordapp.net/attachments/366324807832305675/574430453432451073/unknown.png?width=541&height=407)
+
+Don't get too excited, this is a bug, not a feature.
+
+-------------
+
+05/07/2019
+
+Scatterer's new scaledspace mesh mod is great.
+
+![Little bit of blue at the pole of Mesbin](https://media.discordapp.net/attachments/366324807832305675/575466056211103765/unknown.png?width=393&height=377)    
+![more blue at the pole](https://cdn.discordapp.com/attachments/366324807832305675/575466113668874247/unknown.png)
+
+![Kerbmun and Mesbin with scatterer](https://media.discordapp.net/attachments/366324807832305675/576913260109103107/unknown.png?width=644&height=407)
+
+![Mesbin from Kerbmun with scatterer](https://media.discordapp.net/attachments/366324807832305675/576914140044591105/unknown.png?width=674&height=407)
+
+----------
+
+05/12/2019
+
+Presented without comment.
+
+![A ball satellite](https://images-ext-1.discordapp.net/external/w-QN6Gu_guhx0Hlph7R0yndOB8-cwW7d3aJTpRw61xw/https/cdn.discordapp.com/attachments/385997468988342283/577285392575758345/unknown.png?width=654&height=407)
+
+--------------------
+
+05/28/2019
+
+*Written in response to a worldbuilding prompt "How often do people bathe in your world?"
+
+The Kerbals on the planet Mesbin live in caves and lava tubes underground since there is no atmosphere at the surface.
+ 
+Water is not impossible to find, but does rely on technology to make use of, there's no natural potable water within the planet. As a redult, water is conserved heavily. But hygeine is also important, otherwise the Kerbals would start killing each other or themselves over the stench, which naturally wouldn't help the issue. (And diseases would spread)
+ 
+Mesbinites therefore mostly bathed with damp and soapy washcloths that are boiled or microwaved to disinfect. Graywater is dumped into the graywater plumbing network (or in some places, the normal sewage plumbing network) and freshened up for others to use. There is a specific daily water ration per person, but this can be increased if it's needed (staying hydrated when ill, when pregnant, or if you get REALLY dirty and need a bath.) Overuse or misuse of this can get your extension privelages revoked, or cause you to receive a fine or jail time. In Mesomesbin, the nation with the space program, the society is fairly socialist, so you only need to pay for water extensions, not the default water ration.
+ 
+Other more unfettered capitalist states require that citizens pay for any water they consume. (Causing lots of bad hygeine because poor people will only pay for enough water to survive on) Some have exceptions but only for disabled people. Some places provide as much water as is necessary for free, especially if they are cities that have a big water industry, or if they're very socialist.
+ 
+Very wealthy mesbinites will take baths or even showers, though the latter re-use greywater internally so they're not too wasteful. A bath is viewed as a luxury, a shower is viewed by the non-rich as decadent.
+ 
+Some places may have common baths, which exist far more to fullfil the luxury of bathing rather than the hygeine part, as it's expected that you arrive and leave more or less clean. They're effectively public hot tubs, and one of the more successful businesses operating these spaces is the Dawton Kerman Family.
+
+-------------
+
+05/28/2019
+
+**Creation myth?** While the voyage of the colonists that traveled to Mesbin has been warped and mythified over the centuries in different ways by different cultures, there's no creation myth per se. My headcanon also presumes a secular origin of the Kerbol solar system, planet Kerbin, and the Kerbal species, which is analogous to humans and the earth.
+
+In-game, the clock starts on the Vernal Equinox (or the equivalent of it) with year zero being the year that the Space Program starts. Canonically, the calendars start on the Vernal Equinox, the year that the *U.S.C. Manifest Destiny* crashed into Mesbin and the colony was set up. Thus there's B.M.D. (Before Manifest Destiny) and A.M.D. (After Manifest Destiny). In stock KSP canon, the clock also starts the day that the space program starts. In my headcanon there would be some other calendar with an older dividing date, but I haven't fleshed it out.
+
+-------------
+
+05/28/2019
+
+Written in response to a prompt on r/Worldbuilding "What are some interesting weather formations on your world?"
+
+I suppose this is a bit of a stretch but... sometimes it "rains" rocks.
+ 
+The planet [Mesbin](http://imgur.com/gallery/sPPxRD3) is a supermassive rapidly rotating world (rotating once every 28 minutes) with an oblate shape and no atmosphere. Most people live underground in terraformed caves and lava tubes. The world was colonized by the U.S.C. Manifest Destiny when it crashed into Mesbin's equatorial bulge on its way to the Earthlike habitable moon it was aiming for. But there is increasingly more and more surface structures over time, and the equator with its moderate gravity is prime real estate.
+ 
+Structures have had to deal with hypervelocity micrometeoroid impacts on the surface for a lomg time. Even small specks of dust can do a lot of damage if they hit the ground in excess of 30 km/s, which is by no means unheard of here. This is solved by heavily armoring anything that needs to stay on the surface for large periods of time.
+ 
+Whipple shields which turn meteoroids into a spray of dust (or at these speeds, let's be honest, probably vapor or plasma) which hits a backplate are standard, and thick layers of foam and ceramics absorb worse impacts.
+ 
+But sometimes armor can only go so far. Mesbin has a diffuse ring of small bits of debris called "moonlets", ranging from large stones to house-sized boulders. They are mostly in stable orbits, but sometimes a chunk will enter an unstable resonance with one of the moons and it will be turned into a "mountainscraper", or worse, actually hit the planet. Now these collisions are actually fairly slow, as the rotation speed of the planet is not much lower than orbital speed. Usually you won't get anything faster than 3 km/s. They're also a lot less common than micrometeorites. Usually they'll just hit random ground and make a modest crater. But sometimes large chunks hit surface structures, causing SERIOUS damage.
+ 
+Once, a falling moonlet did not QUITE hit the ground, but instead hit the side of a tall hotel, completelly destroying the building. The resulting spray of debris had its orbit lowered to be in a near 1:1 resonance with Mesbin's rotation, and after more rocks fell from the sky in the same location over the next few fortnights, there was a single large moonlet remaining in an unstable 1:1 orbit for several months. Its orbit was tracked, and its final destination was tracked to a mountain that was being extensively mined. The collision would collapse the mineshafts, but the company refused to lose time evacuating the site, so they lost the lives of most of their workers instead.
+ 
+Mesbin also experiences modest solar weather. ~~Solar~~ Kaywell wind and other forms of ionizing radiation are monitored constantly by astronomers so that surface crews can find shelter during a flare. Mesbin's powerful magnetic field protects against the majority of solar wind and Kaywell is a calmer star than the Sun, so this is not as important as it would be for, say, the Moon.
+
+-------------
+
+05/29/2019. A short story.
+
+A thousand years ago, a huge shining silver and white cylinder blasted through space, boring a tunnel through a fairly dusty region of the local galaxy at a reasonable fraction of the speed of light. As fast as it was going, it was trying its damnest to slow down, which it could only do by, essentially, detonating the combined nuclear armament of every nation on Kerbin at the start of World War III. Every second. Anyone watching down carefully in the direction of travel during the brief reprieve between instances of Nuclear Armageddon would see a bright blue star, getting brighter and whiter with each passing day. And looking up through the vast cupola at the front of the ship would see a dim orange star getting dimmer and whiter with each passing day. Emblazoned on the side of the ship in brilliant glowing white text was the name of the vessel: U.S.C. Manifest Destiny. It would still be another year of deceleration before the Manifest Destiny arrived at its destination: the exomoon Kaywell A-dII, also known as Kerbmun.
+
+- - - 
+
+A little green woman -- Dr. Jenala Kerman -- floated down the ladders leading to the Mission Control Deck. She shyly peeked her head into the room.
+
+Two dozen crew in button-down shirts with ties and *Kerbal Interstellar Consortium* Badges on their shoulders were sitting in front of computer screens, idly typing, glancing at the viewscreen in the center of the room, unpacking snacks, and writing on sticky-notes.
+
+Jenala pulled herself towards the desk of the FlIght Dynamics Officer. He didn't look up. Jenala took a deep breath.
+
+"FIDO, I have some concerns with the Oberth-maneuver you've scheduled," Jenala Kerman said.
+
+"What is that woman doing on the bridge? She's not in uniform," said the Flight Dynamics Officer, Gimmal Kerman, only glancing up at Jenala for a brief moment.
+
+"Let's hear what she has to say, Gimmal," said Hidbrud Kerman, the Head of Mission Control.
+
+"I'm Dr. Jenala Kerman. I'm an astronomer and a trajectory analyst, and I've been monitoring our trajectory with respect to Kaywell A-d."
+
+"We're calling the planet by its proper name, ma'am," Gimmal sneered.
+
+"With all due respect Mr. FIDO, I believe we're on a collision course with Kay--err--Mesbin," Jenala said.
+
+"That's absurd," Gimmal said, pulling up the files on his computer screen, "See, look at this. We have a safety factor of 1.5, well within mission tolerances. We'll avoid the radius of Mesbin by the radius of Kerbin!"
+
+"I've double-checked my observations, and ran it through a few of my colleagues. My math checks out. We're on a collision course. Just barely, but very certainly," insisted Jenala.
+
+"Well WE double checked with MechBob 9000. And its math checks out for sure. Periapsis will be no closer than two thousand kilometers from the center of the planet," Gimmal said.
+
+"That's not what the problem is. No offense intended, but if you don't issue a course correction we will actually crash. No doubt about it," Jenala said, punching one fist into the other.
+
+"Hmm... I'm inclined to trust Mr. Gimmal," said Hidbrud, "and I'm especially inclined to trust MechBob. We'll look into the problem. You should get back up to the habitation section before we decelerate."
+
+Jenala lingered for a few moments, as Hidbrud turned around to talk, quietly, to another Mission Control Officer, before turning around. "You're dismissed, Dr. Jenala," Hidbrud said. Jenala, worriedly, climbed back up the ladder and out of the room.
+
+"We'll send Jenala," she mumbled to herself, "it's her data, it'll be great." Jenala made her way back up to the habitat module, muttering "sure, send the shy woman, that'll solve our problem."
+
+- - - 
+
+"MULCH! MULCH! That Kraken-sworn egg-head was right. BOOSTER, we have to abort NOW!" Gimmal said.
+
+"What? WHAT?" Said the BOOSTER officer.
+
+"SHE TRIED TO TELL ME, I CAN'T BELIEVE I MISSED IT," yelled Gimmal.
+
+"WHAT WAS IT?" Hidbrud yelled, running over to Gimmal.
+
+"LOOK AT THE VIEWSCREEN OF MESBIN. SEE THAT?" Gimmal's eyes were wide. A vast, parabolic terrain was laid out before them, and it was gradually getting larger.
+
+"OH MY GOD," Exclaimed Hidbrud. Gasps and expletives were uttered in the room, which fell silent for a moment.
+
+"The curvature of the horizon... it's... it's oblate. The pile of mulch must be spinning faster than a whirligig, the thing's twice as wide as we thought it was."
+
+Gimmal desperately tried to lay out a flight plan, but the surface was getting closer and closer. Finally he yelled out, "DAMNIT BOOSTER JUST TURN THE ENGINES ON AS MUCH AS YOU CAN!" 
+
+The BOOSTER officer complied and issued an order to the engine room to double up the nuclear charges and detonate ASAP. There was no time to ready the inertial dampers. Hidbrud issued a Red Alert and everyone strapped into their seats, reclining them back to turn them into acceleration couches. The first nuclear charge went off, slamming everyone down into the back of their seats. This was accompanied by expletives. More than a few of the Mission Control crew thought, for a brief second, that that was it, they had crashed, they were dead. The thought wore off just long enough for the terror to come back a second later when the crew were slammed into their seats again. This repeated a few times. The novelty wore off after a minute.
+
+"GUIDO, status?" Screamed Hidbrud.
+
+"Velocity down to 900 meters per second, altitude uncertain," said the Guidance Officer.
+
+Ten seconds later, the blasts stopped, and the Guidance Officer said, "We've stopped. FIDO, you had better have a plan, because we're falling, and I have no clue how high we a--"
+
+Before he finished his sentence, everyone was slammed into their seats one last time.
+
+The nuclear pulse engine and engineering decks were completely pulverized, exploding into a mass of rock, dust, and twisted metal as it smashed into the surface. The mission control deck was flattened like a tin can, as well as the main computer deck and the lower habitation decks. The upper half of the Manifest Destiny rested for a few moments on the smashed debris after it finally came to a stop. And the it began tilting, until it fell over, deforming but not breaching the whole starboard of the spacecraft. The interstellar dust shield, a large flat disk at the front of the ship, shattered into huge chunks as it hit the surface.
+
+Jenala woke up on the starboard wall of her quarters. It was a mess, with furniture, papers, filing cabinets, her computer, and her chair dumped unceremoniously around her. She tried to stand, before shouting to no one in particular, "HECK!" Her leg was broken, but she had mostly shouted out of frustration. "Now what?" She mumbled to herself.
+
+She looked out the window of her cabin. She could see a black sky and a bright rocky Munlike surface, the reflected light from which was the only thing that was lighting up the room.
+
+"Welcome to Mesbin," Jenala said, and rested her head back on the wall.
+
+---------------
+
+05/29/2019
+
+NatsuX: "so in 1000 years nobody worked on an engine to get out till the Space Program?"
+
+You gotta remember that even though they had built the technology to do ISRU and stuff to survive, for a very long time the tech level (and the economy, even!) was very low.    
+and for a few generations, the people living underground didn't even really care about leaving mesbin
+
+NatsuX: "Yeah that covers like a few 100 years    
+They would start doing research around Year 300 imo"
+
+we start with a few hundred people. You need a few million and a strong economy to have a space program.    
+and expansion is difficult when you have to mine huge amounts of rock to find the vital elements necessary for population growth
+
+NatsuX: "But that doesn't assume the fact that these are already space faring"
+
+they are not spacefaring. at first they can barely produce materials that can hold up against the vacuum.
+
+GrandProtectorDark: "They probably did not crash with an entire spacecraft construction industry."
+
+NatsuX: "They would have if they landed properly"
+
+True.
+
+GPD: "Knowing how to make a rocket is useless if you don't have the tools for it"
+
+Even truer.
+
+GPD: "or the **spare** resources."
+
+NatsuX: "Yes, but that doesn't mean development stops for a thousand years"
+
+It does though. because it's my world.
+
+again, the "thousand years" could very well be a thousand mesbin or kerbin years. so it'd really only be about 300 or 400 earth years.
+
+GPD: "You basically have to get a society back running from nothing.  Hard enough on a habitable world"
+
+Snails: "i think it could easily take a thousand years to build up their society enough to support a space program"
+
+GPD: "Even harder in a place that doesn't support sapient life (by default)"
+
+Snails: "Mesbin's tough."
+
+NatsuX: "I'd say it would take half the time"
+
+Snails: "I'd add another half."
+
+I think you're underestimating how difficult space really is, NatsuX.    
+for a long time, surface exploration was not even plausible    
+people mostly lived out their entire lives in small settlements, with very little population growth.
+
+Vacuum-tight, meteoroid-safe equipment on Mesbin was extremely heavy for a very long time, because the manufacturing tolerances neccesary for good, lightweight pressure vessels took a very long time to develop, and there was very little pressure to even begin developing until after surface exploration started. Then the Mesbinites had to practically relearn astronomy from scratch, realize that space would be a cool place to go, and only then could people actually start working on those things. Coinciding with better and better manufacturing tolerances and a public that is more and more interested in space, we finally get a space program with about the same manufacturing tech level as the real Earth one, but just with a lot more experience in keeping pressure vessels sealed and running closed life support.
