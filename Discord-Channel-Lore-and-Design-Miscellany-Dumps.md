@@ -1823,11 +1823,177 @@ March/14/2019
 
 I have determined that anyone who desires to play Whirligig World at full RSS scale is an absolute madman. furthermore, I have determined that they absolutely must be allowed to do so.
 
-----------
+----------------
 
 3/14/19
 
 LOLEPiC243: "So whats the lore explanation for kerbals living on Mesbin?"
 
 Gregrox (me): "^this."
+
+---------------
+
+*A story presented on Discord from 3/17/2019
+
+"Charlene, our Kerbmun Planes keep falling apart on entry, what are we going to do about it?"
+
+"I think that we're gunna hafta just send more and more and more till we get it right."
+
+"It's too expensive to keep sending up these probes to keep having them burn up! The budget for Kerbmun aeronautics is running dry, and we only have so many launch vehicles."
+
+"Oh. Huh. Frick."
+
+"You and your team need to figure out how to design an airplane that can survive atmospheric entry before it launches, or we will go back to using heatshields, parachutes, and luck."
+
+later...
+
+"You think this new wind tunnel is gunna work, Anne Lan?"
+
+"Oh you betcha, Charlie."
+
+"Okay. Jebediah! Turn on the rocket motor!"
+(what better way to test atmospheric re-entry than with a gigantic rocket engine?)
+later...
+
+"So that rocket wind tunnel was short lived. But we did narrow down the designs."
+
+"That's not good enough."
+
+"I have an idea."
+
+"What is it?"
+
+"Let's launch all six designs at once!"
+
+"You're insane, kid."
+
+"No, no, no, see we'll build 1/6th scale models of each of the plane designs, real dumb things with just a transmitter and a clock, and we'll toss 'em over to Kerbmun."
+
+"I'm listening..."
+
+"Whichever plane survives the trip will be the final model. It's just two Heavy Lifter launches. One for the test planes, one for the final mission. And we can test that final one in a rebuilt rocket-powered wind tunnel, too."
+
+--------------------
+
+03/19/2019
+
+Valyrians would be comfortable on most Mesbinite cities--a little under half of Mesbin settlements would be at gravities above 2 gee, with progressively fewer settlements at higher gravities.
+Derbin and Valyr are twins in a similar way that Venus and Earth are.
+Mesbin, had it not been spun up early on, would have been a gas giant.
+
+LOLEPiC243: "now lets just imagine the Kerbals terraformed Oshan. Now we have Kerbals living under 0.35g. These Kerbals would need bone implants and such if they ever want to visit Derbin or Valyr as those worlds would have 6x the gravity."
+LOLEPiC243: "I wonder how the gravity differences causing them to not be able to live on each-others worlds naturally would affect culture"
+LOLEPiC243: "And then you would have Kerbmun Kerbals who could handle both gravities"
+
+Adstri~~duum~~: "I don't think Oshan can be terraformed"
+
+Bill: "All I have to say is... if you're stubborn enough, anything can be terraformed."
+
+Oshan could be terraformed. Fairly easily even. Just melt the ice and you have suddenly drastically decreased the albedo of the moon.
+Introduce a strong greenhouse atmosphere and it will be done.
+
+Adstri: "isn't the gravity too low though? Plus I'd imagine that it lacks a significant magnetic field"
+
+SnailsAttack: "It's a good ways from the sun. idk what the gravity is though."
+
+Adstri: "in my mind oshan could be terraformed, but the conditions wouldn't be earthlike enough to provide a comfortable environment"
+
+In general, icy worlds can't be terraformed in the normal sense
+Lito would melt into poisonous water.
+in fact the whole thing is almost pure volatiles
+no rocky core really
+
+---------------------
+
+03/19/2019
+
+![A picture of Ammenon](https://media.discordapp.net/attachments/366324807832305675/557744856445878302/unknown.png?width=401&height=407)
+
+Ammenon was, counter-intuitively, the second planet to be discovered around Gememma. Before the invention of the telescope, Gememma was the subject of much study. Astronomer Annie Kerman monitored the light of Gememma with a photometer that was pointed at Gememma and left on a clock drive for several weeks. The data showed that, in addition to regular sunspots, occasional stellar flares, and occultations from Mesbin, the light curve showed something unexpected--little dips in the light for a few moments at a time, with a periodicity of about ten hours. At first she thought it was some strange variability cycle of the star. Much later, astronomer Crimmenon Kerman discovered that the dip in Annie's light curves could be explained by a dwarf planet in a low orbit around Gememma. The planet carries the name Annie and Crimmenon's Planet, but since that's quite the mouthful and didn't have the benefit of a popular science fiction novel canonizing the long name, the official nickname of "Ammenon" stuck. The planet--or dwarf planet--or arguably even moon--is thought to be extremely hot.
+
+![Ammenon and Gememma](https://media.discordapp.net/attachments/366324807832305675/557751204839555104/unknown.png?width=572&height=407)
+
+-----------------------------
+
+03/21/2019
+
+Mesbin's like a giant-planet-mass super-earth before it was hit with "Mestheia" and became a synestia. The original Mesbin would have still had a much larger rocky core compared to its hydrogen envelope, but the hydrogen/helium atmosphere would still have been so thick the planet would have been indistinguishable from a gas giant as seen from space. Maybe 10% atmosphere by volume.
+
+Then "Mestheia" (Mesbin-Theia) hits Proto-Mesbin, spinning it up into a synestia structure--a Mantle/Atmosphere/Disk. The hydrogen/helium is super-heated and easily escapes the synestia, leaving behind a synestia with a much thinner gas content. Once the synestia cools, forming Kerbmun, Graymun, and Notmun (which is not a moon anymore since it eventually got torn apart into a ring, its core became Statmun), Mesbin is a triaxial ellipsoid shape like Haumea. Spinning too fast to be oblate. It still has a thick atmosphere of hydrogen and helium, several hundred atmospheres of pressure. But it's connected smoothly at the tips of the equator to an atmosphere disk. This atmosphere disk fades smoothly out past where Kerbmun is now, as the gas is slowly siphoned out into space.
+
+Tidal dynamics with Mesbin's moons slow its rotation over time, the atmosphere gets thinner and thinner, to a few atmospheres of pressure. Mesbin is now circular at the equator, an oblate spheroid. At this point, its equator would experience less than 1 gee of gravity. Notmun gets torn apart, and its debris becomes embedded in the atmosphere disk, and statmun forms as discussed before.
+
+A huge impactor strikes a deep crater into Mesbin's north pole. Atmosphere fills the crater and shit I gotta go!
+I'll continue this in a bit...
+
+[Ed note: I never continued that]
+
+--------------
+
+03/29/2019
+
+![Drawing of all WW planets to scale]
+(https://cdn.discordapp.com/attachments/366324807832305675/561245880162975804/IMG_20190329_134715_594.jpg)
+
+Mesbin may be huge but it's nothing compared to Shol!
+
+[Ed note: In RSS terms, Kerbmun is about the size of Earth, and Jupiter is between the size of Tyepolbynar and Reander. Shol is HUGE.]
+
+![My two WW-covered sketchbooks](https://media.discordapp.net/attachments/366324807832305675/561319992503828520/20190329_184414.jpg?width=545&height=407)
+
+![the inside cover of the mesbin sketchbook]
+(https://media.discordapp.net/attachments/366324807832305675/561320074687021056/20190329_184434.jpg?width=545&height=407)
+
+Shol is almost as big as the star Gememma.
+
+------------
+
+03/29/2019
+
+GrandProtectorDark: "Some thought I had. Is there something like an "empire strengh gradient" going from equator to polar regions?"
+
+GPD: "As in the strong factions secure themself prime "land" around the nice regions of "normal" pleasant levels of gravity? And the weaker, the further away are factions pushed from the nice gravity"
+
+I don't think so. Kerbals native to a given gravitational environment find it comfortable.
+
+GPD: "Hmm ok."
+
+GPD: "Dunno how much extra gravity is too much for comfort."
+
+Kerbals dont like too much higher gravity
+so expansion is gradual
+and slower with increasing gravity
+that's why they're only up to 6 Gee after nearly a thousand years.
+
+SnailsAttack: "imagine climbing stairs in 6 gees of gravity. 1 gee stairs already sucks."
+
+They don't use stairs, they use ramps.
+Spiral ramps sometimes to save space.
+
+Snails: "oh right they're probably all in wheelchairs or somethin lol"
+
+Nah. Lot of wheelchairs to support visitors from lower gee. But most of the high gee kerbals walk on all fours.
+
+the population lasted a long time at equatorial gravity, and was small for the first 500 years or so
+when the population really started growing, all the equatorial real estate was taken up and further north and south had to be colonized
+and it's slowly been going further from equatorial for the next 400 or so years
+i have not narrowed down exactly how long kerbals have been on Mesbin aside from "about a thousand years"
+so it could be as low as 700 years
+probably not more than a thousand though
+
+------------
+
+3/30/2019
+
+Kerbals from Kerbin are perhaps aware of the Mesbin colony, but they have a principle of noninterference which is argued to apply to lost colonies such as Mesbin.
+
+------------
+
+
+
+
+
+
+
+
 
