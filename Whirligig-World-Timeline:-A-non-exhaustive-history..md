@@ -85,6 +85,8 @@ Over the next few years they would be used to explore the area around Barzor and
 
 Year 360: Gememma Kerman discovers that the star which was thought to be "Rodocer" was in fact a totally different, "local star of planetary nature." The year after, she published her results in the journal "Space and Some Things To Find In It" and was killed by angry astrologers. The star would become known as Gememma's Star to pay tribute to her and to spite the astrologers.
 
+Year 365: Annie Kerman sets up a photometer to measure the light curve of Gememma. Her light curves would be used in astronomy textbooks for centuries to come.
+
 Year 370: The telescope is invented, and was merely used as a novelty, an expensive toy. It didn't take long for astronomers to realize that it had potential--but it would be impossible to use on the surface of Mesbin, as the eyepiece couldn't reach the eye of observer through a space suit visor.
 
 Year 410: By this point many of the caves around Barzor-Refuge had been colonized. All of them up until now were connected by tunnels and trains to Barzor-Refuge. The population was nearly 100,000. The civlization has adopted a currency and is becoming increasingly hierarchical and capitalist. Vertical mobility has decreased and there is now a clear upper, middle, and lower class. The Mesbin Worker's Party claim to have figured out how to fix heirarchies, and are trying to change the system.
@@ -120,4 +122,32 @@ Year 476: Two convoys of exploration vehicles from the Southern States and Mesom
 
 Year 481: The First Mesbin War ends, with a Southern States victory. During the conflict, member-cities of both sides seceded and announced their neutrality to save themselves. They would then begin expansion of their own.
 
-Year 495: Mesomesbin, after having rebuilt their army, decide to take the cave by force again, igniting the Second Mesbin War. This time the other nations began to fight as well. The city-state of Gravelboro invented gunpowder rockets for the purpose of 
+Year 495: Mesomesbin, after having rebuilt their army, decide to take the cave by force again, igniting the Second Mesbin War. This time the other nations began to fight as well. The city-state of Gravelboro invented gunpowder rockets for the purpose of defending their airlock--the ability to fire munitions from a great distance was invaluable. Military strategists discovered a couple peculiar quirks of Mesbin's physics--the coriolis effect, which caused missiles and guns to fly off the expected course, and an orbital effect where the range of a gunshot was much lower when pointed west than east. Bombshells and cannons would fly off into the distance when launched east and would barely travel at all when launched west.
+
+Year 496: Mesomesbin steals rocket technology from Gravelboro and uses it offensively to demolish the airlock of conflicted cave-city. The Southern States retaliate and launch an all-out invasion of Refuge and Barzor. Mesomesbin narrowly avoids a crippling defeat. Materials science developed during the war improves to the point that electric motors powerful enough to drive vehicles are developed. Mandrake and Rutherford Kerman, the first and only conjoined twins to be born on Mesbin, are born.
+
+Year 497: The Second War ends with a treaty drawing up the borders of all known nations. Border monitoring posts are established. The resulting damage from the war resulted in many connected settlements becoming disconnected, and deciding that rather than rejoin the volatile Mesomesbin, they would remain their own powers.
+
+Year 498: Electric-motor powered train runs between Barzor and Refuge for the first time. Engineers and inventors experiment with the new rocket technology for more peaceful means. The moment the technology fell into public hands, Kerbals remembered why they loved them so much in the first place. Many an inventor tried their hand at building flying machines with the solid propelled rockets, and many a test pilot died for the cause. 
+
+Year 499: Hubert Alfonso Kermanov II claimed to have hit Statmun with a rocket.
+
+Year 500: Ammonium/Oxidizer solid fuel rocket developed, with superior specific impulse.
+
+Year 501: Nuclear physics is (re)discovered.
+
+Year 503: Overland Hotel and Resort built by the Mesomesbin Relaxation Company.
+
+Year 507: Overland Hotel and Resort destroyed by a "stragler" moonlet, shortly before a mining operation by the Quarry Freedom Company was destroyed by debris from that same impact. 500 Kerbals killed. First mechanical computer built by Probodobodobodobodobodobodobodobodobodobo...
+
+Year 508: Mesomesbin Moonlet Tracking and Defense Program is established. A tracking station was built to track and continually monitor all moonlets, as well as other potentially threatening asteroids. First successful nuclear reactor test.
+
+Year 509: New fleets of all-electric exploration and utility vehicles are being developed as battery technology improves. Vacuum tube circuitry is invented.
+
+Year 515: Ammenon is discovered by Crimmenon Kerman by analyzing Annie Kerman's Gememma photometry data. Lowel Kerman, perhaps wanting to ride on the planet hype, announces a spurious claim of having discovered a planet of his own around Gememma.
+
+Year 533: Mandrake and Rutherford take job at Donklan Equatorial Binocular Observatory. Newfort Kerman discovers Pragnik and debunks his own Gememman Aether theory.
+
+Year 544: Mandrake and Rutherford discover the binary nature of the blue Gememma planet, and the planet is named after the two.
+
+Year 
