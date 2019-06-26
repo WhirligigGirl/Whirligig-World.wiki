@@ -79,10 +79,18 @@ Year 306: The second revision of the prototype exploration vehicle was built. Th
 
 Year 307: The Barzor-Refuge council ordered 10 exploration vehicles to be built. 
 
-Over the next few years they would be used to explore the area around Barzor and Refuge, recording the location of several promising caverns. Celestial navigation was redeveloped as a science to accurately locate the new landmarks. People started to wonder about the heavens... which had up until then been considered an unimportant science that was rarely taught to the point that knowledge of astronomy dwindled.
+Over the next few years they would be used to explore the area around Barzor and Refuge, recording the location of several promising caverns. Celestial navigation was redeveloped as a science to accurately locate the new landmarks. People started to wonder about the heavens... which had up until then been considered an unimportant science that was rarely taught to the point that knowledge of astronomy dwindled. 
 
-360: Gememma Kerman discovers that the star which was thought to be "Rodocer" was in fact a totally different, "local star of planetary nature." The year after, she published her results in the journal "Space and Some Things To Find In It" and was killed by angry astrologers. The star would become known as Gememma's Star to pay tribute to her and to spite the astrologers.
+Year 360: Gememma Kerman discovers that the star which was thought to be "Rodocer" was in fact a totally different, "local star of planetary nature." The year after, she published her results in the journal "Space and Some Things To Find In It" and was killed by angry astrologers. The star would become known as Gememma's Star to pay tribute to her and to spite the astrologers.
+
+Year 370: The telescope is invented, and was merely used as a novelty, an expensive toy. It didn't take long for astronomers to realize that it had potential--but it would be impossible to use on the surface of Mesbin, as the eyepiece couldn't reach the eye of observer through a space suit visor.
 
 Year 410: By this point many of the caves around Barzor-Refuge had been colonized. All of them up until now were connected by tunnels and trains to Barzor-Refuge. The population was nearly 100,000. The civlization has adopted a currency and is becoming increasingly hierarchical and capitalist. Vertical mobility has decreased and there is now a clear upper, middle, and lower class. The Mesbin Worker's Party claim to have figured out how to fix heirarchies, and are trying to change the system.
 
-Year 415: A part of the Mesbin Worker's Party do something quite radical: they decided to start from scratch. They packed up all the equipment they figured they'd need to start an entirely new colony, and left in a convoy of 40 exploration vehicles. Their destination was a modestly large lava tube near the southernmost edge of the known lands.
+Year 415: A part of the Mesbin Worker's Party do something quite radical: they decided to start from scratch. They packed up all the equipment they figured they'd need to start an entirely new colony, and left in a convoy of 40 exploration vehicles. Their destination was a modestly large lava tube near the southernmost edge of the known lands. 
+Meanwhile the first astronomical observatory is built, in the form of a glass hemisphere built on the surface of Mesbin with an airlock that would allow an astronomer to use a telescope. Initially the plan was to simply hold the telescope, but the need for an actual mount was quickly discovered--Mesbin rotates too fast. The first astronomer to use the telescope was Jerend Mesoman. She was able to see Graymun in incredible detail and was able to resolve the continents on Kerbmun.
+
+Year 416: The observatory was a catastrophic failure. Everyone who used it, unprotected from Kaywell's ultraviolet radiation, developed severe sunburns and a few astronomers died of skin cancer. Finally, the observatory exploded when it was damaged by a single micrometeorite, which caused the dome to completely shatter.
+Meanwhile the small main cave colonized by the Mesbin Worker's Party, and named Mescov, was rendered habitable.
+
+*to be continued*
