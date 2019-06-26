@@ -27,12 +27,24 @@ Year 61: As the solar panels powering Refuge begin to diminish in power output a
 
 Year 62: Drilling to harness Mesbin's geothermal energy begins.
 
-Year 83: The last surviving member of the original *Manifest Destiny* mission has died. Two generations have been born on Mesbin, but due to Mesbin's natural deficiency in vital elements, the population has only grown to 502 Kerbals.
+Year 79: The last surviving member of the original *Manifest Destiny* mission has died. Two generations have been born on Mesbin, but due to Mesbin's natural deficiency in vital elements, the population has only grown to 502 Kerbals.
 
-Year 85: The last piece of equipment from the original *Manifest Destiny* has failed, an electric motor being used as a ventilation fan, formerly a wheel from one of the rovers that had long since failed.
+Year 85: The last piece of equipment from the original *Manifest Destiny* has failed, an electric motor being used as a ventilation fan, formerly a wheel from one of the rovers that had long since failed. First generation of Mesbin-born kerbals, are dying off and, after being recycled, a new generation of children can be born.
 
 Year 86: The Separatist's Party is formed, a small group of colonists who wish to split off and form their own settlement. Refuge is now 70% geothermal powered.
 
-Year 145: By this point, increased industry has resulted in more technology. Manufacturing standards are still extremely poor, and limited materials mean that manufacturing new equipment is difficult. However, vital elements mining has now increased enough that population is starting to grow.
+Year 145: By this point, increased industry has resulted in more technology, from fireless-steam traction engines being used on the farms to running water in all homes. Manufacturing standards are still extremely poor, and limited materials mean that manufacturing new equipment is difficult. However, vital elements mining has now increased enough that population is starting to grow, and is now at 690
 
-Year 155: The population has grown enough that it's becoming clear that the Refuge is not big enough to support 
+Year 155: The population has grown enough that it's becoming clear that the Refuge is not big enough to support the entire colony. At this point the population is 800, many of which are children.
+
+Year 161: The Separatists begin hiring and training engineers and scientists to look for a way to explore Mesbin and find a better settlement.
+
+Year 170: By this point the population has reached the maximum carrying capacity of Refuge, 1,700. Refuge is now filled with multi-floor cobblestone buildings. Previously the farms were able to supply everyone with fresh meat, vegetables, and fruit at least once a week, but now there's not enough room, and the more varied traditional farms were being replaced with algal gunk farms to keep everyone fed. Only the people who are determined to have the most important jobs are allowed to have meat and fresh plants, and for the first time, a power hierarchy began to form.
+
+Year 179: The Separatist Engineering Corps invent the first prototype of an Aluminium-Oxygen-fueled steam engine, and demonstrate a small scale train running through the city square. They rally for separation soon, and the public begins to support them for the sake of expansion. Enough new members join with this mindset that the Separatist Party is renamed the Expansionist Party.
+
+Year 195: Expedition One is sent out, with ten explorers setting off on foot. No one had gone farther away from Refuge than the end of the solar panels in over a century. The expedition is very nearly a failure. The low-tech space suits were extremely hard to move around in, and had thermal expansion problems during Mesbin's 28-minute-long rotation period. Their only source of shelter was their space suits. This lead to a tragic series of accidents. They were however able to discover the entrance to a nearby cave. When they returned, and only four of them did, Refuge officially began planning to tunnel over the 109 kilometers to the cave.
+
+Year 196: The first railroad is built on Mesbin. A stationary steam engine powered by geothermal energy pulled cars up and down 
+
+Year 210: 
