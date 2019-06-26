@@ -106,12 +106,12 @@ Year 420: Mescov allies with the southern colonies, forming the Southern States 
 Year 421: The SSM begin exploring lands further to the south. Meanwhile, Mesomesbin continues to spread around the equator. Statmun is discovered as the floating mountain "Aetheris Mons" by a Mesomesbin Exploration Vehicle.
 Using an almanac of observations compiled over 70 years, Yattok Kerlingson Jr formulated his four laws of orbital motion.
 
-Year 422: Astronomers and physicists (re)discover that Mesbin's shape and rotation are linked, and that the mysterious Aetheris Mons could be explained if it were in fact a moon orbiting at the same rate as Mesbin. Astronomers give it the name Statmun.
+Year 422: Astronomers and physicists (re)discover that Mesbin's shape and rotation are linked, and that the mysterious Aetheris Mons could be explained if it were in fact a moon orbiting at the same rate as Mesbin. Astronomers give it the name Statmun. Troymin is discovered.
 
 Year 450: Following in the success of Mescov, many groups begin to spread to then-unclaimed lands. The first aboveground Garden is established above Barzor, a huge glass dome covering a park. Frosted bluish glass protects inhabitants against UV radiation and gives the vague appearance of what it would be like on Kerbin. A "natural" environment inside, with grass and trees and flowers, is a welcome sight. Despite the frosted glass, as Graymun and Kerbmun are revealed in blurry form to the public, astronomy begins to be more and more respected by the general public.
 
-Year 452: Photographs of the moons of Mesbin are becoming widely distributed. Troymin is discovered.
+Year 452: Photographs of the moons of Mesbin are becoming widely distributed.
 
-Year 453: A 10 meter wide asteroid impacts Mesbin within a few kilometers of a cave-city called Heebelstead. The cave collapses, killing 1,303 Kerbals.
+Year 453: A 10 meter wide asteroid impacts Mesbin within a few kilometers of a cave-city called Heebelstead. The cave collapses, killing 1,303 Kerbals. The investigation reveals that the origin of the impactor was from a ring of moonlets orbiting Mesbin. Astronomers begin to discover and track these moonlets.
 
 Year 475: Billy-Bobrik Kerman, certified Rich Man and head of the astronomy department at Barzon University, forms a group to start designing a safe public observatory to allow the general public to come and observe the planets.
