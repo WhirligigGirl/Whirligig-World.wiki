@@ -33,18 +33,30 @@ Year 85: The last piece of equipment from the original *Manifest Destiny* has fa
 
 Year 86: The Separatist's Party is formed, a small group of colonists who wish to split off and form their own settlement. Refuge is now 70% geothermal powered.
 
-Year 145: By this point, increased industry has resulted in more technology, from fireless-steam traction engines being used on the farms to running water in all homes. Manufacturing standards are still extremely poor, and limited materials mean that manufacturing new equipment is difficult. However, vital elements mining has now increased enough that population is starting to grow, and is now at 690
+Year 145: By this point, increased industry has resulted in more technology, from fireless-steam traction engines being used on the farms to running water in all homes. Manufacturing standards are still extremely poor, and limited materials mean that manufacturing new equipment is difficult. However, vital elements mining has now increased enough that population is starting to grow, and is now at 690.
 
 Year 155: The population has grown enough that it's becoming clear that the Refuge is not big enough to support the entire colony. At this point the population is 800, many of which are children.
 
 Year 161: The Separatists begin hiring and training engineers and scientists to look for a way to explore Mesbin and find a better settlement.
 
-Year 170: By this point the population has reached the maximum carrying capacity of Refuge, 1,700. Refuge is now filled with multi-floor cobblestone buildings. Previously the farms were able to supply everyone with fresh meat, vegetables, and fruit at least once a week, but now there's not enough room, and the more varied traditional farms were being replaced with algal gunk farms to keep everyone fed. Only the people who are determined to have the most important jobs are allowed to have meat and fresh plants, and for the first time, a power hierarchy began to form.
+Year 170: By this point the population has reached the maximum carrying capacity of Refuge, 1,700. Refuge is now filled with multi-floor cobblestone buildings. Previously the farms were able to supply everyone with fresh meat, vegetables, and fruit at least once a week, but now there's not enough room, and the more varied traditional farms were being replaced with algal gunk farms to keep everyone fed. Only the people who are determined to have the most important jobs are allowed to have meat and fresh plants, and for the first time, a power hierarchy began to form. The populations of the large animals fell dangerously low, with the animal farmers insisting that the population be maintained above at least 50 and the rest of the population insisting that those vital elements be put to better use.
 
-Year 179: The Separatist Engineering Corps invent the first prototype of an Aluminium-Oxygen-fueled steam engine, and demonstrate a small scale train running through the city square. They rally for separation soon, and the public begins to support them for the sake of expansion. Enough new members join with this mindset that the Separatist Party is renamed the Expansionist Party.
+Year 179: The Separatist Engineering Corps invent the first prototype of a mobile steam engine, and demonstrate a small scale vehicle running through the city square. They rally for separation soon, and the public begins to support them for the sake of expansion. Enough new members join with this mindset that the Separatist Party is renamed the Expansionist Party.
 
-Year 195: Expedition One is sent out, with ten explorers setting off on foot. No one had gone farther away from Refuge than the end of the solar panels in over a century. The expedition is very nearly a failure. The low-tech space suits were extremely hard to move around in, and had thermal expansion problems during Mesbin's 28-minute-long rotation period. Their only source of shelter was their space suits. This lead to a tragic series of accidents. They were however able to discover the entrance to a nearby cave. When they returned, and only four of them did, Refuge officially began planning to tunnel over the 109 kilometers to the cave.
+Year 195: Expedition One is sent out, with ten explorers setting off on foot. No one had gone farther away from Refuge than the end of the solar panels in over a century. The expedition is very nearly a failure. The low-tech space suits were extremely hard to move around in, and had thermal expansion problems during Mesbin's 28-minute-long rotation period. Their only source of shelter was their space suits. This lead to a tragic series of accidents. They were however able to discover the entrance to a nearby cave. When they returned, and only four of them did, Refuge officially began planning to tunnel over the 54 kilometers to the cave.
 
-Year 196: The first railroad is built on Mesbin. A stationary steam engine powered by geothermal energy pulled cars up and down 
+Year 196: The first railroad is built on Mesbin. A stationary steam engine powered by geothermal energy pulled cars of rock from the tunnel boring operation, where they'd be deposited outside, with a secondary airlock used to avoid the entire town being depressurized.
 
-Year 210: 
+Year 210: The tunnel to the cave is finished. The second cave, now dubbed Barzor, turned out to be a vast network of caves and lava tubes. The railway is traversed using Equus (horse) and carriage. Solar boilers and generators were built above Barzor and the caves were lit up with electric bulbs. The operation to prepare Barzor for farming and habitation began.
+
+Year 212: The main chamber of Barzor nearest the tunnel had been blocked off from the other caves and tubes, and the surface.
+
+Year 213: The environmental control facility was built in Barzor to handle air conditioning and recycling. Furnaces broke up aluminium-oxide in the soil into oxygen and aluminium on a vast scale, and the air had to be cooled down before it could be used.
+
+Year 214: Geothermal power plants are built inside Barzor.
+
+Year 218: After several years of work, Barzor's main chamber had been rendered fully habitable to the unprotected Kerbal, and a vast multi-level farm was constructed before anything else, and meat would slowly return to the diet of most of Refuge. The vast amounts of rock that was displaced and refined to tunnel through to Barzor and produce enough atmosphere resulted in a proportionally quite vast amount of vital elements, and the population was able to grow, after the farmers ensured that their crops and animals would have enough to survive.
+
+Year 250: By this point, the population had nearly doubled to 3000. The operations to open up more and more of Barzor continued.
+
+Year 280: Barzor was now more populated than Refuge, and a steam train (a fireless engine heated with geothermal energy) regularly took passengers between Refuge and Barzor's housing district, while freight trains took food and supplies between the towns.
