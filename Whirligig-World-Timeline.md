@@ -41,6 +41,8 @@ Year 161: The Separatists begin hiring and training engineers and scientists to 
 
 Year 170: By this point the population has reached the maximum carrying capacity of Refuge, 1,700. Refuge is now filled with multi-floor cobblestone buildings. Previously the farms were able to supply everyone with fresh meat, vegetables, and fruit at least once a week, but now there's not enough room, and the more varied traditional farms were being replaced with algal gunk farms to keep everyone fed. Only the people who are determined to have the most important jobs are allowed to have meat and fresh plants, and for the first time, a power hierarchy began to form. The populations of the large animals fell dangerously low, with the animal farmers insisting that the population be maintained above at least 50 and the rest of the population insisting that those vital elements be put to better use.
 
+Year 174: The population had grown to be far too big for unstated rules and a lack of structure, and so a group of 150 or so citizens formed the Democracy Party. They eventually formed a consortium to establish laws and vote on issues that faced the colony in a more rigid governmental structure. The laws were based upon Kerbin law, but with important modifications as the situation called for it.
+
 Year 179: The Separatist Engineering Corps invent the first prototype of a mobile steam engine, and demonstrate a small scale vehicle running through the city square. They rally for separation soon, and the public begins to support them for the sake of expansion. Enough new members join with this mindset that the Separatist Party is renamed the Expansionist Party.
 
 Year 195: Expedition One is sent out, with ten explorers setting off on foot. No one had gone farther away from Refuge than the end of the solar panels in over a century. The expedition is very nearly a failure. The low-tech space suits were extremely hard to move around in, and had thermal expansion problems during Mesbin's 28-minute-long rotation period. Their only source of shelter was their space suits. This lead to a tragic series of accidents. They were however able to discover the entrance to a nearby cave. When they returned, and only four of them did, Refuge officially began planning to tunnel over the 54 kilometers to the cave.
@@ -59,4 +61,16 @@ Year 218: After several years of work, Barzor's main chamber had been rendered f
 
 Year 250: By this point, the population had nearly doubled to 3000. The operations to open up more and more of Barzor continued.
 
-Year 280: Barzor was now more populated than Refuge, and a steam train (a fireless engine heated with geothermal energy) regularly took passengers between Refuge and Barzor's housing district, while freight trains took food and supplies between the towns.
+Year 251: The operators of the main utilities--water, air, and vitals, come together to try and cement their power, scheming to convert the direct democracy of Refuge and Barzor into representative democracy, which they would of course run for.
+
+Year 253: The first council elections are held, with direct democracy deciding the representatives who would decide on issues and laws. The utility operators's plan failed, none of them were elected.
+
+Year 280: Barzor was now more populated than Refuge, and a steam train (a fireless engine heated with geothermal energy) regularly took passengers between Refuge and Barzor's housing district, while freight trains took food and supplies between the towns. The trains were slow, only able to travel at a few miles per hour.
+
+Year 290: Use of surnames other than "Kerman" are gaining popularity. Mesoman is somewhat popular.
+
+Year 301: The Barzor-Refuge council forms the Exploration Engineering Corps, with the goal of building vehicles which could explore the surface of Mesbin.
+
+Year 302: A Kerbal named Stephorge Kerman invents a steam engine which is heated by aluminium-oxygen combustion. The infrastructure to produce the fuels were already readily in use, and such a vehicle would be able to operate in a vacuum and where there aren't any geothermal power plants to charge the engine. The Exploration Engineering Corps adopt the design for their exploration vehicle.
+
+Year 305: The prototype exploration vehicle is sent on a test run aboveground from Barzor to 
