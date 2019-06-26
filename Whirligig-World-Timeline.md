@@ -21,6 +21,8 @@ Year 3: The opening to Refuge is sealed off with an airlock, and pumping of brea
 
 Year 5: The entire volume of Refuge is now safe to breathe.
 
+Year 18: The first child is born on Mesbin.
+
 Year 60: The original ISRU facility, responsible for the production of building materials, atmosphere, and for 3D-printing new materials, is finally worn down to the point where it is not repairable. It relied on components which were more precise than it could output, and so copies of itself couldn't be made. Luckily by this point, much lower tech solutions for the facility had already been put into action.
 
 Year 61: As the solar panels powering Refuge begin to diminish in power output and batteries begin to fail, solar boilers are built to make up for the loss.
@@ -77,7 +79,7 @@ Year 305: The prototype exploration vehicle is sent on a test run aboveground fr
 
 Year 306: The second revision of the prototype exploration vehicle was built. This radically altered design carried a much larger boiler, but also a lot more armor. This time it not only completed its test of carrying rocks, it completed it faster than expected.
 
-Year 307: The Barzor-Refuge council ordered 10 exploration vehicles to be built. 
+Year 307: Photography is invented. The Barzor-Refuge council ordered 10 exploration vehicles to be built.
 
 Over the next few years they would be used to explore the area around Barzor and Refuge, recording the location of several promising caverns. Celestial navigation was redeveloped as a science to accurately locate the new landmarks. People started to wonder about the heavens... which had up until then been considered an unimportant science that was rarely taught to the point that knowledge of astronomy dwindled. 
 
@@ -95,11 +97,21 @@ Meanwhile the small main cave colonized by the Mesbin Worker's Party, and named 
 
 Year 417: Mescov suffers a catastrophic roof collapse, killing six. A thrilling heist occurs in which five Mescovians steal a breeding pair of Equus from the nearest colony.
 
-Year 419: Four of the southern colonies, which had been used almost exclusively as farms and mines with little to no recreational development, and no representation, secede from Barzor-Refuge. They collapse the tunnels leading to Barzor, and stock up on weapons in case they have to defend themselves. This becomes problematic as they begin running low on resources.
+Year 418: A second attempt at an observatory was built by a weak and ill Jerend Mesoman. This time it was a closed off metal dome with only a thin tall slit through which to point the telescope. The mount had a clock drive and so it was able to keep the telescope tracking precisely, although the dome had to be continually rotated for any observation off of the celestial equator.
+
+Year 419: Four of the southern colonies, which had been used almost exclusively as farms and mines with little to no recreational development, and no representation, secede from Barzor-Refuge. They collapse the tunnels leading to Barzor, and stock up on weapons in case they have to defend themselves. This becomes problematic as they begin running low on resources. Imterril, Tannor, and Etrograd were discovered orbiting Tyepolbynar. Oshan and Manonam were discovered around Valyr. Reander's big moons were discovered as well.
 
 Year 420: Mescov allies with the southern colonies, forming the Southern States of Mesbin. Mescov, which had been developing its industry, formed the heart of the nation. In response, the Barzor-Refuge colonies give themselves a name to contrast with the Southern States, and now call themselves Mesomesbin, referring to their equatorial distribution.
 
 Year 421: The SSM begin exploring lands further to the south. Meanwhile, Mesomesbin continues to spread around the equator. Statmun is discovered as the floating mountain "Aetheris Mons" by a Mesomesbin Exploration Vehicle.
+Using an almanac of observations compiled over 70 years, Yattok Kerlingson Jr formulated his four laws of orbital motion.
 
-Year 450: Following in the success of Mescov, many groups begin to spread to then-unclaimed lands.
+Year 422: Astronomers and physicists (re)discover that Mesbin's shape and rotation are linked, and that the mysterious Aetheris Mons could be explained if it were in fact a moon orbiting at the same rate as Mesbin. Astronomers give it the name Statmun.
 
+Year 450: Following in the success of Mescov, many groups begin to spread to then-unclaimed lands. The first aboveground Garden is established above Barzor, a huge glass dome covering a park. Frosted bluish glass protects inhabitants against UV radiation and gives the vague appearance of what it would be like on Kerbin. A "natural" environment inside, with grass and trees and flowers, is a welcome sight. Despite the frosted glass, as Graymun and Kerbmun are revealed in blurry form to the public, astronomy begins to be more and more respected by the general public.
+
+Year 452: Photographs of the moons of Mesbin are becoming widely distributed. Troymin is discovered.
+
+Year 453: A 10 meter wide asteroid impacts Mesbin within a few kilometers of a cave-city called Heebelstead. The cave collapses, killing 1,303 Kerbals.
+
+Year 475: Billy-Bobrik Kerman, certified Rich Man and head of the astronomy department at Barzon University, forms a group to start designing a safe public observatory to allow the general public to come and observe the planets.
