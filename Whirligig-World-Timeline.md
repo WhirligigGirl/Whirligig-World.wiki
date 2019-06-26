@@ -73,4 +73,16 @@ Year 301: The Barzor-Refuge council forms the Exploration Engineering Corps, wit
 
 Year 302: A Kerbal named Stephorge Kerman invents a steam engine which is heated by aluminium-oxygen combustion. The infrastructure to produce the fuels were already readily in use, and such a vehicle would be able to operate in a vacuum and where there aren't any geothermal power plants to charge the engine. The Exploration Engineering Corps adopt the design for their exploration vehicle.
 
-Year 305: The prototype exploration vehicle is sent on a test run aboveground from Barzor to 
+Year 305: The prototype exploration vehicle is sent on a test run aboveground from Barzor to Refuge, and it carries a trailer of heavy stones back as a proof of concept. However, on the way back, it is mysteriously lost. The cause of the failure was investigated several months later, and it turned out that a micrometeoroid impact had damaged the vehicle's cabin, pressure was lost, and the crew died.
+
+Year 306: The second revision of the prototype exploration vehicle was built. This radically altered design carried a much larger boiler, but also a lot more armor. This time it not only completed its test of carrying rocks, it completed it faster than expected.
+
+Year 307: The Barzor-Refuge council ordered 10 exploration vehicles to be built. 
+
+Over the next few years they would be used to explore the area around Barzor and Refuge, recording the location of several promising caverns. Celestial navigation was redeveloped as a science to accurately locate the new landmarks. People started to wonder about the heavens... which had up until then been considered an unimportant science that was rarely taught to the point that knowledge of astronomy dwindled.
+
+360: Gememma Kerman discovers that the star which was thought to be "Rodocer" was in fact a totally different, "local star of planetary nature." The year after, she published her results in the journal "Space and Some Things To Find In It" and was killed by angry astrologers. The star would become known as Gememma's Star to pay tribute to her and to spite the astrologers.
+
+Year 410: By this point many of the caves around Barzor-Refuge had been colonized. All of them up until now were connected by tunnels and trains to Barzor-Refuge. The population was nearly 100,000. The civlization has adopted a currency and is becoming increasingly hierarchical and capitalist. Vertical mobility has decreased and there is now a clear upper, middle, and lower class. The Mesbin Worker's Party claim to have figured out how to fix heirarchies, and are trying to change the system.
+
+Year 415: A part of the Mesbin Worker's Party do something quite radical: they decided to start from scratch. They packed up all the equipment they figured they'd need to start an entirely new colony, and left in a convoy of 40 exploration vehicles. Their destination was a modestly large lava tube near the southernmost edge of the known lands.
