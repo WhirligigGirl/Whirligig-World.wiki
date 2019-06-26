@@ -93,4 +93,13 @@ Meanwhile the first astronomical observatory is built, in the form of a glass he
 Year 416: The observatory was a catastrophic failure. Everyone who used it, unprotected from Kaywell's ultraviolet radiation, developed severe sunburns and a few astronomers died of skin cancer. Finally, the observatory exploded when it was damaged by a single micrometeorite, which caused the dome to completely shatter.
 Meanwhile the small main cave colonized by the Mesbin Worker's Party, and named Mescov, was rendered habitable.
 
-*to be continued*
+Year 417: Mescov suffers a catastrophic roof collapse, killing six. A thrilling heist occurs in which five Mescovians steal a breeding pair of Equus from the nearest colony.
+
+Year 419: Four of the southern colonies, which had been used almost exclusively as farms and mines with little to no recreational development, and no representation, secede from Barzor-Refuge. They collapse the tunnels leading to Barzor, and stock up on weapons in case they have to defend themselves. This becomes problematic as they begin running low on resources.
+
+Year 420: Mescov allies with the southern colonies, forming the Southern States of Mesbin. Mescov, which had been developing its industry, formed the heart of the nation. In response, the Barzor-Refuge colonies give themselves a name to contrast with the Southern States, and now call themselves Mesomesbin, referring to their equatorial distribution.
+
+Year 421: The SSM begin exploring lands further to the south. Meanwhile, Mesomesbin continues to spread around the equator. Statmun is discovered as the floating mountain "Aetheris Mons" by a Mesomesbin Exploration Vehicle.
+
+Year 450: Following in the success of Mescov, many groups begin to spread to then-unclaimed lands.
+
