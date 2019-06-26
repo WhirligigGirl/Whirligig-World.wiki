@@ -146,8 +146,16 @@ Year 509: New fleets of all-electric exploration and utility vehicles are being 
 
 Year 515: Ammenon is discovered by Crimmenon Kerman by analyzing Annie Kerman's Gememma photometry data. Lowel Kerman, perhaps wanting to ride on the planet hype, announces a spurious claim of having discovered a planet of his own around Gememma.
 
+Year 519: Giovan Kerman discovers the planet "Desch," and is sued by Lowel Kerman who claims that Giovan was his planet. Giovan won the case, but named the planet Lowel out of pity anyway.
+
 Year 533: Mandrake and Rutherford take job at Donklan Equatorial Binocular Observatory. Newfort Kerman discovers Pragnik and debunks his own Gememman Aether theory.
 
 Year 544: Mandrake and Rutherford discover the binary nature of the blue Gememma planet, and the planet is named after the two.
 
-Year 
+Year 545: Gannovar is discovered orbiting Gememma. 
+
+Year 549: Southern States announces plans to put a Kerbal in Mesbin orbit using rockets. Ollym is discovered orbiting Gememma. Podbaston City is tragically vented into space due to a faulty barometer network. 90,000 Kerbals died suffocating.
+
+Year 550: Mesomesbin assembles the greatest minds in astronomy, engineering, and rocketry to establish the Mesbin Space Probe Commission. A new vehicle assembly building, research and development department, office, and launchpad begins construction at the site of the Mesomesbin Moonlet Tracking and Defense Center.
+
+Year 556: On the first day of the Mesbin year 1330, the Mesbin Space Probe Complex was officially opened.
