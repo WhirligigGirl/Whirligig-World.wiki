@@ -1,4 +1,6 @@
-![Gememma](https://i.imgur.com/ByIiZhr.png)
+![https://i.imgur.com/zomC1ei.png](https://i.imgur.com/zomC1ei.png)
+
+*Gememma's planets, as observed with one of Mesbin's finest observatories.*
 
 Name: Gememma (Formerly and incorrectly "[Rodocer](https://github.com/GregroxMun/Whirligig-World/wiki/Rodocer)"), Kaywell's Star B.
 
@@ -43,6 +45,7 @@ Rediscovered (Mesbin): Naked eye star. Discovered to be nearby by astronomer Gem
 # Planetary System
 
 ![Inner system orbits](https://i.imgur.com/ACCADwd.png)    
+
 ![Outer system orbits](https://i.imgur.com/11Gu8vC.png)
 
 Gememma has several known planets orbits, with the inner system being particular unstable with orbits scattered at differing inclinations and eccentricities.
