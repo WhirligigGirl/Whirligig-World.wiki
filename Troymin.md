@@ -1,3 +1,5 @@
-![https://media.discordapp.net/attachments/366324807832305675/509081131082317839/unknown.png](https://media.discordapp.net/attachments/366324807832305675/509081131082317839/unknown.png)
+![https://i.imgur.com/dCKoHqW.png](https://i.imgur.com/dCKoHqW.png)
+
+*Troymin as seen from an observatory on Mesbin.*
 
 This is a placeholder page.
