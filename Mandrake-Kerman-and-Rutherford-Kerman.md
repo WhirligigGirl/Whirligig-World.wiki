@@ -2,17 +2,7 @@
 
 #Mandrake and Rutherford
 
-![https://i.imgur.com/ZrjyJBCg.jpg](https://i.imgur.com/ZrjyJBCg.jpg)
-
-*By BradleyTheRadley of r/KerbalCulture.*
-
-![https://media.discordapp.net/attachments/366324807832305675/520996206680342543/MandrakeAndRutherford.png?width=492&height=564](https://media.discordapp.net/attachments/366324807832305675/520996206680342543/MandrakeAndRutherford.png?width=492&height=564)
-
-*My poorly made photoshop of the two men.*
-
-![https://images-ext-1.discordapp.net/external/cWIPMN8ajTw9woIdxUDwATp2gWj4FzDizFD03rBZ0I0/https/cdn.discordapp.com/attachments/385997468988342283/520989616799744024/20181208_104629.jpg?width=778&height=564](https://images-ext-1.discordapp.net/external/cWIPMN8ajTw9woIdxUDwATp2gWj4FzDizFD03rBZ0I0/https/cdn.discordapp.com/attachments/385997468988342283/520989616799744024/20181208_104629.jpg?width=778&height=564)
-
-*My even more poorly drawn image of the two men in front of the Binocular Telescope. I assure you, I can do better on a good day.*
+![Mandrake and Rutherford standing in front of the Donklan Binocular Observatory](https://i.imgur.com/okUA6Qt.png)
 
 Mandrake and Rutherford were born in the southern city-state Gippgon. They were born conjoined, a rare event for a Kerbal birth, the survival of which is even rarer. Their mother very nearly died during childbirth, and the two Kerbals had been born premature. Their bodies grew together and could not be severed--Mandrake had no functioning stomach of his own, Rutherford had an undersized heart. Conjoined twins are not entirely unheard of on Kerbin, but on Mesbin where the birthrate is low and all Kerbals are created by live birth, Mandrake and Rutherford are totally unique.
 
