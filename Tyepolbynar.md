@@ -1,4 +1,6 @@
-![A dark rugged surface in the foreground, with a Kerbal at center, and a large blue and white gas giant in the background](https://i.imgur.com/zsPzh9k.png)
+![https://i.imgur.com/3wxgmow.png](https://i.imgur.com/3wxgmow.png)
+
+*Tyepolbynar, and moons Imterril and Tannor, as seen from one of Mesbin's observatories*
 
 *Jifgif, Tyepolbynar, and Imterril.*
 
