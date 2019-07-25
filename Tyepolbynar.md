@@ -2,8 +2,6 @@
 
 *Tyepolbynar, and moons Imterril and Tannor, as seen from one of Mesbin's observatories*
 
-*Jifgif, Tyepolbynar, and Imterril.*
-
 Name: Tyepolbynar (or Typoball)
 
 Pronounciation: Tie Eh Pol By Nar (or Tie po ball.)
