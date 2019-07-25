@@ -1,6 +1,6 @@
-![A spacecraft approaching an elongated gray-and-red cratered minor body, with a large Mesbin](https://i.imgur.com/qWO95zd.png)
+![https://imgur.com/cRasbvh](https://imgur.com/cRasbvh)
 
-*An early spacecraft approaches Statmun.*
+*Statmun as seen by a small sighting scope on Mesbin.*
 
 Name: Statmun
 
