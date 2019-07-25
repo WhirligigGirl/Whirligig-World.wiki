@@ -64,7 +64,7 @@ Other:
 
 * **Yalthe**
 * **Yokane**
-* **Dakkonme**
+* **Dakkon**
 * **Totoöa**
 * **Mally**
 
@@ -76,6 +76,6 @@ Reander's satellite system is one of the largest in the system, nearly rivaling 
 
 Reander is tidally locked to Lito, despite the latter being less than 1/100th the mass, its proximity to Reander produces a strong tidal tug. The moons are locked into a complex resonance chain which can be expressed as:
 
-Lito 9:1 Yalthe 3:2 Yokane 2:1 Dakkonme 2:1 Totoöa 1:1 Mally.
+Lito 9:1 Yalthe 3:2 Yokane 2:1 Dakkon 2:1 Totoöa 1:1 Mally.
 
 Yawer, the outermost moon, is left out of this resonance. Mally is a trojan of Totoöa, and orbits 60 degrees ahead in their shared orbit.
