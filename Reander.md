@@ -1,6 +1,6 @@
-![https://i.imgur.com/8AYQq7A.png](https://i.imgur.com/8AYQq7A.png)
+![https://i.imgur.com/rGzP9JN.png](https://i.imgur.com/rGzP9JN.png)
 
-*Reander and its largest moon, Lito*
+*Reander and its moons, as seen from an observatory on Mesbin.*
 
 Name: Reander
 
