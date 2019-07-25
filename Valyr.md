@@ -1,4 +1,6 @@
-![A bluish globe with small brown landmasses](https://i.imgur.com/qw0BjjD.png)
+![Valyr and its largest moon, Oshan.](https://i.imgur.com/q0nktgi.png)
+
+*Valyr and its largest moon, Oshan, as seen from one of Mesbin's finest observatories.*
 
 Name: Valyr
 
