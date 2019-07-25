@@ -36,6 +36,20 @@ So you want to get a taste of life on Mesbin without staying down on that horrib
 
 Once all of this is completed, you can go into the settings.cfg file and move the homeworld from Mesbin to Kerbmun. This should be a seamless transition.
 
+# Mesbin Exosphere
+
+        //---------YOU MUST SET THIS TO TRUE TO START CAREER MODE ON MESBIN----------
+	//or else you will not be able to complete the "First Spaceflight" contract.
+	
+	//Pick either True or False.
+	//default is True.
+	//When set to False, the atmosphere will be limited to the atmosphere over the North Polar Basin.
+	//When set to True, the atmosphere will go up to about 1980 meters above Mesbin Space Center, or 970,000 meters above the datum/sealevel.
+	//...However, almost all of it will be vacuum, hence "exosphere."
+	//Once you've completed the "First Spaceflight" contract, you can set this to False before your next restart, or at any other time.
+	//Just be sure to turn it back on when you start your next career mode!
+
+
 # Realistic Asteroids
 
         //Pick either True or False.
@@ -45,6 +59,16 @@ Once all of this is completed, you can go into the settings.cfg file and move th
 	//Does not apply to Diddmun.
 
 This setting enables or disables realistic asteroid densities as discussed in the Asteroids wiki page.
+
+# Scaled Clouds
+
+        //Pick either True or False
+	//Default is True
+	//When set to True, Derbin and Imterril will have clouds painted onto their scaledspace maps, disappearing within the atmosphere.
+	//When set to False, the default blue ocean texture is used for Imterril and the default planet map is used for Derbin.
+	//This option is automatically disabled if Environmental Visual Enhancements is installed.
+
+
 
 # KronometerMode
 
@@ -59,6 +83,3 @@ This setting enables or disables realistic asteroid densities as discussed in th
 
 This setting allows you to choose which clock you use with the [Kronometer](https://github.com/StollD/Kronometer) plugin. It does nothing when Kronometer is not installed. More information about the different clock modes can be found [here](https://github.com/GregroxMun/aWhirligigWorld/wiki/Kronometer-Support).
 
-# More Settings
-
-I have no plans to add more settings to the file at the time. I may consider increasing the scope of the Homeworld Swap option to include Derbin, Valyr, and/or Lito, if there's any demand for it. If you have any requests for optional features that could be added, let me know!
