@@ -1,31 +1,29 @@
-![A reddish world covered in tall, very wide volcanic mountains](https://i.imgur.com/2EgLTDK.png)
-
 Name: Ollym
 
-Designation: Kaywell B cB
+Designation: Kaywell B f
 
-Discovery (Mesbin): Periodic bulging of Lowel.
+Discovery (Mesbin): Transit
 
-*Discovered by careful observations of Lowel's wobble over time, Ollym is the large planetary companion of Lowel. Very little is known about it, but the existence of Ollym puts an interesting perspective on the planet Lowel, which now must be around half the mass it was previously assumed to be, and possibly under significant tidal stress. One or both objects may be tectonically active and covered in rifts and volcanism due to the proximity of this pair.*
+*Ollym was the last major planet to be found orbiting Gememma, being barely larger than Graymun. Ollym orbits fairly far out from Gememma in a somewhat eccentric orbit, and is thought to be fairly cold. However, even at the distance it's at, tidal forces on Ollym during its orbit may be strong enough to cause some internal activity.*
 
 # Physical Properties
 
 * Radius = 278,000 meters. 0.463 Kerbin Radii. 0.0436 Earth Radii.
 * Mass = 3.33176 x 10^21 kg. 0.0629 Kerbin Masses. 0.000557 Earth Masses.
 * Surface Gravity = 0.293 Gee.
-* Albedo = 0.28
+* Albedo = 0.28.
 * Rotation Period = 20501 seconds. (5 hours, 41 minutes, 41 seconds)
 
 # Orbital Properties
 
-* Parent Body = Lowel
-* Semi Major Axis = 1,937,707. (4.982 Lowel Radii)
-* Orbital Period = 20501 seconds. (5 hours, 41 minutes, 41 seconds)
-* Eccentricity = 0.0001
-* Inclination = 0.001°
-* Mean Anomaly at Epoch = 55°
-* Longitude of Ascending Node = 332°
-* Argument of Periapsis = 329°
+* Parent Body = Gememma
+* Semi Major Axis = 1,552,472,440 meters. (0.1038 KAU)
+* Orbital Period = 861,566.299 seconds. (9 days, 23 hours, 19 minutes.)
+* Eccentricity = 0.21
+* Inclination = 3.4°
+* Mean Anomaly at Epoch = 274°
+* Longitude of Ascending Node = 90°
+* Argument of Periapsis = 94°
 
 # Atmospheric Properties
 
