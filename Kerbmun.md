@@ -1,6 +1,6 @@
-![https://i.imgur.com/OE1F62p.png](https://i.imgur.com/OE1F62p.png)
+![https://i.imgur.com/zWjalgM.png](https://i.imgur.com/zWjalgM.png)
 
-*Trans-Kerbmun Orbital Shuttle approaching Kerbmun.*
+*Kerbmun at full phase as seen by an observatory on Mesbin.*
 
 Name: Kerbmun.
 
