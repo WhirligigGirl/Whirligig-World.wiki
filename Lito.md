@@ -1,8 +1,8 @@
-![Lito](https://i.imgur.com/RHUW7EU.png)
+![Reander and its moons](https://i.imgur.com/rGzP9JN.png)
 
-*Northeastern Nearside Hemisphere of Lito*
+*Reander's moons. Closest to Reander on the left is Lito.*
 
-Name: Name.
+Name: Lito
 
 *Lito is Reander's largest satellite, and the second largest satellite in the Kaywellian System (not counting Rutherford). It is easily seen through telescopes as a disk nearby the disk of Reander, and can be observed to transit Reander. Lito is close enough to Reander that despite its relatively minuscule mass, it tidally locks Reander to itself and causes noticeable wobble in the giant planet. Lito is a pale brown color, which could imply a rocky composition, but it could also be due to dark carbon compounds and space-weathering of the ice. Some astronomers have suggested that Lito and Reander could share the same atmospheric composition due to their proximity, others point out that Lito is not massive enough to hold onto a hydrogen-dominated atmosphere.*
 
