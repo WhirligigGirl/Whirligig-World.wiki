@@ -1,4 +1,4 @@
-![https://imgur.com/cRasbvh](https://imgur.com/cRasbvh)
+![https://i.imgur.com/cRasbvh.png](https://i.imgur.com/cRasbvh.png)
 
 *Statmun as seen by a small sighting scope on Mesbin.*
 
