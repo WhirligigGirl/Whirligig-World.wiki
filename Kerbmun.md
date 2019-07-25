@@ -48,7 +48,7 @@ Other:
 
 # Geology
 
-![Kerbmun's Biome Map](https://i.imgur.com/1nxrX11.png)
+![Kerbmun's Biome Map](https://github.com/GregroxMun/Whirligig-World/blob/master/GameData/WhirligigWorld/Biomes/Kerbmun_Biomes.png?raw=true)
 
 Kerbmun's surface is largely covered by oceans of saltwater with salinity similar to Kerbin's (and Earth's). The landmasses are mostly broken up into six or seven continents, with a few large islands making up the rest of the landmass.
 
