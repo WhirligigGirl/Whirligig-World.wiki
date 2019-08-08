@@ -10,6 +10,8 @@ The Kronometer Mode can be switched in the file GameData/WhirligigWorld/Settings
 * [Mesbin-28](#Mesbin-28)
 * [Kerbmun](#Kerbmun)
 
+* [RSS-Scale Clocks/Calendars](#RSS-Scale-Clocks/Calendars:)
+
 # MesbinKerbin    
 (Kerbalized Mesbin Time)
 
