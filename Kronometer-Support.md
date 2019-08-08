@@ -2,7 +2,13 @@ Whirligig World contains four patches for [Kronometer](https://github.com/StollD
 
 The Kronometer Mode can be switched in the file GameData/WhirligigWorld/Settings.cfg
 
-[test](#MesbinKerbin))
+# Contents
+
+* [MesbinKerbin](#MesbinKerbin)
+* [MesbinEarth](#MesbinEarth)
+* [MesbinClassic](#MesbinClassic)
+* [Mesbin-28](#Mesbin-28)
+* [Kerbmun](#Kerbmun)
 
 # MesbinKerbin    
 (Kerbalized Mesbin Time)
