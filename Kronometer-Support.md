@@ -96,10 +96,21 @@ Or in real time:
 * kDay: 109012.111 seconds
 * Year: 13428590.860414151 seconds
 
+# RSS-Scale Clocks/Calendars:
+
+The following three Kronometer Modes are to be used for playing at Real Solar System scale with Sigma Dimensions, such that:
+* Rescale = 10
+* Resize = 10
+* dayLengthMultiplier = 3.16227766 = Sqrt[10]
+* Atmosphere = 1.14285714 (technically you can set atmosphere to whatever you want, but that's the "canonical" value)
+
+If you use other scale factors then these will not work.
+
+**Also as of 8/8/2019 these aren't available, since they're in WW 0.10.4. If 0.10.4 or later is released, disregard this message, and go tell me to remove the warning**
+
 # RSSMesbin
 
 *A calendar designed for use with units that are SQRT[10] times larger, for playing at 10x stock scale. Like MesbinEarth mode, RSSMesbin is based around nearly human timescales.*    
-**Only available in the upcoming WW 0.10.4 patch**
 
 The fundamental unit of time, equivalent to the day, is the **FORTNIGHT**. There are 14 Mesbin Rotation Periods per fortnight. The fortnight is divided into 21 **HOURS**, which is divided into 60 **MINUTES**, then again into 60 **SECONDS**.
 
@@ -117,27 +128,9 @@ Or in real time:
 * Fortnight: 75306.4802 seconds
 * Year: 42464932.9 seconds
 
-# RSSKerbmun
-
-*A clock designed for playing WW at RSS scale with the Kerbmun Homeworld patch enabled. Time scale is identical to RSSMesbin, and is SQRT10 times longer than stock.*    
-**Only available in the upcoming WW 0.10.4 patch.**
-
-The fundamental unit is the (kerbmun-)**DAY** (abbreviated kD). It is equal to the solar rotation period of Kerbmun. There are 96 **HOURS** in a day, which are divided into 60 **MINUTES**, and then further into 60 **SECONDS.** There are 123.184394 Days in a **Year**, which is the sidereal orbital period of Mesbin and is equal to about 491 Earth Days.
-
-At the end of a day, if there is not enough time left in the year to fit another full day, the current year will end as well, and the new day will be the first day of the next year. This will automatically produce leap years. (Though in a way that is somewhat less generally predictable than a setup with predefined leap days)
-
-So in short: 123 Days per Year. 96 Hours per Day. 60 Minutes per Hour. 60 Seconds per Minute.    
-Or in real time:
-* Second: 0.997472693 seconds.
-* Minute: 59.8483616 seconds.
-* Hour: 3590.90169792 seconds.
-* kDay: 344726.563 seconds.
-* Year: 42464932.9 seconds.
-
 # RSSMesbin-90
 
 *The RSS-scale equivalent to the Mesbin-28 clock, replacing "hours" with "days." The length of the second is almost identical to the length of the RSSMesbin clock.*    
-**Only available in the upcoming version 0.10.4.**
 
 The fundamental unit of time, equivalent to the hour, is the **DAY**, the sidereal day of Mesbin, which is equal to approximately 5379.0343 Earth-seconds or 89 Earth-minutes and 39 Earth-seconds. Each day is split into 90 **MINUTES** and each minute is split into 60 **SECONDS**. There are 14 **FORTNIGHTS** in a day. That's 20.92 Earth-hours. So the equivalent of the "day" length is not the actual Mesbin day, but the Fortnight. There are 563.894804 fortnights in an Year, which is the 491 Earth-day-long sidereal orbital period of Mesbin.
 
@@ -152,3 +145,19 @@ Or in real time:
 * Day: 5379.0343 seconds
 * Fortnight: 75306.4802 seconds
 * Year: 42464932.9 seconds
+
+# RSSKerbmun
+
+*A clock designed for playing WW at RSS scale with the Kerbmun Homeworld patch enabled. Time scale is identical to RSSMesbin, and is SQRT10 times longer than stock.*    
+
+The fundamental unit is the (kerbmun-)**DAY** (abbreviated kD). It is equal to the solar rotation period of Kerbmun. There are 96 **HOURS** in a day, which are divided into 60 **MINUTES**, and then further into 60 **SECONDS.** There are 123.184394 Days in a **Year**, which is the sidereal orbital period of Mesbin and is equal to about 491 Earth Days.
+
+At the end of a day, if there is not enough time left in the year to fit another full day, the current year will end as well, and the new day will be the first day of the next year. This will automatically produce leap years. (Though in a way that is somewhat less generally predictable than a setup with predefined leap days)
+
+So in short: 123 Days per Year. 96 Hours per Day. 60 Minutes per Hour. 60 Seconds per Minute.    
+Or in real time:
+* Second: 0.997472693 seconds.
+* Minute: 59.8483616 seconds.
+* Hour: 3590.90169792 seconds.
+* kDay: 344726.563 seconds.
+* Year: 42464932.9 seconds.
