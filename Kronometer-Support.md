@@ -10,7 +10,10 @@ The Kronometer Mode can be switched in the file GameData/WhirligigWorld/Settings
 * [Mesbin-28](#Mesbin-28)
 * [Kerbmun](#Kerbmun)
 
-* [RSS-Scale Clocks/Calendars](#RSS-Scale-Clocks-Calendars)
+* [RSS-Scale Modes](#RSS-Scale-Modes)
+* [RSSMesbin](#RSSMesbin)
+* [RSSMesbin-90](#RSSMesbin-90)
+* [RSSKerbmun](#RSSKerbmun)
 
 # MesbinKerbin    
 (Kerbalized Mesbin Time)
@@ -109,7 +112,7 @@ Or in real time:
 * kDay: 109012.111 seconds
 * Year: 13428590.860414151 seconds
 
-# RSS-Scale Clocks/Calendars:
+# RSS-Scale Modes:
 
 The following three Kronometer Modes are to be used for playing at Real Solar System scale with Sigma Dimensions, such that:
 * Rescale = 10
