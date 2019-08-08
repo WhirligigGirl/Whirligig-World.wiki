@@ -2,9 +2,10 @@ Whirligig World contains four patches for [Kronometer](https://github.com/StollD
 
 The Kronometer Mode can be switched in the file GameData/WhirligigWorld/Settings.cfg
 
-[test](#MesbinKerbin-(Kerbalized-Mesbin-Time))
+[test](#MesbinKerbin))
 
-# MesbinKerbin (Kerbalized Mesbin Time)
+# MesbinKerbin    
+(Kerbalized Mesbin Time)
 
 *This is the default mode and is most like the 6-hour stock clock. Its relationship with the astronomical mesbin day is more tenuous than the classic version, and the second length is a little too long compared to the earth-second, but it preserves the number of seconds per day.*
 
@@ -24,7 +25,8 @@ Or in real time:
 * Fortnight: 23814 seconds
 * Year: 13428590.860414151 seconds
 
-# MesbinEarth (Greenwich Mesbin Time)
+# MesbinEarth    
+(Greenwich Mesbin Time)
 
 *This mode is most like the real world clock and is most intuitive for real world timing. Its relationship with the astronomical Mesbin day is more tenuous than the classic version, and the second length is a little too short compared to the earth-second, but it preserves the number of seconds per day.*
 
@@ -42,7 +44,8 @@ Or in real time:
 * Fiftynight: 85050 seconds
 * Year: 13428590.860414151 seconds.
 
-# MesbinClassic (Mesbin Astronomical Clock)
+# MesbinClassic    
+(Mesbin Astronomical Clock)
 
 *This is the original classic clock. It is great in-universe because it is tied to the day of Mesbin. But its flawed in that the only way to get the smallest unit to equal a second was the have a nonstandard division of the hour.*
 
@@ -82,7 +85,7 @@ Or in real time:
 * Fortnight: 23814 seconds.
 * Year: 13428590.860414151 seconds.
 
-# Kerbmun 
+# Kerbmun
 
 *Designed to work well for humans and kerbals to understand while living on the surface of Kerbmun, though it's not a bad clock to use if you're on Mesbin.*
 
