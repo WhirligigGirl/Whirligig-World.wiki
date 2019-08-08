@@ -136,7 +136,7 @@ Or in real time:
 
 # RSSMesbin-90
 
-*The RSS equivalent to the Mesbin-28 clock, replacing "hours" with "days." The length of the second is almost identical to the length of the RSSMesbin clock.*    
+*The RSS-scale equivalent to the Mesbin-28 clock, replacing "hours" with "days." The length of the second is almost identical to the length of the RSSMesbin clock.*    
 **Only available in the upcoming version 0.10.4.**
 
 The fundamental unit of time, equivalent to the hour, is the **DAY**, the sidereal day of Mesbin, which is equal to approximately 5379.0343 Earth-seconds or 89 Earth-minutes and 39 Earth-seconds. Each day is split into 90 **MINUTES** and each minute is split into 60 **SECONDS**. There are 14 **FORTNIGHTS** in a day. That's 20.92 Earth-hours. So the equivalent of the "day" length is not the actual Mesbin day, but the Fortnight. There are 563.894804 fortnights in an Year, which is the 491 Earth-day-long sidereal orbital period of Mesbin.
