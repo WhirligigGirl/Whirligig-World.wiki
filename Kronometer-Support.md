@@ -9,7 +9,6 @@ The Kronometer Mode can be switched in the file GameData/WhirligigWorld/Settings
 * [MesbinClassic](#MesbinClassic)
 * [Mesbin-28](#Mesbin-28)
 * [Kerbmun](#Kerbmun)    
-**The RSS modes are only available in WW 0.10.4 and later.**
 * [RSS-Scale Modes](#RSS-Scale-Modes)
 * [RSSMesbin](#RSSMesbin)
 * [RSSMesbin-90](#RSSMesbin-90)
