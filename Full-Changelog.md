@@ -343,3 +343,27 @@ August 1 2019
     * DMagic: Bathymetry Scan.
 * Add missing IC descriptions and names to the Gememma system.
 * Change DOE Imterril color to match Tyepolbynar's, since for some reason it appears brighter than Tyepolbynar from a distance.
+
+# 0.10.4
+
+# Changes: 
+
+* DMagic Biodrill Scans definitions.
+* Turn back on OnDemand loading in Kopernicus.
+* Convert planet Scaledspace textures to .dds and enable OnDemand loading for planets.
+* Convert all flags to .dds format.
+* Fix Forbidden Ore Contracts, since the contract's name was spelled with a capital N and I assume MM couldn't handle that.
+* Three RSS-scale Kronometer clock configs: RSSMesbin, RSSMesbin-90, and RSSKerbmun.
+* Three new loading screens.
+* Fix incorrect reference to Mesbin in Kerbmun-homeworld descriptions.
+* Remove Rational Resources support.
+* Update extra launch site killer.
+* Scatterer configs now target stock scatterer assets rather than cloning the stock ones and shipping multiple duplicates with WW.
+* Remove scatterer configuration for Lowel.
+* Please do not use Scatterer with WW.
+* Add cacheFile entries to all objects that were missing them.
+* Fix the Oblate Gas Giants settings patch.
+* Change PQS detail settings on Derbin to improve FPS.
+* All transmitter parts now have 2 times the range.
+* Moved all Science Multipliers to a single config to make it easier for mass balancing.
+* Minor rebalancing to reduce science from some of the planetary moons beyond Mesbin. Full rebalance incoming.
