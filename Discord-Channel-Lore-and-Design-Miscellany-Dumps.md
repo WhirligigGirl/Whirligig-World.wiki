@@ -2911,3 +2911,67 @@ probably never gonna do it
 And that's... that's it. There's no more Lore Dumps from the Kopernicus server. And there never will be. I left Kopernicus on August 10th, 2019.
 
 But maybe there will be from my own server.
+
+-------------
+
+[Ed Note: this is from the [Tectonics.js](https://davidson16807.github.io/tectonics.js/) private server. 16807 is the developer of Tectonics.js.]
+
+Gregrox: oh hey I found the map that became Mesbin's heightmap
+
+![https://media.discordapp.net/attachments/595673336915296286/612717456506486794/mandros-1.98Gy.png?width=813&height=407](https://media.discordapp.net/attachments/595673336915296286/612717456506486794/mandros-1.98Gy.png?width=813&height=407)
+
+16807: Ha!
+
+Gregrox: Mesbin In-Game: 
+
+![https://media.discordapp.net/attachments/595673336915296286/612717667136176169/cKfVPkC.png?width=597&height=407](https://media.discordapp.net/attachments/595673336915296286/612717667136176169/cKfVPkC.png?width=597&height=407)
+
+[Ed note: old photo of Mesbin, it's now more contrasted.]
+
+![https://media.discordapp.net/attachments/595673336915296286/612717702661931048/unknown.png?width=68&height=53](https://media.discordapp.net/attachments/595673336915296286/612717702661931048/unknown.png?width=68&height=53)
+
+![https://media.discordapp.net/attachments/595673336915296286/612717716058538004/unknown.png?width=46&height=61](https://media.discordapp.net/attachments/595673336915296286/612717716058538004/unknown.png?width=46&height=61)
+
+16807: That's really cool, so did you have to do some post processing?
+
+Gregrox: Quite a lot.
+
+![https://images-ext-1.discordapp.net/external/-bYb0N855HKMCAbqlV6672uVXBy_-Apqxei1fcbUDHQ/https/i.imgur.com/ut4MOlK.jpg?width=813&height=407](https://images-ext-1.discordapp.net/external/-bYb0N855HKMCAbqlV6672uVXBy_-Apqxei1fcbUDHQ/https/i.imgur.com/ut4MOlK.jpg?width=813&height=407)
+
+Here's an export of the map including both hand-painted features and in-game-generated noise.
+
+16807: Ah. Kinda looks like there's a noise map added, and some offset to the heightmap to get the oblate shape.
+
+Gregrox: the oblateness is on a totally different map
+
+16807: oh.
+
+Gregrox: the brightness you see at the equator comes from basically    
+I multiply the amount of noise by a map that is similar to the oblateness map    
+as well as the heightmap itself    
+to replicate how higher latitudes should have less slopes due to the higher gravity    
+I'm still kind of unhappy with the amount of detail, but given how massive Mesbin is, I'm not sure if there's much I could do.    
+
+16807: oh true. seems like there's some rifting in the original, is Mesbin supposed to be tectonically active?
+
+Gregrox: aye    
+I wish I could do uh    
+these kinds of features    
+
+![https://media.discordapp.net/attachments/595673336915296286/612719195272118276/unknown.png?width=133&height=163](https://media.discordapp.net/attachments/595673336915296286/612719195272118276/unknown.png?width=133&height=163)
+
+On Derbin I did a very naughty thing and just    
+took them from Earth    
+the rifts/ridges    
+with the sideways segmentation    
+can't figure out a good way to hand paint those    
+and exposing those would look so cool    
+so at least I did it on Derbin (which actually doesn't use tectonics.js anymore, alas)    
+
+16807: I mean, they're kinda supposed to be there in tectonics.js    
+it's simulated so they ought to    
+but I think its a much smaller effect    
+
+Gregrox: yeah but they don't have enough detail to be useful, and when I exported Mesbin I didn't have the nice bathymetric heightmaps yet
+
+16807: Yeah.
