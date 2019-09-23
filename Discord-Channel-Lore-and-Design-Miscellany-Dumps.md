@@ -2488,3 +2488,426 @@ for a long time, surface exploration was not even plausible
 people mostly lived out their entire lives in small settlements, with very little population growth.
 
 Vacuum-tight, meteoroid-safe equipment on Mesbin was extremely heavy for a very long time, because the manufacturing tolerances neccesary for good, lightweight pressure vessels took a very long time to develop, and there was very little pressure to even begin developing until after surface exploration started. Then the Mesbinites had to practically relearn astronomy from scratch, realize that space would be a cool place to go, and only then could people actually start working on those things. Coinciding with better and better manufacturing tolerances and a public that is more and more interested in space, we finally get a space program with about the same manufacturing tech level as the real Earth one, but just with a lot more experience in keeping pressure vessels sealed and running closed life support.
+
+-----------------------------------------
+
+# Discord Stuff: Volume 3
+
+June/4/2019
+
+![https://media.discordapp.net/attachments/366324807832305675/585647323116470282/20190604_215308.jpg?width=836&height=407](https://media.discordapp.net/attachments/366324807832305675/585647323116470282/20190604_215308.jpg?width=836&height=407)
+
+*Possible design for a Manifest Destiny. Featuring: More Boosters.*
+
+Snails: Did it leave from Dres?
+
+Gregrox: in this take, yeah, it was built in Dres orbit and leaves from Dres.    
+After Gilly was strip-mined of most of its valuable minerals, and given that almost all of the other planets in the system are either useless or protected, the best place to extract huge amounts of material was Dres.    
+The two MASSIVE quarries shown on Dres are each about a hundred years old. Processing plants store all the useful elements that are mined out for later transportation to factories    
+Dres has become extremely politically relevant in the future, but also hell.    
+
+Adstri: What state was Kerbin in when the Kerbals left for Mesbin?
+
+Gregrox: that's beyond the scope of WW canon.
+but I imagine that the kerbol system had been colonized and inhabited for quite a long time by the time the starships are launched    
+but that also, technology has somewhat plateaued for Kerbals    
+They colonized the system with "Near Future Tech"    
+(Nertea's mod)    
+Orion Drives were also used extensively in some cases, especially for bulk transport    
+Kerbals had already explored many nearby star systems by interstellar space probe by the time the U.S.C. colony ships were being launched.    
+Some more than others.    
+Some systems were being explored before colonization of the solar system had even really gotten going    
+with laser sails like we see in *Other Worlds*    
+
+GPD: So, Fusion is still too complicated for Kerbals?
+
+Gregrox: Fusion powerplants are probably being used by the time the USC Manifest Destiny launches, but they're too big and bulky and so it uses fission instead.    
+And the Manifest Destiny probably uses fusion pulse units    
+In fact that's the most expensive part. All that deuterium has to be taken from Jool or the other giant planets that may or may not exist.    
+
+GPD: But shouldn't it look more like Project Daedalus then?
+
+Gregrox: It could but doesn't have to    
+In a sense, the design is more or less a standard Orion engine, with a standard-to-above-average yield, but you can fit manymore bombs in    
+There's a LOT of engines per stage though    
+And they're timed and set up to provide a fairly smooth acceleration profile.    
+
+GPD: Did Kerbals try to colonize Laythe or is/was it not worth it?
+
+Gregrox: It was by far the most worth it    
+By the time of the starships, Laythe was green.     
+Which was very upsetting to astrobiologists, who were still cataloguing new forms of laythian life.    
+Duna was also being terraformed but at a much slower pace. Eve too, but even slower.    
+Eve had not yet reached the "point of no return" and scientists and the public were campaigning to stop terraforming the natural purple wonder    
+
+...
+
+GPD: Did the Mesbin people try to send messages back home at some point?
+
+Gregrox:  that's a really good question. They'd need to have something like the Aricebo radio telescope/transmitter for their messages to stand a good chance of reaching Kerbin.    
+Or for that matter, to recieve messages from Kerbin as well.    
+Mesbinites may also not know for sure which star is actually Kerbol.    
+And they couldn't detect kerbin as an exoplanet, the only planet they'd realistically see unless kerbol was a transiting system would be Jool and MAYBE Eve.    
+
+GPD: I'm assuming that lightspeed delay is a thing in your canon, so instant communication is obviously not possible.    
+But I a colonisation mission would/should try to send a message home when they succefully arrived. As conformition for home that the mission worked.    
+Obviously The mesbin colonyship went suboptimal, so I was curious if home thinks that that coloniy ship is lost or if they are not waiting for a message    
+(What a poorly worded message)    
+
+Gregrox: Kerbin definitely thinks the Mesbin colony was lost    
+But early on would have tried to establish cobtact, but fallimg on deaf, laser-communication-less ears    
+
+![https://media.discordapp.net/attachments/366324807832305675/585913245832052737/20190605_152953.jpg?width=272&height=407](https://media.discordapp.net/attachments/366324807832305675/585913245832052737/20190605_152953.jpg?width=272&height=407)
+
+----------
+
+06/06/2019
+
+![https://media.discordapp.net/attachments/366324807832305675/586693394391367700/unknown.png?width=504&height=407](https://media.discordapp.net/attachments/366324807832305675/586693394391367700/unknown.png?width=504&height=407)
+
+Early spaceflight attempts on Mesbin might involve trying to slam into Statmun fast enough to knock chunks down to Mesbin's surface. And yes, it's 69 tonnes. And no, the mission didn't really work.
+
+---------
+
+06/13/2019
+
+![https://media.discordapp.net/attachments/366324807832305675/588916552087109652/wwend.png?width=723&height=407](https://media.discordapp.net/attachments/366324807832305675/588916552087109652/wwend.png?width=723&height=407)
+
+![https://media.discordapp.net/attachments/366324807832305675/589064599148429325/screenshot194.png?width=723&height=407](https://media.discordapp.net/attachments/366324807832305675/589064599148429325/screenshot194.png?width=723&height=407)
+
+oh no i accidentally went back in time and prevented the crash of the *U.S.C. Manifest Destiny* into the planet Mesbin, and also went back in time and prevented the resulting more successful crash into Kerbmun, and now the ship didn't crash at all and successfully colonized and terraformed Kerbmun oh I'm such a klutz oh butterfingers
+
+--------------
+
+06/15/2019
+
+Mesbin was once a briefly habitable hydrogen planet, during the period between its atmosphere being thin and cool enough for liquid water and its atmosphere being completely lost to space. Many fossils have been found of some of these ancient organisms, but far more intriguing are the life forms that are still found to be extant today.    
+
+The first native life to be discovered on Mesbin was a species of radiation-hardened single celled organisms called Mesbinius radiodurans, nicknamed the Rock Bug. It was discovered by biologists in the first generation of Kerbal inhabitants on the world who were inspecting the rock samples out of curiosity. But these sorts of life forms were not that unexpected, similar life forms had been discovered on Eve, Duna, and Tylo already, and there had already been evidence of extraterrestrial biology discovered by spacecrafts prior to the launch of the Manifest Destiny.    
+The big surprise was when the first atmo-cave was discovered. This cave was discovered nearly a century later when the first underground railway was being constructed to link the original settlement with one of the splinter colonies. When the tunnel bore machine hit the inner wall of the cave, the hydrogen atmosphere, pressurized to 13 atmospheres, forced its way through the bore machine, destroying it, while the hydrogen atmosphere escaped into space through the then not finished surface maintenance airlocks. What was found by the damage estimation team was shocking. The whole cave was filled with a porous, spongy biological structure called "cave cheese." Mesbin's leading experts, which at that time were merely botanists trained on Kerbin plants, and a veterinarian named Cob, were called to the scene. They verified, to the best of their ability, that the thing was definitely some kind of life form, and that if it had been alive recently, it was killed by the depressurization. No one could puzzle out how it got its energy, until the "experts" began to show signs of radiation sickness. The creature used energetic particles from radioactive decay to power itself enough to stay alive, in a still poorly understood process.    
+
+One aquatic cave was discovered, and was safely blocked off before its water could be lost to space, several decades after that. It was an enormous structure many tens of miles across with many different branches and loops, and at the bottom were geothermal vents. There was an enormous cache of simple animal life and it is a protected site to this very day. Worms, jellyfish, and a huge amount of bacteria feed on the energy in the geothermal vents. The water is nearly scaldingly hot throughout the cave's volume, as there is no easy way to dissipate the heat from the geothermal activity
+And of course there's the cave goo, which is reasonably well documented already    
+
+Snails: I really like the “life is absurdly common but intelligence is rare” sort of thing    
+cool creature ideas and mesbin geological features
+
+------------------
+
+06/22/2019
+
+From *Whirligig World* (The essay by Hal Clement):
+
+**Writing a science fiction story is fun, not work. ...the fun...lies in treating the whole thing as a game.... The rules must be quite simple. They are; for the reader of a science-fiction story, they consist of finding as many as possible of the author's statements or implications which conflict with the facts as science currently understands them. For the author, the rule is to make as few such slips as he possibly can... Certain exceptions are made [e.g., to allow travel faster than the speed of light], but fair play demands that all such matters be mentioned as early as possible in the story...**
+
+
+--------------
+
+06/22/2019
+
+![https://media.discordapp.net/attachments/366324807832305675/592128038871760896/20190622_190247.jpg?width=617&height=406](https://media.discordapp.net/attachments/366324807832305675/592128038871760896/20190622_190247.jpg?width=617&height=406)
+
+Mesbin Exploration Tank. Aluminium/oxygen combustion steam. That rover is fairly slow and low powered. Probable can't handle 3 gees.
+
+![https://media.discordapp.net/attachments/366324807832305675/592137272317444097/20190622_194143.jpg?width=651&height=407](https://media.discordapp.net/attachments/366324807832305675/592137272317444097/20190622_194143.jpg?width=651&height=407)
+
+Fireless engines are basically tanks of superheated water at high pressure. The steam atop the tank is collected and used in the normal way, and the pressure drops, letting more water boil off into steam.    
+On Mesbin, long train journeys are powered by heating from an electric third rail. The principle is effectively the same, except exhaust steam is collected and condensed into an external condenser tank to be reheated and returned to the boiler.
+
+GPD: Why is water used instead of using the electricity directly like other electric trains?
+
+Because they don't have electric motors with a reasonable torque
+
+![https://media.discordapp.net/attachments/366324807832305675/592140420671078420/20190622_195411.jpg?width=393&height=407](https://media.discordapp.net/attachments/366324807832305675/592140420671078420/20190622_195411.jpg?width=393&height=407)
+
+This is an electrically heated conventional steam engine    
+But more realistically it ought to just be a fireless water tank engine like the locomotive    
+For use in indoor, pressurized use, such as farming     
+
+-----------
+
+06/23/2019
+
+[Ed Note: This section starts out with lore that has since been replaced. Mesbin Space Program starts on year 1330.]
+
+Gregrox: The space program officially opens on Day 1 of the Mesbin year 2000, the first year of the second millenium. (Yes. FIRST. Year zero was the first year, not year one)    
+That corresponds to 851.05 Earth years.    
+
+NatsuX: Well that's fair enough.
+
+Gregrox: 12 generations of kerbals. The first six generations lived barely any different from each other, all in the first one or two caverns, and almost no one ever went to the surface except when they had to for maintainence. Each generation lasts about 165 Mesbin years. By year 300, the last electric motor on the last rover died, and there was no way to replace it.
+
+NatsuX: 70 year average lifespan. Curse you gregox.
+
+Zaffre: Preposterous.  Kerbals are immortal.
+
+NatsuX: Are the generations named? Did we get any irritating names and stereotypes for them?
+
+Gregrox: no named generations.
+
+Gregrox: Only when aluminium/oxygen powered steam engines were invented in the year 970 did things finally start improving. With the ability to survey new lands with rovers, mine for all sorts of minerals including Vital Elements, and expand to new settlements, things really started to ramp up.
+
+Natsux: Millenials built the Space Industry
+
+Gregrox: Millenials built the Mesbin industry, and a thousand years later they built the Space industry. different millenia, different millenials.
+
+NatsuX: Those intervening 670 years must have been Hella boring. Just cowering.
+
+Gregrox: They really were. hmmmmmmm. maybe too boring
+
+-------------
+
+06/25/2019
+
+Gregrox: ok alright ok listen up    
+the game now starts on the first day of year 1,000    
+not 2,000    
+so it has only been 425.525 earth years
+
+[Ed note: still not quite there...]
+
+I'm working on the timeline    
+and honestly    
+425 years is a bit cramped    
+I think maybe I'm going to go back to 2000 myears after all    
+what I'll do is I'll just keep naturally building the history and then decide where to put the space program start.    
+
+Snails: 1000 earth years seemed right to me    
+they started from almost nothing on a planet that was hard as hell to survive on    
+425 years to get up and at em with a space industry seems unlikely    
+
+NatsuX: I find it much more plausible    
+I highly doubt a civilisation that's actually survived a crash landing on an alien planet would spend 600 years doing nothing    
+
+Gregrox: yeah but when you actually go and write out the history    
+you find that there's actually a lot to do    
+you have to go from one barely self-sustaining settlement running on very old appliances with futuristic tech that you can't replace, to a global civilization.    
+they're not doing "nothing"    
+they're doing a lot of things    
+but they're very small things at first because the population is very small at first.    
+
+-------------    
+[Ed note: finally some good lore]    
+06/26/2019    
+
+I ended up at 1330. (Mesbin year)
+earth year 556.
+
+https://github.com/GregroxMun/Whirligig-World/wiki/Whirligig-World-Timeline:-A-non-exhaustive-history
+
+here is an exhausting but not exhaustive history
+
+--------------
+
+06/30/2019
+
+GrandProtectorDark: I bet I asked this already, but how does astronomy and observatories even work on a fast rotating planet?
+
+Gregrox: the very first major lore dump in this channel answered that question 😛 
+
+GPD: Ah.
+
+Gregrox: The short answer is clock drives. The long answer is... it's complicated
+
+so here's the thing    
+clock drives and later electric stepper motors can reliably drive the telescope if you mount them on some kind of equatorial mount.    
+
+however
+the dome is a problem
+two reasons:     
+1) You can't make an equatorial-mounted dome without obscuring part of the sky. It has to rotate azimuthally (in the "plane" of the horizon)    
+2) Mesbin has vacuum in the sky instead of air, and it sometimes rains meteors. The dome has to be armored and protected and pressure-tight    
+The basic design I ended up with is this    
+
+![https://i.imgur.com/kgwtZrc.jpg](https://i.imgur.com/kgwtZrc.jpg)
+
+The whole dome is a pressure vessel that rotates azimuthally on wheels mounted to a "cradle" on the surface of Mesbin
+entering the observatory means going through an airlock, although it's also plausible to imagine that there's a ladder going up through the bottom and some kind of airtight seal connecting the bottom to some other underground habitat, protected by rock and dirt that goes from rotating to static.
+
+The telescope is directly mounted to the dome wall and those shudder door things which may not actually be airtight allow the telescope to move up and down
+
+The trouble with the model above is that the telescope can't actually be driven by an equatorial mount
+which means tracking has to be done with two motors, one of which is very big, and it must be done precisely, in an era before computers
+
+the other option is something more like what we see in the drawing of Mandrake and Rutherford
+
+![https://media.discordapp.net/attachments/366324807832305675/594893900267651082/unknown.png?width=433&height=407](https://media.discordapp.net/attachments/366324807832305675/594893900267651082/unknown.png?width=433&height=407)
+
+here the telescope is on its own mount, and only the dome itself moves, not the whole pressure vessel. The same shudder things are there, but now they move a window up and down rather than the telescope itself    
+this means the telescope can very precisely track on a clock drive or motors, though the dome must be constantly manually moved.    
+This is usually done by the intern.    
+When Mandrake and Rutherford were interns/apprentices, they would each take turns taking care of the window versus the dome, which saved effort. They had rigged up a special system of pulleys to ensure they could both do their job at the same time from the same place.    
+That was not at Donklan Equatorial Observatory of course, that was at the Suddery Observatory.    
+but the design of the observatory would be the same in both places.    
+The first observatory was a glass hemisphere with a telescope mount inside for a small galilean-like telescope    
+it gave the users skin cancer because Kaywell is quite bright in the ultraviolet.    
+It is generally advised to wear strong sunscreen even when only working in observatories with windows    
+another option which is more airtight but a lot less armored is to just have the whole opening be a single solid piece of clear glass. The drawback is that there's more glass to get dirty and damaged and the whole thing is very expensive to replace, whereas a single glass window is much cheaper to replace. And if there's a breach, the whole window could shatter and vent the observatory's air and pull its crew out onto Mesbin's surface. The doors on observatories with this structure are designed to shut quite promptly when need be, to give the staff enough time to evacuate and shut the airlock.
+
+Now for sure in the age of the space program, it may eventually be possible to have robotic observatories, like many modern scientific observatories    
+Small pressurized room with a digital camera being fed into a screen in the control room, and a device to switch out the TV camera for a film (and even later, just using the camera as the imager itself)    
+Eventually you wouldn't even need someone in the observatory except for maintenance    
+
+NatsuX: who established the first observatory, why and how?
+
+Gregrox:
+
+Year 415: Meanwhile the first astronomical observatory is built, in the form of a glass hemisphere built on the surface of Mesbin with an airlock that would allow an astronomer to use a telescope. Initially the plan was to simply hold the telescope, but the need for an actual mount was quickly discovered--Mesbin rotates too fast. The first astronomer to use the telescope was Jerend Mesoman. She was able to see Graymun in incredible detail and was able to resolve the continents on Kerbmun.
+
+Year 416: The observatory was a catastrophic failure. Everyone who used it, unprotected from Kaywell's ultraviolet radiation, developed severe sunburns and a few astronomers died of skin cancer. Finally, the observatory exploded when it was damaged by a single micrometeorite, which caused the dome to completely shatter.
+(year is earth years)
+
+NatsuX: oof    
+astronomers dying like early nuclear scientists    
+
+GPD: Did it look like this but bigger?
+
+![https://media.discordapp.net/attachments/366324807832305675/594899990837592075/iu.png?width=651&height=407](https://media.discordapp.net/attachments/366324807832305675/594899990837592075/iu.png?width=651&height=407)
+
+Gregrox: About that size, but hemispherical    
+like    
+cuts off at the "equator"    
+And a little higher to fit the airlock and storage room    
+
+....
+
+oh also I forgot about one of the earlier observatories
+Imagine a tank but with a long refracting telescope instead of a gun
+
+GPD: So I should imagine this?
+
+![https://media.discordapp.net/attachments/366324807832305675/594901405974790208/unknown.png?width=628&height=407](https://media.discordapp.net/attachments/366324807832305675/594901405974790208/unknown.png?width=628&height=407)
+
+Gregrox: you're not far off    
+the Mobile Observatory was basically an exploration tank modified to be an altaz telescope. with the ability to point straight up just past the zenith, by extending jacks between the steam engine units. It would rotate azimuthally by rolling its treads. The telescope itself could be tilted with more precision by about 5 degrees in any direction. It had a crew of three: two to operate the "mobile" part and one who would sit in the telescope unit. The chair was rigidly mounted to the telescope movement axis, so if you were pointing straight up you would be lying on your back.
+
+![https://media.discordapp.net/attachments/366324807832305675/594905970631639070/20190630_110317.jpg?width=542&height=407](https://media.discordapp.net/attachments/366324807832305675/594905970631639070/20190630_110317.jpg?width=542&height=407)
+
+Possible design for a mobile observatory.
+
+GPD: Now it's perfect:
+
+![https://media.discordapp.net/attachments/366324807832305675/594907349832171561/unknown.png?width=767&height=407](https://media.discordapp.net/attachments/366324807832305675/594907349832171561/unknown.png?width=767&height=407)
+
+Adstri: This is... concerning.
+
+Gregrox: nice.
+
+Gregrox:
+
+![https://media.discordapp.net/attachments/366324807832305675/594919795166806017/20190630_115838.jpg?width=542&height=407](https://media.discordapp.net/attachments/366324807832305675/594919795166806017/20190630_115838.jpg?width=542&height=407)
+
+The mobile observatory was not super successful, largely because of its alt/az alignment and the inability to track    
+but it was the precursor to a class of observatories with a similar form of living ball with telescope attached to the front    
+here is such a telescope on a german equatorial mount    
+
+GPD: Is it just the perspectives being wonky, or is it mounted like an L shape?
+
+Gregrox: 
+
+![https://images-ext-1.discordapp.net/external/YY2rchFo6ywMXaPhLuE8sUpn-sB7ttC5Y5djI1a2pEY/https/upload.wikimedia.org/wikipedia/commons/d/d0/EightInchTelescope.JPG?width=305&height=407](https://images-ext-1.discordapp.net/external/YY2rchFo6ywMXaPhLuE8sUpn-sB7ttC5Y5djI1a2pEY/https/upload.wikimedia.org/wikipedia/commons/d/d0/EightInchTelescope.JPG?width=305&height=407)
+
+it is just like this    
+you have an RA axis which points towards the celestial pole. That is given a clock drive so that it constantly rotates along with the planet    
+then at right angles to the RA axis is the Dec axis    
+Right Ascension and Declination are like longitude and latitude, on the celestial sphere    
+so yeah it is like an L or a T    
+in the drawing, the telescope is pointed very close to the pole    
+
+GPD: not having to deal with an atmosphere must be at least somewhat useful
+
+Gregrox: it helps the end result for sure    
+but it makes actually operating the observatory waaaay more difficult    
+amateur astronomers have to be very very wealthy or influential to operate their own telescopes, because they basically need a setup at least as complicated as the equatorial-mounted ball    
+
+HABowman: I wonder if there would be any snacks in the ball.
+
+Gregrox: of course there'd have to be, this is kerbals we're talking about    
+the cheapest option is probably a glass dome that's barely big enough to fit in, a small reflecting telescope (reflecting telescopes tend to be much smaller for the same diameter), and full-body clothing covering everything but your face, which is covered in sunscreen. One day optically clear UV-opaque glass is invented which makes this much safer.    
+still, even the most basic investment for an amateur astronomer would not be attainable by most, and so public observatories are actually pretty common on Mesbin.    
+
+HABowman: I'd imagine "vacuum-fried" snackfoods like Plaphoglins would be common. [Ed note: see the description for Plaph]
+
+NatsuX: After generations of living on Mesbin, how have the Mesbal's evolved?
+Are they now a different species of Kerbal? Are there any selective pressures for certain traits?
+
+Gregrox: they're not a different species    
+but kerbals born in the higher latitudes are quite physically different, from walking on all fours to having a more squat structure to having thicker bones    
+but if two 5gee kerbals had a kid and moved to 1.3gee, their kid would grow up more or less like a normal kerbal    
+
+Adstri: what's the highest latitude that kerbals colonized?
+
+[I never answered him, but the answer is around 5 gees]
+
+----------
+
+07/21/2019
+
+![https://i.imgur.com/5IhjKf4.jpg](https://i.imgur.com/5IhjKf4.jpg)
+
+Everything orbiting Gememma except for Mandrake because it is So Big.
+
+![https://media.discordapp.net/attachments/366324807832305675/602692213805154304/20190721_224320.jpg?width=806&height=407](https://media.discordapp.net/attachments/366324807832305675/602692213805154304/20190721_224320.jpg?width=806&height=407)
+
+All three sketchbook covers together.
+
+------------
+
+07/22/2019
+
+I just thought of something    
+if Ammenon was truly tidally locked, its ice should be quite old, and be aged and full of dirty tholins and radiation "damage" by now    
+therefore I'd like to suggest that Ammenon is slowly, slowly turning. As ice sublimates, some of it is deposited on the other side which is just getting cool enough for ice. The result is that eventually Ammenon will lose its ice, but given that it's been 5 billion years, there's still plenty of ice left to go around    
+
+-----------
+
+07/25/2019
+
+![https://images-ext-2.discordapp.net/external/lRQiwnPb6zZ9aMTD9VrQY-gCZYUdZLb9rTCAF1U39iA/https/i.imgur.com/uNUDxhS.png?width=723&height=407](https://images-ext-2.discordapp.net/external/lRQiwnPb6zZ9aMTD9VrQY-gCZYUdZLb9rTCAF1U39iA/https/i.imgur.com/uNUDxhS.png?width=723&height=407)
+
+![https://media.discordapp.net/attachments/366324807832305675/604095702854795265/screenshot100.png?width=723&height=407](https://media.discordapp.net/attachments/366324807832305675/604095702854795265/screenshot100.png?width=723&height=407)
+
+
+
+------------
+
+07/28/2019
+
+![https://media.discordapp.net/attachments/366324807832305675/605070557918265355/20190728_121341.jpg?width=542&height=407](https://media.discordapp.net/attachments/366324807832305675/605070557918265355/20190728_121341.jpg?width=542&height=407)
+
+no this isn't canon.
+
+[Ed note: this is a Mesbin-built fireless steam locomotive with a Thomas the Tank Engine style Kerbal Face on the front.]
+
+Gordold stuck on the line between Gaffald Heights and Bonk. There's a bit of a grade in the tunnel, and Gordold was so fed up with hauling a goods train that he stuck himself there. They had to call Edwig to push him over the hill
+
+![https://media.discordapp.net/attachments/366324807832305675/605073260874563586/20190728_122455.jpg?width=542&height=407](https://media.discordapp.net/attachments/366324807832305675/605073260874563586/20190728_122455.jpg?width=542&height=407)
+
+Thomaby sneaks up to Gordold. He's going to send a radio chirp to Gordold at high frequency and it will wake up Gordold. Then he's going to run away, saying "you can't catch me"
+
+-------------
+
+07/28/2019
+
+the plan [ed note: for an Ammenon mission] is something along the lines of: 
+
+* Whole ship with a large crew module brings eight kerbals to the Gememma system.
+* Ship aerobrakes into elliptical Gannovar orbit.
+* Three Kerbals depart ship and land on Gannovar.
+* Three Kerbals depart ship and use the ion rocket to go to Ammenon with the lander.
+* Lander lands on Ammenon.
+* Lander launches from Ammenon and rendezvous with the ion rocket.
+* Ion rocket boosts to Gannovar and rendezvous with big ship.
+* Gannovar lander launches to rendezvous with big ship.
+* Lander and ion rocket are discarded and big ship either flies home immediately OR
+* Ion rocket is discarded, lander is refueled, and the big ship flies to the Mandrake and Rutherford system. The lander, when full, should have enough delta-v to land and launch on all moons except for Tatian.
+* Then return home.
+* Ship will return to Kerbmun orbit and dock to a space station, where the crew will make the journey to low Mesbin orbit and then the surface.
+* The ship should be reusable, and further launches will be staged out of Kerbmun orbit. Additional vehicles and hardware will be brought up to Kerbmun, which is quite expensive, but presumably cheaper than building an entire new ship in Mesbin orbit.
+probably never gonna do it
+
+-------------
+
+And that's... that's it. There's no more Lore Dumps from the Kopernicus server. And there never will be. I left Kopernicus on August 10th, 2019.
+
+But maybe there will be from my own server.
