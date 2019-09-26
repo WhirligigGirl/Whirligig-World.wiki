@@ -1,5 +1,7 @@
 Name: Lowel
 
+Designation: Kaywell B d
+
 *Lowel was the third planet to be discovered around Gememma. It was discovered by telescope by eccentric science communicator and amateur astronomer Lowel Kerman. The planet was at first refuted by the scientific community, as Lowel was no stranger to absurd observational claims, such as the refuted artificial canals on Egad and Oshan, and the planet Kerbiru, which he claimed to have detected on the opposite side of the Sun--impossible for obvious reasons. However, when astronomers decided to actually go and check Gememma for the described planet, it was discovered by Giovan Kerman. Giovan was considered by the astronomical community to be the true discoverer of the planet, and was going to name the planet "Desch." However, Lowel sued Giovan, believing that he deserved discovery credit and naming rights. He lost the case, since he couldn't prove that he had actually observed the object he claimed to observe. Giovan, feeling sorry for Lowel, decided to name the planet after Lowel instead--in recognition of Lowel's contribution to science communication and the inspiration for the search for planets around Gememma. The planet's inclined orbit is of particular interest, as it is completely out of plane from the rest of the Gememma system.*
 
 # Physical Properties
