@@ -64,7 +64,7 @@ Whirligig World is a planet pack mod for Kerbal Space Program which replaces the
 
 ***Gememma***
 * **Ammenon**
-* **Lowel**
+* **[Lowel](https://github.com/GregroxMun/Whirligig-World/wiki/Lowel)**
 * **G1 Gallant**
 * **Gannovar**
 * **[Ollym](https://github.com/GregroxMun/Whirligig-World/wiki/Ollym)**
