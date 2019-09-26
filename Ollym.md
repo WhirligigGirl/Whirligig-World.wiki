@@ -1,10 +1,10 @@
 Name: Ollym
 
-Designation: Kaywell B f
+Designation: Kaywell B d I
 
-Discovery (Mesbin): Transit
+Discovery (Mesbin): Radial Velocity (of Lowel)
 
-*Ollym was the last major planet to be found orbiting Gememma, being barely larger than Graymun. Ollym orbits fairly far out from Gememma in a somewhat eccentric orbit, and is thought to be fairly cold. However, even at the distance it's at, tidal forces on Ollym during its orbit may be strong enough to cause some internal activity.*
+*Description pending*
 
 # Physical Properties
 
@@ -17,10 +17,10 @@ Discovery (Mesbin): Transit
 # Orbital Properties
 
 * Parent Body = Gememma
-* Semi Major Axis = 1,552,472,440 meters. (0.1038 KAU)
-* Orbital Period = 861,566.299 seconds. (9 days, 23 hours, 19 minutes.)
-* Eccentricity = 0.21
-* Inclination = 3.4°
+* Semi Major Axis = 2,637,703.6 meters. (5.217 Lowel Radii)
+* Orbital Period = 20,501 seconds. (5 hours, 41 minutes, 41 seconds.)
+* Eccentricity = 0.00012
+* Inclination = 0.001°
 * Mean Anomaly at Epoch = 274°
 * Longitude of Ascending Node = 90°
 * Argument of Periapsis = 94°
