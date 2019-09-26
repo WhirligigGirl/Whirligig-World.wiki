@@ -25,8 +25,6 @@ Designation: Kaywell B d
 
 # Atmospheric Properties
 
-(If applicable)
-
 *Lowel's atmosphere, despite being much thinner than Kerbin, is borderline breathable due to its enormous percentage of oxygen.*
 
 Composition:
