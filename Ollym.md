@@ -4,7 +4,7 @@ Designation: Kaywell B d I
 
 Discovery (Mesbin): Radial Velocity (of Lowel)
 
-*Description pending*
+*Discovered by careful observations of Lowel's wobble over time, Ollym is the large planetary companion of Lowel. Very little is known about it, but the existence of Ollym puts an interesting perspective on the planet Lowel, which now must be around half the mass it was previously assumed to be, and possibly under significant tidal stress. One or both objects may be tectonically active and covered in rifts and volcanism due to the proximity of this pair.*
 
 # Physical Properties
 
