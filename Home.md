@@ -62,7 +62,7 @@ Whirligig World is a planet pack mod for Kerbal Space Program which replaces the
   * **Mally**
   * **Yawer**
 
-***Gememma***
+***[Gememma](https://github.com/GregroxMun/Whirligig-World/wiki/Gememma)***
 * **Ammenon**
 * **[Lowel](https://github.com/GregroxMun/Whirligig-World/wiki/Lowel)**
   * **[Ollym](https://github.com/GregroxMun/Whirligig-World/wiki/Ollym)**
