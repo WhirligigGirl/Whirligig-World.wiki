@@ -121,8 +121,6 @@ The following three Kronometer Modes are to be used for playing at Real Solar Sy
 
 If you use other scale factors then these will not work.
 
-**Also as of 8/8/2019 these aren't available, since they're in WW 0.10.4. If 0.10.4 or later is released, disregard this message, and go tell me to remove the warning**
-
 # RSSMesbin
 
 *A calendar designed for use with units that are SQRT[10] times larger, for playing at 10x stock scale. Like MesbinEarth mode, RSSMesbin is based around nearly human timescales.*    
