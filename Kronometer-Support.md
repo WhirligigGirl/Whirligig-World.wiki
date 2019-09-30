@@ -1,4 +1,4 @@
-Whirligig World contains four patches for [Kronometer](https://github.com/StollD/Kronometer) to add a custom clock system to the game's timer and date displays, with four variants.
+Whirligig World contains eight patches for [Kronometer](https://github.com/StollD/Kronometer) to add a custom clock system to the game's timer and date displays, with four variants.
 
 The Kronometer Mode can be switched in the file GameData/WhirligigWorld/Settings.cfg
 
