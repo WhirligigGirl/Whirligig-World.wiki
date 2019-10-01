@@ -1,6 +1,6 @@
-![https://i.imgur.com/zomC1ei.png](https://i.imgur.com/zomC1ei.png)
+![https://i.imgur.com/dWwfWh9.png](https://i.imgur.com/dWwfWh9.png)
 
-*Gememma's planets, as observed with one of Mesbin's finest observatories.*
+*Gememma's planets, as observed with one of Mesbin's finest observatories. The black dot covering Gememma is a coronagraph/starshield, and is used to block out Gememma's bright photosphere to bring out the otherwise quite dim planets. The bright glow that remains is a diffraction pattern of Gememma's light.*
 
 Name: Gememma (Formerly and incorrectly "[Rodocer](https://github.com/GregroxMun/Whirligig-World/wiki/Rodocer)"), Kaywell's Star B.
 
