@@ -42,18 +42,37 @@ Rediscovered (Mesbin): Naked eye star. Discovered to be nearby by astronomer Gem
 * Longitude of Ascending Node = 152°
 * Mean Anomaly at Epoch = 337°
 
+Gememma orbits in a mildly eccentric orbit around Kaywell. It is "dangerously" close to the gas giant Reander, but simulations over thousands of years have suggested that while Reander's orbit is dynamic, it is not unstable.
+
+Since Gememma seems to be significantly older than the Kaywell system, it is likely that Gememma was captured by Kaywell at some point. There are three possible explanations for capture.
+
+1) Nebular Capture.    
+2) Ejected Companion.    
+3) Some combination of the above.
+
+In the Nebular Capture hypothesis, Gememma is captured into the system before the Kaywell system's gas disk had dissipated. This would naturally result in a low eccentricity, low inclination orbit, and it would have likely had a great effect on the formation of the Kaywell system's planets. Gememma's magnetic field would have prevented the accretion of Kaywellian gas onto any of Gememma's planets.
+
+In the Ejected Companion hypothesis, Gememma is captured into the system by ejecting a brown dwarf or stellar companion during a close pass by Kaywell at some point. This may have caused instability in all three stellar systems (Gememma, Kaywell, and the hypothetical companion's system) unless Kaywell's nebula was still present, in which case Kaywell's planets will have either been formed *after* Gememma was captured or they will have been less unstable due to gas drag.
+
 # Planetary System
 
-![Inner system orbits](https://i.imgur.com/ACCADwd.png)    
+![Inner system orbits](https://i.imgur.com/BBaibpu.png)    
 
-![Outer system orbits](https://i.imgur.com/11Gu8vC.png)
+![Outer system orbits](https://i.imgur.com/vq6aQ8G.png)
 
-Gememma has several known planets orbits, with the inner system being particular unstable with orbits scattered at differing inclinations and eccentricities.
+![SOI and Orbit Comparison](https://i.imgur.com/GQK3vTn.png)
+
+Gememma has several known planets in orbit around it, several of which exhibit interesting resonances, and two of which are binary planets.
 
 * Ammenon.
-* Lowel.
-* G1 Gallant.
+* Lowel/Ollym
 * Gannovar.
-* Ollym.
+* G1 Gallant.
 * Mandrake/Rutherford and moons.
 * Pragnik.
+
+Lowel/Ollym is in a 3:1 resonance with Gannovar, which in turn is in a 3:2 resonance with Gallant. They are arranged such that when Gannovar makes its periastron pass, Lowel/Ollym is on the opposite side of Gememma. Pragnik is in a 2:3 resonance with Mandrake/Rutherford, and has a similar arrangement with Mandrake/Rutherford.
+
+The eccentricities of the orbits of Mandrake/Rutherford and Gannovar imply planet-planet scattering had occurred some time in the past, resulting in at least one planet being ejected from the system.
+
+The planetary status of Ammenon and Pragnik are disputed. They may simply be large asteroids, or some kind of dwarf planet.
