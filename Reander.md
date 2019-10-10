@@ -63,14 +63,12 @@ Other:
 * **[Lito](https://github.com/GregroxMun/aWhirligigWorld/wiki/Lito)**
 
 * **Yalthe**
-* **Yokane**
+* **[Yokane](https://github.com/GregroxMun/Whirligig-World/wiki/Yokane)**
 * **Dakkon**
 * **Totoöa**
 * **Mally**
 
 * **Yawer**
-
-![Delta-v Map](https://camo.githubusercontent.com/0d98612a95aae3b8ccd0972206308570a103260d/68747470733a2f2f692e696d6775722e636f6d2f47476b514438302e706e67)
 
 Reander's satellite system is one of the largest in the system, nearly rivaling Mesbin (or equaling Mesbin if you don't count Derminmus). By far the most satellite mass is in Lito, whose close orbit to Reander produces quickly changing tidal effects and perturbations on the orbits of Reander's satellites, heating them up internally. Lito's mass is so great that it may be possible in some circumstances to gravity-capture into low Reander orbit using it. The four other large moons are all around the size of Mun, with differing densities and surface gravities. Lito and Totoöa both have atmospheres.
 
