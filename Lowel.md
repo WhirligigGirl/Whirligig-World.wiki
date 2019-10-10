@@ -44,4 +44,6 @@ Other:
 
 # Moons
 
+Lowel has only one confirmed moon, but radio telescope observations suggest there may be several very small moonlets suspiciously close in.
+
 * **[Ollym](https://github.com/GregroxMun/Whirligig-World/wiki/Ollym)**
