@@ -14,14 +14,6 @@
 
 [(Pretty space background version here.)](https://i.imgur.com/Pp4qsE0.png)
 
-**Reander System Delta-V Table**
-
-*This table displays the ejection and insertion burn delta-v between all of Reander's moons, as well as landing and liftoff delta-v.*
-
-![Delta-V Table](https://i.imgur.com/GGkQD80.png)
-
-[(Pretty space background version here.)](https://i.imgur.com/cYioSaZ.png)
-
 **Mesbin-centric Delta-V**
 
 Until I get a finalized Delta-V map, here is an empirical list of the delta-v to various locations in the system, found with Manuever Nodes from a space station in a 1,000,000 meter (from Polar Sea Level) orbit. Interplanetary transfers are found with the Transfer Window Planner mod.
