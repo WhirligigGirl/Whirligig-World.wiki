@@ -14,11 +14,11 @@ Rediscovery (Mesbin): Naked Eye Astronomy.
 
 # Physical Properties
 
-* Radius = 6,500,000 meters
-* Mass = 5.781 x 10^24 kg. 0.968 Earth Masses. 109.25 Kerbin Masses.
-* Surface Gravity = 0.93 Gee.
+* Radius = 6,837,800 meters
+* Mass = 1.666 x 10^25 kg. 2.79 Earth Masses. 315 Kerbin Masses.
+* Surface Gravity = 2.43 Gee.
 * Albedo = 0.42.
-* Rotation Period = 17,161.5008 seconds. (4 hours, 46 minutes, 1.5 seconds.)
+* Rotation Period = 15,207.65201 seconds. (4 hours, 13 minutes, 27.7 seconds)
 
 # Orbital Properties
 
