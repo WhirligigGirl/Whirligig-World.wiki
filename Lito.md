@@ -15,13 +15,13 @@ Lito has a density of 3.5 g/cm^3, and is composed almost entirely out of H2O Wat
 * Surface Gravity = Gravity in Gee.
 * Albedo = 0.43
 * Density = 3.5 * 10 g/cm^3
-* Rotation Period = 17,161.5008 seconds. (4 hours, 46 minutes, 1.5 seconds.)
+* Rotation Period = 15,207.65201 seconds. (4 hours, 13 minutes, 27.7 seconds)
 
 # Orbital Properties
 
 * Parent Body = Reander
-* Semi Major Axis = 14,274,176 meters. (2.196 Reander Radii)
-* Orbital Period = 17,161.5008 seconds. (4 hours, 46 minutes, 1.5 seconds.)
+* Semi Major Axis = 18,699,170.6 meters. (2.735 Reander Radii)
+* Orbital Period = 15,207.65201 seconds. (4 hours, 13 minutes, 27.7 seconds)
 * Eccentricity = 0.0001
 * Inclination = 0.1°
 * Argument of Periapsis = 178°
