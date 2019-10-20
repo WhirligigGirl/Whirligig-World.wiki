@@ -14,6 +14,9 @@ The Kronometer Mode can be switched in the file GameData/WhirligigWorld/Settings
 * [RSSMesbin-90](#RSSMesbin-90)
 * [RSSKerbmun](#RSSKerbmun)
 * [TATS-Scale Modes](#TATS-Scale-Modes)
+* [TATSMesbin](#TATSMesbin)
+* [TATSMesbin-45](#TATSMesbin-45)
+* [TATSKerbmun](#TATSKerbmun)
 
 # MesbinKerbin    
 (Kerbalized Mesbin Time)
