@@ -13,6 +13,7 @@ The Kronometer Mode can be switched in the file GameData/WhirligigWorld/Settings
 * [RSSMesbin](#RSSMesbin)
 * [RSSMesbin-90](#RSSMesbin-90)
 * [RSSKerbmun](#RSSKerbmun)
+* [TATS-Scale Modes](#TATS-Scale-Modes)
 
 # MesbinKerbin    
 (Kerbalized Mesbin Time)
@@ -174,3 +175,34 @@ Or in real time:
 * Hour: 3590.90169792 seconds.
 * kDay: 344726.563 seconds.
 * Year: 42464932.9 seconds.
+
+# TATS-Scale Modes:
+
+The TATS-scale, or "Two And Then Some" is a set of scales popular in some subsets of the KSP community. Usually this ranges from about 2.5x to 2.7x, but my patch is set to 2.56x, so that the delta-v scales and orbital/rotation periods will be exactly 1.6x the stock values. 
+
+The following three Kronometer Modes are to be used for playing at Real Solar System scale with Sigma Dimensions, such that:
+* Rescale = 2.56
+* Resize = 2.56
+* dayLengthMultiplier = 1.60 = Sqrt[2.56]
+
+If you use other scale factors then these will not work.
+
+# TATSMesbin
+
+*A clock designed for use with units that are 1.6 times larger, for playing at 2.56x stock scale. The day length is comparable to what Kerbin's day would be at this scale (which would be 9.6 hours).*
+
+The fundamental unit of time, equivalent to the day, is the **DOZENIGHT**.  There are 12 Mesbin Rotation Periods per dozenight. The dozenight is divided into 9 **HOURS**, which is divided further into 60 **MINUTES**, then again into 60 **SECONDS.**
+
+There are 657.877271 dozenights in a **YEAR**, which is the 786 Earth-Day-Long sidereal orbital period of Mesbin.
+
+If the year ends halfway through a day, the clock will go:    
+Year 1 dozenight 657 ==> Year 2 dozenights 0 (Instead of starting directly with Day 1).    
+Day 0 will last until fortnights 657 would have ended, then dozenight 1 will start.    
+
+So in short: 657 dozenights per orbit. 9 hours per dozenight. 60 minutes per hour. 60 seconds per minute.    
+Or in real time:    
+* second: 1.0080 seconds
+* minute: 60.48 seconds
+* hour: 3628.8 seconds
+* Dozenight: 32659.2 seconds
+* Year: 21485745.3766626416 seconds
