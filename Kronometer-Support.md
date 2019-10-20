@@ -206,3 +206,39 @@ Or in real time:
 * hour: 3628.8 seconds
 * Dozenight: 32659.2 seconds
 * Year: 21485745.3766626416 seconds
+
+# TATSMesbin-45
+
+*A modification of TATSMesbin to use the day as the fundamental unit, with 45 minutes in a day.*
+
+The fundamental unit of time, equivalent to the hour, is the **DAY**, the sidereal rotation period of Mesbin, which is equal to exactly 2721.6 earth seconds or 45 earth minutes and 21.6 earth seconds. Each day is split into 45 **MINUTES** and each minute is split into 60 **SECONDS**.
+
+There are 14 **FORTNIGHTS** in a day. That's 10.58 Earth hours. So the equivalent of the "day" length, is not the actual Mesbin day, but the Fortnight. There are 563.894804 fortnights in an Year, which is the 155 earth-day-long sidereal orbital period of Mesbin.
+
+If the year ends halfway through a day, the clock will go:
+Year 1 Fortnight 563 ==> Year 2 Fortnight 0 (Instead of starting directly with Day 1).
+Fortnight 0 will last until Fortnight 563 would have ended, then Fortnight 1 will start.
+
+So in short: 564 fortnights per Year. 14 days per fortnight. 45 minutes per day. 60 seconds per minute.
+Or in real time:    
+* second: 1.0080 seconds.
+* minute: 60.48 seconds.
+* day: 2721.6 seconds.
+* Fortnight: 38102.4 seconds.
+* Year: 21485745.3766626416 seconds.
+
+# TATSKerbmun
+
+*Designed to work well for humans and kerbals to understand while living on the surface of Kerbmun.*
+
+The fundamental unit is the (kerbmun-)**DAY** (abbreviated kD). It is equal to the rotation period of Kerbmun. There are 48 **HOURS** in a day, which are 60 **MINUTES**, and then further into 60 **SECONDS**. There are 123.184394 Days in a **YEAR**, which is the sidereal orbital period of Mesbin and is equivalent to a "year."
+
+At the end of a day, if there is not enough time left in the year to fit another full day, the current year will end as well, and the new day will be the first day of the next year. This will automatically produce leap years. (Though in a way that is somewhat less generally predictable than a setup with predefined leap days)
+
+So in short: 123 Days per Year. 48 Hours per Day. 60 Minutes per Hour. 60 Seconds per Minute.
+Or in real time:    
+* second: 1.00821483 seconds.
+* minute: 60.49289 seconds.
+* hour: 3629.5734 seconds.
+* Day: 174219.523071 seconds.
+* Year: 21485745.3766626416 seconds.
