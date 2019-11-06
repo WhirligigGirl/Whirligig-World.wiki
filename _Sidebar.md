@@ -1,3 +1,18 @@
+# Miscellaneous Articles:
+
+* Settings.cfg: https://github.com/GregroxMun/aWhirligigWorld/wiki/Settings.cfg-File-and-Options
+* Delta-V Table and List: https://github.com/GregroxMun/aWhirligigWorld/wiki/Delta-V-Table
+* Asteroid Changes: https://github.com/GregroxMun/aWhirligigWorld/wiki/Asteroids
+* Kronometer Calendar/Clock: https://github.com/GregroxMun/aWhirligigWorld/wiki/Kronometer-Support
+* Name Pronounciation Guide: https://github.com/GregroxMun/aWhirligigWorld/wiki/Pronounciation-Guide
+
+# Lore Articles:
+
+*Just for fun* 😉 
+* Mandrake Kerman and Rutherford Kerman: https://github.com/GregroxMun/aWhirligigWorld/wiki/Mandrake-Kerman-and-Rutherford-Kerman
+* Miscellaneous Named Kerbals: https://github.com/GregroxMun/aWhirligigWorld/wiki/Miscellaneous-Named-Kerbals
+* Discord Channel Lore and Design Miscellany Dumps: https://github.com/GregroxMun/aWhirligigWorld/wiki/Discord-Channel-Lore-and-Design-Miscellany-Dumps
+
 # Celestial Bodies:
 
 ***[Kaywell](https://github.com/GregroxMun/Whirligig-World/wiki/Kaywell)***
