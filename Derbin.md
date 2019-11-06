@@ -58,4 +58,6 @@ Other:
 
 Beneath the clouds, Derbin's surface is barren and hot, though there are regions--at high altitudes and latitudes--that it is at habitable temperatures and pressures. The terrain is very much like that of Kerbin and Kerbmun, with continents, mountains, and hills. Derbin has no seas or oceans, other than the clouds of water vapor and steam which cover the scorching lowlands. Occasional hot rains pour from the higher altitude clouds, but there are no permanent bodies of water. In the lowlands, or "Maria," tectonic rifts, trenches, and ridges show the same sort of tectonic evolution that happens underwater on Kerbin and Kerbmun.
 
+Derbin has several quite tall volcanoes as well, many of them likely to be active.
+
 ![https://github.com/GregroxMun/Whirligig-World/blob/master/GameData/WhirligigWorld/Biomes/Derbin_Biomes.png?raw=true](https://github.com/GregroxMun/Whirligig-World/blob/master/GameData/WhirligigWorld/Biomes/Derbin_Biomes.png?raw=true)
