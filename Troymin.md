@@ -29,3 +29,7 @@ Discovery: Telescopic observations (though it is visible to the naked eye)
 * Mean Anomaly At Epoch = 3°
 * Argument of Periapsis = 72°
 * Longitude of Ascending Node = 63°
+
+# Information
+
+Troymin is a trojan of Kerbmun, which means it is in the same orbit as Kerbmun, but 60 degrees ahead. The delta-v to transfer directly to Kerbmun is very low, only about 570 m/s (with a capture and circularization of 850 m/s that can be accomplished with aerobraking) and if one takes a significantly longer route it is possible to encounter Kerbmun with as little as a few dozen meters per second just to escape and change the phasing rate of the orbit. For these reasons, Troymin makes an excellent location to set up refueling infrastructure. Troymin, like Thresomin, is a volatile-rich body, so there's plenty of ore to mine and refine.
