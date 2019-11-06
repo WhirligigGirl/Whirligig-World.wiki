@@ -9,9 +9,9 @@
 # Lore Articles:
 
 *Just for fun* 😉 
-* [Mandrake Kerman and Rutherford Kerman]9https://github.com/GregroxMun/aWhirligigWorld/wiki/Mandrake-Kerman-and-Rutherford-Kerman
-* [Miscellaneous Named Kerbals]9https://github.com/GregroxMun/aWhirligigWorld/wiki/Miscellaneous-Named-Kerbals
-* [Discord Channel Lore and Design Miscellany Dumps]9https://github.com/GregroxMun/aWhirligigWorld/wiki/Discord-Channel-Lore-and-Design-Miscellany-Dumps
+* [Mandrake Kerman and Rutherford Kerman](https://github.com/GregroxMun/aWhirligigWorld/wiki/Mandrake-Kerman-and-Rutherford-Kerman)
+* [Miscellaneous Named Kerbals](https://github.com/GregroxMun/aWhirligigWorld/wiki/Miscellaneous-Named-Kerbals)
+* [Discord Channel Lore and Design Miscellany Dumps](https://github.com/GregroxMun/aWhirligigWorld/wiki/Discord-Channel-Lore-and-Design-Miscellany-Dumps)
 
 # Celestial Bodies:
 
