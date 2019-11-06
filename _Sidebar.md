@@ -29,8 +29,7 @@
   * **Aerious**
 * **1 Wers**
   * **1 Vizea**
-* **Mesbin System**
-  * **[Mesbin](https://github.com/GregroxMun/aWhirligigWorld/wiki/Mesbin)**
+* **[Mesbin](https://github.com/GregroxMun/aWhirligigWorld/wiki/Mesbin)**
     * **[Statmun](https://github.com/GregroxMun/Whirligig-World/wiki/Statmun)**
     * **[Thresomin](https://github.com/GregroxMun/Whirligig-World/wiki/Thresomin)**
     * **[Graymun](https://github.com/GregroxMun/Whirligig-World/wiki/Graymun)**
@@ -62,8 +61,7 @@
   * **[Ollym](https://github.com/GregroxMun/Whirligig-World/wiki/Ollym)**
 * **Gannovar**
 * **G1 Gallant**
-* **Mandrake/Rutherford System**
-  * **Mandrake**
+* **Mandrake**
   * **Rutherford**
   * **Lozon**
   * **Beagrid**
