@@ -12,6 +12,7 @@
 * [Mandrake Kerman and Rutherford Kerman](https://github.com/GregroxMun/aWhirligigWorld/wiki/Mandrake-Kerman-and-Rutherford-Kerman)
 * [Miscellaneous Named Kerbals](https://github.com/GregroxMun/aWhirligigWorld/wiki/Miscellaneous-Named-Kerbals)
 * [Discord Channel Lore and Design Miscellany Dumps](https://github.com/GregroxMun/aWhirligigWorld/wiki/Discord-Channel-Lore-and-Design-Miscellany-Dumps)
+* [Pythania's Loading Screen Art](https://github.com/GregroxMun/Whirligig-World/wiki/Loading-Screen-Art)
 
 # Celestial Bodies:
 
