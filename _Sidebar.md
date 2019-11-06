@@ -33,7 +33,7 @@
   * **[Mesbin](https://github.com/GregroxMun/aWhirligigWorld/wiki/Mesbin)**
     * **[Statmun](https://github.com/GregroxMun/Whirligig-World/wiki/Statmun)**
     * **[Thresomin](https://github.com/GregroxMun/Whirligig-World/wiki/Thresomin)**
-    * **Graymun**
+    * **[Graymun](https://github.com/GregroxMun/Whirligig-World/wiki/Graymun)**
     * **[Kerbmun](https://github.com/GregroxMun/Whirligig-World/wiki/Kerbmun)**
     * **[Troymin](https://github.com/GregroxMun/aWhirligigWorld/wiki/Troymin)**
   * **Derbin**
