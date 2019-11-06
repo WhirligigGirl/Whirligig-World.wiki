@@ -4,6 +4,8 @@
 
 Name: Kerbmun.
 
+Designation: Kaywell A d II
+
 Discovery (Kerbin): Transit.
 
 Rediscovery (Mesbin): Folklore/General Knowledge and Naked Eye Object.
