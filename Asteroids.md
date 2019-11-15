@@ -94,3 +94,4 @@ For completeness, here's a list of celestialBody asteroids and minor bodies (imm
 * 3 Rik. Large carbonaceous asteroid.
 * Mally (Reander). Reddish icy satellite of Reander.
 * 1P/Fophie. Comet in periodic inclined eccentric Kaywell orbit.
+* G1 Gallant. Stony asteroid wandering in the vicinity of Gememma.
