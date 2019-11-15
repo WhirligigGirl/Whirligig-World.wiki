@@ -19,7 +19,7 @@
 
 ***[Kaywell](https://github.com/GregroxMun/Whirligig-World/wiki/Kaywell)***
 * **1P/Fophie**
-* **Shol**
+* **[Shol](https://github.com/GregroxMun/Whirligig-World/wiki/Shol)**
 * **2 Wolda**
 * **[Tyepolbynar](https://github.com/GregroxMun/Whirligig-World/wiki/Tyepolbynar)**
   * **Jifgif**
