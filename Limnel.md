@@ -16,16 +16,16 @@ Rediscovered (Mesbin): Telescopic Projection.
 
 *Use of "solar" in this case really means a 1/10th scale, 1/100th mass, 1/100th luminosity ksp-scale Sol, not Kerbol and not the real-scale Sun.*
 
-Radius = 40,400,000 meters. 0.5807 Solar Radii.
-Mass = 1.054 x 10^28 kg. 0.53 Solar Masses.
-Luminosity = 0.072 Solar Luminosities
-Surface Temperature = 4,020 Kelvins.
-Star Color = RGB(255,206,167)
-Rotation Period = 25,453 seconds. (7 hours, 4 minutes, 13 seconds.)
-Spectral Type = M1Ve
-Age = 2.0 Billion Years.
-Main Sequence Lifetime = 48.9 Billion Years.
-Metallicity [Fe/H] = 0.66696 dex. (Approximately 4.6 times as metal rich as the Sun)
+* Radius = 40,400,000 meters. 0.5807 Solar Radii.
+* Mass = 1.054 x 10^28 kg. 0.53 Solar Masses.
+* Luminosity = 0.072 Solar Luminosities
+* Surface Temperature = 4,020 Kelvins.
+* Star Color = RGB(255,206,167)
+* Rotation Period = 25,453 seconds. (7 hours, 4 minutes, 13 seconds.)
+* Spectral Type = M1Ve
+* Age = 2.0 Billion Years.
+* Main Sequence Lifetime = 48.9 Billion Years.
+* Metallicity [Fe/H] = 0.66696 dex. (Approximately 4.6 times as metal rich as the Sun)
 
 # Orbital Elements
 
