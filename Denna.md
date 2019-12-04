@@ -12,7 +12,7 @@ Discovered (Mesbin): Direct imaging.
 * Polar Radius = 5000 m
 * Mass = 2.023 x 10^16 kg.
 * Surface Gravity = 0.0055 G
-* Density = 1.43 g/cm^3
+* Density = 1.43 * 10 g/cm^3
 * Rotation Period = 20865.97 seconds (5 hours, 47 minutes, 46 seconds)
 
 # Orbital Properties 
