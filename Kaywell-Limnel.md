@@ -1,4 +1,6 @@
-![The sun](https://i.imgur.com/axD6SN5.png)
+![The sun](https://media.discordapp.net/attachments/385997468988342283/650711849393979402/unknown.png)
+
+*See also: Limnel*
 
 Name: Kaywell, Kaywell's Star.
 
