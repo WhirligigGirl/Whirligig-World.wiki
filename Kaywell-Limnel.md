@@ -8,22 +8,39 @@ Discovered (Kerbin): Naked Eye Star. (0th Magnitude)
 
 Rediscovered (Mesbin): ***AAAHHH MY EYES!***
 
-*Kaywell, an F7V white main sequence star, is rather bright and large as stars go. Until the development of the first domed surface settlements, the sight of Kaywell was very rare, and it is so bright that many Mesbinite Kerbals prefer not to look at it. Hotter and brighter than the ancestral Sun Kerbol, Kaywell is running out of lifetime on the main sequence.*
+*Kaywell, an F7V white main sequence star, is rather bright and large as stars go. Until the development of the first domed surface settlements, the sight of Kaywell was very rare, and it is so bright that many Mesbinite Kerbals prefer not to look at it. Hotter and brighter than the ancestral Sun Kerbol, Kaywell produces a lot of UV light, which can cause problems to unprotected vision and skin. Kaywell has two stellar companions: the distant cool red dwarf Gememma and the much closer red dwarf Limnel.*
 
 # Physical Properties    
 *Use of "solar" in this case really means a 1/10th scale, 1/100th mass, 1/100th luminosity ksp-scale Sol, not Kerbol and not the real-scale Sun.*
 
-* Radius = 89,700,000 meters. 1.3 Solar Radii.
-* Mass = 3.38 x 10^28 kg. 1.7 Solar Masses.
-* Luminosity = 2.52 Solar Luminosities.
-* Habitable Zone Nominal Radius = 1.5 kau.
+* Radius = 89,700,000 meters. 1.289 Solar Radii.
+* Mass = 2.33 x 10^28 kg. 1.17 Solar Masses. [See Note 1 below]
+* Luminosity = 2.448 Solar Luminosities. [See note 2 below]
+* Habitable Zone Nominal Radius = 1.587 kau.
 * Surface Temperature = 6,400 Kelvins.
 * Star Color = RGB(0.99,0.99,1)
-* Rotation Period = 432,000 seconds. (5.0 days.)
+* Rotation Period = 25,453 seconds. (7 hours, 4 minutes, 13 seconds.)
 * Spectral Type = F7V
 * Age = 2.0 Billion Years.
-* Main Sequence Lifetime = 2.65 Billion Years.
+* Main Sequence Lifetime = 6.75 Billion Years.
 * [Metallicity](https://en.wikipedia.org/wiki/Metallicity#Chemical_abundance_ratios) [Fe/H] = 0.66696 dex. (Approximately 4.6 times as metal rich as the Sun)
+
+Note 1: By default in-game, Kaywell is given the combined mass of the Kaywell/Limnel system: 1.7 Msol = 3.38 x 10^28 kg. There is a patch available in the settings.cfg to put Kaywell and Limnel around a barycenter, in which case Kaywell will have its "true" mass of 1.17 Msol. (It will also have 1.17 Msol if Principia is installed)
+
+Note 2: The combined luminosity of Kaywell and Limnel is 2.52 Lsol, and the latter is what the Habitable Zone Nominal Radius is calculated from.
+
+# Barycentric Orbital Elements
+
+*These elements are used by Kaywell if it orbits the Kaywell/Limnel barycenter*
+
+* Orbital Parent: Kaywell Barycenter
+* Semi Major Axis: 103,949,501 m.
+* Orbital Period: 25,453 seconds. (7 hours, 4 minutes, 13 seconds.)
+* Eccentricity: 0.00001
+* Inclination: 0.01°
+* Argument of Periapsis: 178°
+* Longitude of Ascending Node: 322°
+* Mean Anomaly at Epoch: -107°
 
 # Astrometry  
 (Interstellar Consortium, Kerbin-centric.)
