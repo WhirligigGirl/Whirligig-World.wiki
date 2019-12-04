@@ -22,6 +22,12 @@
 
 [(Pretty space background version here.)](https://i.imgur.com/KEU1NJc.png)
 
+**Kaywell System Delta-V**
+
+*This table displays the ejection and insertion burn delta-v between Kaywell's planets alongside the dwarf planet Wers and the star Gememma, as well as landing and liftoff delta-v where relevant.*
+
+![Delta-V Table](https://cdn.discordapp.com/attachments/609761229535445052/651905992786837524/unknown.png)
+
 **Mesbin-centric Delta-V**
 
 Until I get a finalized Delta-V map, here is an empirical list of the delta-v to various locations in the system, found with Manuever Nodes from a space station in a 1,000,000 meter (from Polar Sea Level) orbit. Interplanetary transfers are found with the Transfer Window Planner mod.
