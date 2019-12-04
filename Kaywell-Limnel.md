@@ -74,6 +74,8 @@ Planets:
 * Egad
 * Reander
 
-# Stellar Companion
+# Stellar Companions
+
+Kaywell C, also known as Limnel, is a red dwarf star of type M1Ve. It orbits very close to Kaywell over the course of about 7 hours.
 
 Kaywell B, also known as Gememma, and erroneously as Rodocer, is a red dwarf star of type M8V. It orbits at an average distance of 33 kau, taking 44 years to do so. It also has several known planets. Gememma seems to be older than Kaywell, and thus is probably captured into orbit, though the exact capture dynamics are fairly poorly understood as Gememma's orbit is far less eccentric than would be expected.
