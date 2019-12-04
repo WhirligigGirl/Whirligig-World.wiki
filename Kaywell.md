@@ -1,6 +1,6 @@
 ![The sun](https://media.discordapp.net/attachments/385997468988342283/650711849393979402/unknown.png)
 
-*See also: Limnel*
+*See also: [Limnel](https://github.com/GregroxMun/Whirligig-World/wiki/Limnel)*
 
 Name: Kaywell, Kaywell's Star.
 
