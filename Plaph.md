@@ -12,7 +12,7 @@ Discovery: Direct Imaging
 * Polar radius = 4,500 m
 * Mass = 1.341 × 10^16 kg
 * Surface Gravity = 0.0045
-* Density = 3.8 g/cm^3
+* Density = 3.8 * 10 g/cm^3
 * Rotation Period = 39817.28 seconds (11 hours 3 minutes 37 seconds)
 
 # Orbital Properties
