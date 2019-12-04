@@ -16,7 +16,7 @@ Discovery: Direct Imaging
 
 # Orbital Properties
 
-* Parent Body = Valyr
+* Parent Body = [Valyr](https://github.com/GregroxMun/Whirligig-World/wiki/Valyr)
 * Semi Major Axis = 10,385,280 meters
 * Period = 39817.28 seconds (11 hours 3 minutes 37 seconds)
 * Eccentricity = 0.03
