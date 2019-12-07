@@ -20,6 +20,8 @@ Rediscovered (Mesbin): ***AAAHHH MY EYES!***
 * Radius = 89,700,000 meters. 1.289 Solar Radii.
 * Mass = 2.33 x 10^28 kg. 1.17 Solar Masses. [See Note 1 below]
 * Luminosity = 2.448 Solar Luminosities. [See note 2 below]
+* Magnitude (from Mesbin/Kerbmun; Kaywell A only) = -26.99
+* Magnitude (from Mesbin/Kerbmun; Kaywell A + Limnel) = -27.02
 * Habitable Zone Nominal Radius = 1.587 kau.
 * Surface Temperature = 6,400 Kelvins.
 * Star Color = RGB(0.99,0.99,1)
@@ -58,7 +60,8 @@ Kaywell's Star is one of the closest systems to the Kerbol system, and one of th
 * Right Ascension = 14 h 3 m 51.3016 s (210.9638°)
 * XYZ Coordinates (from Galactic Core) = 6, -2.4, -3 ki.
 * XYZ Coordinates (from Kerbol System) = -4, -2.4, -3 ki.
-* [Absolute Magnitude](https://en.wikipedia.org/wiki/Absolute_magnitude) (ki = 0.1 ly) = 3.83
+* [Absolute Magnitude (Kaywell A + Limnel)](https://en.wikipedia.org/wiki/Absolute_magnitude) (ki = 0.1 ly) = 3.83
+* Absolute Magnitude (Kaywell A only) = 3.77
 * [Apparent Magnitude](https://en.wikipedia.org/wiki/Apparent_magnitude) (ki = 1e13 m) =  -9.90
 * Apparent Magnitude (ki = 0.1 ly) = -0.02
 
