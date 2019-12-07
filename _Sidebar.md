@@ -38,7 +38,7 @@
     * **[Kerbmun](https://github.com/GregroxMun/Whirligig-World/wiki/Kerbmun)**
     * **[Troymin](https://github.com/GregroxMun/aWhirligigWorld/wiki/Troymin)**
   * **[Derbin](https://github.com/GregroxMun/Whirligig-World/wiki/Derbin)**
-    * **Derminmus**
+    * **[Derminmus](https://github.com/GregroxMun/Whirligig-World/wiki/Derminmus)**
 * **[Valyr](https://github.com/GregroxMun/Whirligig-World/wiki/Valyr)**
   * **[Denna](https://github.com/GregroxMun/aWhirligigWorld/wiki/Denna)**
   * **[Plaph](https://github.com/GregroxMun/aWhirligigWorld/wiki/Plaph)**
