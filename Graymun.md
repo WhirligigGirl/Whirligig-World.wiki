@@ -20,7 +20,7 @@ Discovery (Mesbin): Folklore/General Knowledge and Naked Eye Object.
 # Orbital Properties
 
 * Parent Body = Mesbin
-* Semi Major Axis = 
+* Semi Major Axis = 8,037,094 meters.
 * Orbital Period = 9017.94 seconds (2 hours 30 minutes 18 seconds)
 * Eccentricity = 0.02
 * Inclination = 0.1°
