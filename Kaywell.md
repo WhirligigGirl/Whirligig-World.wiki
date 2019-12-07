@@ -1,6 +1,6 @@
 *This page references unreleased content. Limnel and modifications to Kaywell are coming in 0.11.1*
 
-![The sun](https://media.discordapp.net/attachments/385997468988342283/650711849393979402/unknown.png)
+![The sun](https://i.imgur.com/l3qSoTR.png)
 
 *See also: [Limnel](https://github.com/GregroxMun/Whirligig-World/wiki/Limnel)*
 
