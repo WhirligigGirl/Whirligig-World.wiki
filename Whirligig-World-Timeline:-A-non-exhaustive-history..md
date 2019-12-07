@@ -51,37 +51,37 @@ Year 195: Expedition One is sent out, with ten explorers setting off on foot. No
 
 Year 196: The first railroad is built on Mesbin. A stationary steam engine powered by geothermal energy pulled cars of rock from the tunnel boring operation, where they'd be deposited outside, with a secondary airlock used to avoid the entire town being depressurized.
 
-Year 210: The tunnel to the cave is finished. The second cave, now dubbed Barzor, turned out to be a vast network of caves and lava tubes. The railway is traversed using Equus (horse) and carriage. Solar boilers and generators were built above Barzor and the caves were lit up with electric bulbs. The operation to prepare Barzor for farming and habitation began.
+Year 210: The tunnel to the cave is finished. The second cave, now dubbed Barlor, turned out to be a vast network of caves and lava tubes. The railway is traversed using Equus (horse) and carriage. Solar boilers and generators were built above Barlor and the caves were lit up with electric bulbs. The operation to prepare Barlor for farming and habitation began.
 
-Year 212: The main chamber of Barzor nearest the tunnel had been blocked off from the other caves and tubes, and the surface.
+Year 212: The main chamber of Barlor nearest the tunnel had been blocked off from the other caves and tubes, and the surface.
 
-Year 213: The environmental control facility was built in Barzor to handle air conditioning and recycling. Furnaces broke up aluminium-oxide in the soil into oxygen and aluminium on a vast scale, and the air had to be cooled down before it could be used.
+Year 213: The environmental control facility was built in Barlor to handle air conditioning and recycling. Furnaces broke up aluminium-oxide in the soil into oxygen and aluminium on a vast scale, and the air had to be cooled down before it could be used.
 
-Year 214: Geothermal power plants are built inside Barzor.
+Year 214: Geothermal power plants are built inside Barlor.
 
-Year 218: After several years of work, Barzor's main chamber had been rendered fully habitable to the unprotected Kerbal, and a vast multi-level farm was constructed before anything else, and meat would slowly return to the diet of most of Refuge. The vast amounts of rock that was displaced and refined to tunnel through to Barzor and produce enough atmosphere resulted in a proportionally quite vast amount of vital elements, and the population was able to grow, after the farmers ensured that their crops and animals would have enough to survive.
+Year 218: After several years of work, Barlor's main chamber had been rendered fully habitable to the unprotected Kerbal, and a vast multi-level farm was constructed before anything else, and meat would slowly return to the diet of most of Refuge. The vast amounts of rock that was displaced and refined to tunnel through to Barlor and produce enough atmosphere resulted in a proportionally quite vast amount of vital elements, and the population was able to grow, after the farmers ensured that their crops and animals would have enough to survive.
 
-Year 250: By this point, the population had nearly doubled to 3000. The operations to open up more and more of Barzor continued.
+Year 250: By this point, the population had nearly doubled to 3000. The operations to open up more and more of Barlor continued.
 
-Year 251: The operators of the main utilities--water, air, and vitals, come together to try and cement their power, scheming to convert the direct democracy of Refuge and Barzor into representative democracy, which they would of course run for.
+Year 251: The operators of the main utilities--water, air, and vitals, come together to try and cement their power, scheming to convert the direct democracy of Refuge and Barlor into representative democracy, which they would of course run for.
 
 Year 253: The first council elections are held, with direct democracy deciding the representatives who would decide on issues and laws. The utility operators's plan failed, none of them were elected.
 
-Year 280: Barzor was now more populated than Refuge, and a steam train (a fireless engine heated with geothermal energy) regularly took passengers between Refuge and Barzor's housing district, while freight trains took food and supplies between the towns. The trains were slow, only able to travel at a few miles per hour.
+Year 280: Barlor was now more populated than Refuge, and a steam train (a fireless engine heated with geothermal energy) regularly took passengers between Refuge and Barlor's housing district, while freight trains took food and supplies between the towns. The trains were slow, only able to travel at a few miles per hour.
 
 Year 290: Use of surnames other than "Kerman" are gaining popularity. Mesoman is somewhat popular.
 
-Year 301: The Barzor-Refuge council forms the Exploration Engineering Corps, with the goal of building vehicles which could explore the surface of Mesbin.
+Year 301: The Barlor-Refuge council forms the Exploration Engineering Corps, with the goal of building vehicles which could explore the surface of Mesbin.
 
 Year 302: A Kerbal named Stephorge Kerman invents a steam engine which is heated by aluminium-oxygen combustion. The infrastructure to produce the fuels were already readily in use, and such a vehicle would be able to operate in a vacuum and where there aren't any geothermal power plants to charge the engine. The Exploration Engineering Corps adopt the design for their exploration vehicle.
 
-Year 305: The prototype exploration vehicle is sent on a test run aboveground from Barzor to Refuge, and it carries a trailer of heavy stones back as a proof of concept. However, on the way back, it is mysteriously lost. The cause of the failure was investigated several months later, and it turned out that a micrometeoroid impact had damaged the vehicle's cabin, pressure was lost, and the crew died.
+Year 305: The prototype exploration vehicle is sent on a test run aboveground from Barlor to Refuge, and it carries a trailer of heavy stones back as a proof of concept. However, on the way back, it is mysteriously lost. The cause of the failure was investigated several months later, and it turned out that a micrometeoroid impact had damaged the vehicle's cabin, pressure was lost, and the crew died.
 
 Year 306: The second revision of the prototype exploration vehicle was built. This radically altered design carried a much larger boiler, but also a lot more armor. This time it not only completed its test of carrying rocks, it completed it faster than expected.
 
-Year 307: Photography is invented. The Barzor-Refuge council ordered 10 exploration vehicles to be built.
+Year 307: Photography is invented. The Barlor-Refuge council ordered 10 exploration vehicles to be built.
 
-Over the next few years they would be used to explore the area around Barzor and Refuge, recording the location of several promising caverns. Celestial navigation was redeveloped as a science to accurately locate the new landmarks. People started to wonder about the heavens... which had up until then been considered an unimportant science that was rarely taught to the point that knowledge of astronomy dwindled. 
+Over the next few years they would be used to explore the area around Barlor and Refuge, recording the location of several promising caverns. Celestial navigation was redeveloped as a science to accurately locate the new landmarks. People started to wonder about the heavens... which had up until then been considered an unimportant science that was rarely taught to the point that knowledge of astronomy dwindled. 
 
 Year 360: Gememma Kerman discovers that the star which was thought to be "Rodocer" was in fact a totally different, "local star of planetary nature." The year after, she published her results in the journal "Space and Some Things To Find In It" and was killed by angry astrologers. The star would become known as Gememma's Star to pay tribute to her and to spite the astrologers.
 
@@ -89,7 +89,7 @@ Year 365: Annie Kerman sets up a photometer to measure the light curve of Gememm
 
 Year 370: The telescope is invented, and was merely used as a novelty, an expensive toy. It didn't take long for astronomers to realize that it had potential--but it would be impossible to use on the surface of Mesbin, as the eyepiece couldn't reach the eye of observer through a space suit visor.
 
-Year 410: By this point many of the caves around Barzor-Refuge had been colonized. All of them up until now were connected by tunnels and trains to Barzor-Refuge. The population was nearly 100,000. The civlization has adopted a currency and is becoming increasingly hierarchical and capitalist. Vertical mobility has decreased and there is now a clear upper, middle, and lower class. The Mesbin Worker's Party claim to have figured out how to fix heirarchies, and are trying to change the system.
+Year 410: By this point many of the caves around Barlor-Refuge had been colonized. All of them up until now were connected by tunnels and trains to Barlor-Refuge. The population was nearly 100,000. The civlization has adopted a currency and is becoming increasingly hierarchical and capitalist. Vertical mobility has decreased and there is now a clear upper, middle, and lower class. The Mesbin Worker's Party claim to have figured out how to fix heirarchies, and are trying to change the system.
 
 Year 415: A part of the Mesbin Worker's Party do something quite radical: they decided to start from scratch. They packed up all the equipment they figured they'd need to start an entirely new colony, and left in a convoy of 40 exploration vehicles. Their destination was a modestly large lava tube near the southernmost edge of the known lands. 
 Meanwhile the first astronomical observatory is built, in the form of a glass hemisphere built on the surface of Mesbin with an airlock that would allow an astronomer to use a telescope. Initially the plan was to simply hold the telescope, but the need for an actual mount was quickly discovered--Mesbin rotates too fast. The first astronomer to use the telescope was Jerend Mesoman. She was able to see Graymun in incredible detail and was able to resolve the continents on Kerbmun.
@@ -101,22 +101,22 @@ Year 417: Mescov suffers a catastrophic roof collapse, killing six. A thrilling 
 
 Year 418: A second attempt at an observatory was built by a weak and ill Jerend Mesoman. This time it was a closed off metal dome with only a thin tall slit through which to point the telescope. The mount had a clock drive and so it was able to keep the telescope tracking precisely, although the dome had to be continually rotated for any observation off of the celestial equator.
 
-Year 419: Four of the southern colonies, which had been used almost exclusively as farms and mines with little to no recreational development, and no representation, secede from Barzor-Refuge. They collapse the tunnels leading to Barzor, and stock up on weapons in case they have to defend themselves. This becomes problematic as they begin running low on resources. Imterril, Tannor, and Etrograd were discovered orbiting Tyepolbynar. Oshan and Manonam were discovered around Valyr. Reander's big moons were discovered as well.
+Year 419: Four of the southern colonies, which had been used almost exclusively as farms and mines with little to no recreational development, and no representation, secede from Barlor-Refuge. They collapse the tunnels leading to Barlor, and stock up on weapons in case they have to defend themselves. This becomes problematic as they begin running low on resources. Imterril, Tannor, and Etrograd were discovered orbiting Tyepolbynar. Oshan and Manonam were discovered around Valyr. Reander's big moons were discovered as well.
 
-Year 420: Mescov allies with the southern colonies, forming the Southern States of Mesbin. Mescov, which had been developing its industry, formed the heart of the nation. In response, the Barzor-Refuge colonies give themselves a name to contrast with the Southern States, and now call themselves Mesomesbin, referring to their equatorial distribution.
+Year 420: Mescov allies with the southern colonies, forming the Southern States of Mesbin. Mescov, which had been developing its industry, formed the heart of the nation. In response, the Barlor-Refuge colonies give themselves a name to contrast with the Southern States, and now call themselves Mesomesbin, referring to their equatorial distribution.
 
 Year 421: The SSM begin exploring lands further to the south. Meanwhile, Mesomesbin continues to spread around the equator. Statmun is discovered as the floating mountain "Aetheris Mons" by a Mesomesbin Exploration Vehicle.
 Using an almanac of observations compiled over 70 years, Yattok Kerlingson Jr formulated his four laws of orbital motion.
 
 Year 422: Astronomers and physicists (re)discover that Mesbin's shape and rotation are linked, and that the mysterious Aetheris Mons could be explained if it were in fact a moon orbiting at the same rate as Mesbin. Astronomers give it the name Statmun. Troymin is discovered.
 
-Year 450: Following in the success of Mescov, many groups begin to spread to then-unclaimed lands. The first aboveground Garden is established above Barzor, a huge glass dome covering a park. Frosted bluish glass protects inhabitants against UV radiation and gives the vague appearance of what it would be like on Kerbin. A "natural" environment inside, with grass and trees and flowers, is a welcome sight. Despite the frosted glass, as Graymun and Kerbmun are revealed in blurry form to the public, astronomy begins to be more and more respected by the general public.
+Year 450: Following in the success of Mescov, many groups begin to spread to then-unclaimed lands. The first aboveground Garden is established above Barlor, a huge glass dome covering a park. Frosted bluish glass protects inhabitants against UV radiation and gives the vague appearance of what it would be like on Kerbin. A "natural" environment inside, with grass and trees and flowers, is a welcome sight. Despite the frosted glass, as Graymun and Kerbmun are revealed in blurry form to the public, astronomy begins to be more and more respected by the general public.
 
 Year 452: Photographs of the moons of Mesbin are becoming widely distributed.
 
 Year 453: A 10 meter wide asteroid impacts Mesbin within a few kilometers of a cave-city called Heebelstead. The cave collapses, killing 1,303 Kerbals. The investigation reveals that the origin of the impactor was from a ring of moonlets orbiting Mesbin. Astronomers begin to discover and track these moonlets.
 
-Year 475: Billy-Bobrik Kerman, certified Rich Man and head of the astronomy department at Barzon University, forms a group to start designing a safe public observatory to allow the general public to come and observe the planets, as well as some of the other objects of nebulous nature which are beginning to be discovered. The Southern city of Podbaston is incorporated, at that time the highest gravity environment ever sustained.
+Year 475: Billy-Bobrik Kerman, certified Rich Man and head of the astronomy department at Barlor University, forms a group to start designing a safe public observatory to allow the general public to come and observe the planets, as well as some of the other objects of nebulous nature which are beginning to be discovered. The Southern city of Podbaston is incorporated, at that time the highest gravity environment ever sustained.
 
 Year 476: Two convoys of exploration vehicles from the Southern States and Mesomesbin respectively meet nearby a cave which had significant vital elements resources. When each team realized the value of the discovery, they scrambled back to their exploration vehicles. Except for one of the captains of the Mesomesbin vehicles, who takes a gun out and starts shooting at the enemy vehicles. The first true armed conflict in Mesbin's history begins. One of the Southern vehicles and three of the Mesomesbin vehicles made it back to their respective bases. Each side scrambled to retrofit their exploration vehicles into armed and armored tanks. The Mesomesbin tanks charged in and destroyed the airlocks to two of the Southern outposts that were nearby the contested resources, killing 730 mostly innocent Kerbals. The Southern tanks were already at the cave, and their higher power due to being designed for heavier environments resulted in them destroying all of the Mesomesbin tanks, but their lighter armor meant that they all took catastrophic damage. The First Mesbin War had begun.
 
@@ -124,11 +124,11 @@ Year 481: The First Mesbin War ends, with a Southern States victory. During the 
 
 Year 495: Mesomesbin, after having rebuilt their army, decide to take the cave by force again, igniting the Second Mesbin War. This time the other nations began to fight as well. The city-state of Gravelboro invented gunpowder rockets for the purpose of defending their airlock--the ability to fire munitions from a great distance was invaluable. Military strategists discovered a couple peculiar quirks of Mesbin's physics--the coriolis effect, which caused missiles and guns to fly off the expected course, and an orbital effect where the range of a gunshot was much lower when pointed west than east. Bombshells and cannons would fly off into the distance when launched east and would barely travel at all when launched west.
 
-Year 496: Mesomesbin steals rocket technology from Gravelboro and uses it offensively to demolish the airlock of conflicted cave-city. The Southern States retaliate and launch an all-out invasion of Refuge and Barzor. Mesomesbin narrowly avoids a crippling defeat. Materials science developed during the war improves to the point that electric motors powerful enough to drive vehicles are developed. Mandrake and Rutherford Kerman, the first and only conjoined twins to be born on Mesbin, are born.
+Year 496: Mesomesbin steals rocket technology from Gravelboro and uses it offensively to demolish the airlock of conflicted cave-city. The Southern States retaliate and launch an all-out invasion of Refuge and Barlor. Mesomesbin narrowly avoids a crippling defeat. Materials science developed during the war improves to the point that electric motors powerful enough to drive vehicles are developed. Mandrake and Rutherford Kerman, the first and only conjoined twins to be born on Mesbin, are born.
 
 Year 497: The Second War ends with a treaty drawing up the borders of all known nations. Border monitoring posts are established. The resulting damage from the war resulted in many connected settlements becoming disconnected, and deciding that rather than rejoin the volatile Mesomesbin, they would remain their own powers.
 
-Year 498: Electric-motor powered train runs between Barzor and Refuge for the first time. Engineers and inventors experiment with the new rocket technology for more peaceful means. The moment the technology fell into public hands, Kerbals remembered why they loved them so much in the first place. Many an inventor tried their hand at building flying machines with the solid propelled rockets, and many a test pilot died for the cause. 
+Year 498: Electric-motor powered train runs between Barlor and Refuge for the first time. Engineers and inventors experiment with the new rocket technology for more peaceful means. The moment the technology fell into public hands, Kerbals remembered why they loved them so much in the first place. Many an inventor tried their hand at building flying machines with the solid propelled rockets, and many a test pilot died for the cause. 
 
 Year 499: Hubert Alfonso Kermanov II claimed to have hit Statmun with a rocket.
 
