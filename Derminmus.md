@@ -4,7 +4,7 @@
 
 Name: Derminmus
 
-Designation: 
+Designation: Kaywell Ad I 1
 
 Discovery (Mesbin): Naked Eye Object.
 
