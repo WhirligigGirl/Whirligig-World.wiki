@@ -65,3 +65,7 @@ Stern Kerman was an astronomer at the Donklan Equatorial Observatory, who made m
 Gabbal Fredrodi Mesbalite was a landlord for the Izreek Appartment Complex and owned many hundreds of cubic kilometers of land, including the land directly underneath Statmun. According to the land ownership laws of the region, land ownership is defined by surface area, not volumes. Since Statmun is ~~geo~~mesbographically considered a mountain (Aetheris Mons), he therefore claims ownership of Statmun.
 
 When he heard of the first spacecrafts to visit Statmun, he attempted to shoot them out of the sky with his shotgun. The subsequent bullet rain killed him.
+
+# Irgaster von Kerman
+
+Irgaster von Kerman was an early solar astronomer who first turned a telescope to Kaywell using the second Jerend Mesoman observatory, and though he went partially blind from his first observation, he was able to discover that Kaywell was actually two stars--with a companion that would be named Limnel. He later experimented with more safe telescopic image projection, and was able to observe and chart the orbit of the new star. His solar astronomy methods would be used for a long time until safe solar filters were developed to allow direct telescopic imaging to be done.
