@@ -1,6 +1,6 @@
 ![](https://camo.githubusercontent.com/90414f4fbda719cf2d18e00d8172f200678f578e/68747470733a2f2f692e696d6775722e636f6d2f364c65653366422e706e67)
 
-*Derminmus (small, top), moon of Derbin (large, bottom)*.
+*Derminmus (small, top), moon of Derbin (large, bottom)*. Seen from an observatory on Mesbin.
 
 Name: Derminmus
 
