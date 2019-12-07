@@ -42,7 +42,7 @@
 * **[Valyr](https://github.com/GregroxMun/Whirligig-World/wiki/Valyr)**
   * **[Denna](https://github.com/GregroxMun/aWhirligigWorld/wiki/Denna)**
   * **[Plaph](https://github.com/GregroxMun/aWhirligigWorld/wiki/Plaph)**
-  * **Oshan**
+  * **[Oshan](https://github.com/GregroxMun/Whirligig-World/wiki/Oshan)**
   * **Manonam**
     * **Didd**
 * **Egad**
