@@ -25,7 +25,7 @@
 * **2 Wolda**
 * **[Tyepolbynar](https://github.com/GregroxMun/Whirligig-World/wiki/Tyepolbynar)**
   * **Jifgif**
-  * **Imterril**
+  * **[Imterril](https://github.com/GregroxMun/Whirligig-World/wiki/Imterril)**
   * **Tannor**
   * **Etrograd**
   * **Aerious**
