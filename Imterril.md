@@ -29,3 +29,17 @@ Discovery (Mesbin): Naked eye object.
 * Argument of Periapsis = 252°
 * Longitude of Ascending Node = 249°
 * Mean Anomaly At Epoch = 24.8°
+
+# Atmospheric Properties
+
+Composition:
+* Steam 95%
+* Nitrogen 2%
+* Carbon Dioxide 1.5%
+* Methane 1%
+* Ammonia 0.5%
+
+Other:
+* Altitude: 182,000 meters
+* Temperature (Sea Level): 249.85° C
+* Pressure: 15 atm.
