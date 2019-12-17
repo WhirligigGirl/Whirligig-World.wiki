@@ -12,7 +12,7 @@ Lito has a density of 3.5 g/cm^3, and is composed almost entirely out of H2O Wat
 
 * Radius = 741,000 meters. 0.1163 Earth Radii. 1.235 Kerbin Radii.
 * Mass = 5.962 x 10^22 kg. 0.009983 Earth Masses. 1.1267 Kerbin Masses.
-* Surface Gravity = Gravity in Gee.
+* Surface Gravity = 0.739 Gee
 * Albedo = 0.43
 * Density = 3.5 * 10 g/cm^3
 * Rotation Period = 15,207.65201 seconds. (4 hours, 13 minutes, 27.7 seconds)
