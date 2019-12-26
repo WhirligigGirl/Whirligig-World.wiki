@@ -14,7 +14,7 @@ Discovery (Mesbin): Naked eye observations (thought to be a floating mountain)
 
 * Dimensions = 12 km x 6 km x 6 km
 * Polar Radius = 3,000 meters
-* Mass = 4.777 x 10^21 kg
+* Mass = 1.059 x 10^16 kg
 * Density = 9.36 x 10 g/cm^3
 * Apparent Equatorial Surface Gravity = Negative
 * Polar Gravity = 0.008 Gee
