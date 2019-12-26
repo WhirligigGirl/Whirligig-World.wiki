@@ -15,7 +15,7 @@ Discovery: Telescopic observations (though it is visible to the naked eye)
 * Dimensions = 13.2 km x 14.0 km x 14.0 km
 * Polar Radius = 6,551 meters
 * Mass = 8.84 x 10^16 kg
-* Density = 7.5 g/cm^3
+* Density = 7.5 * 10 g/cm^3
 * Polar Surface Gravity = 0.014 Gee
 * Rotation Period = 108887.2 seconds (1 day 16 hours 14 minutes 47 seconds)
 
