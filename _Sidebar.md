@@ -20,6 +20,7 @@
 # Celestial Bodies:
 
 ***[Kaywell](https://github.com/GregroxMun/Whirligig-World/wiki/Kaywell)***
+* ***[Limnel](https://github.com/GregroxMun/Whirligig-World/wiki/Limnel)***
 * **1P/Fophie**
 * **[Shol](https://github.com/GregroxMun/Whirligig-World/wiki/Shol)**
 * **2 Wolda**
