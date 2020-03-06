@@ -49,6 +49,14 @@ Once all of this is completed, you can go into the settings.cfg file and move th
 	//Once you've completed the "First Spaceflight" contract, you can set this to False before your next restart, or at any other time.
 	//Just be sure to turn it back on when you start your next career mode!
 
+# Kaywell Barycenter
+
+        //Pick either True or False.
+	//default is False.
+	//When set to False, Kaywell will have 1.7 Solar Masses and will be the center of the system.
+	//When set to True, Kaywell will have the realistic 1.17 Solar Masses and will be in a binary orbit with Limnel.
+	//Note that when Principia is installed, Kaywell will have the realistic 1.17 Solar Masses and will be at the center of the system.
+	//YOU MUST SET THIS TO FALSE TO PLAY WITH PRINCIPIA.
 
 # Realistic Asteroids
 
