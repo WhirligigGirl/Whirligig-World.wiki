@@ -1,5 +1,3 @@
-*This page references unreleased content. Limnel and modifications to Kaywell are coming in 0.11.1*
-
 ![the suns](https://i.imgur.com/l3qSoTR.png)
 
 *See also: [Kaywell](https://github.com/GregroxMun/Whirligig-World/wiki/Kaywell)*
