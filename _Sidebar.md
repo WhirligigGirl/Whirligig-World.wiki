@@ -51,7 +51,7 @@
 * **3 Rik**
 * **[Reander](https://github.com/GregroxMun/aWhirligigWorld/wiki/Reander)**
   * **[Lito](https://github.com/GregroxMun/aWhirligigWorld/wiki/Lito)**
-  * **Yalthe**
+  * **[Yalthe](https://github.com/GregroxMun/Whirligig-World/wiki/Yalthe)**
   * **[Yokane](https://github.com/GregroxMun/Whirligig-World/wiki/Yokane)**
   * **Dakkon**
   * **Totooa**
