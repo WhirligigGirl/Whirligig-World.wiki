@@ -15,9 +15,10 @@
 * Kaywell: (89700000*2)/2.17597444e10 = 0.4724° = 28'21"
 * Limnel: (40400000*2)/2.17597444e10 = 0.2128° = 12'46"
 * Kaywell/Limnel max separation: 0.8779° = 52'41"
-* Shol: 
-* Tyepolbynar (max):
-* Tyepolbynar (min): 
+* Shol: (13702800*2)/(2.17597444e10) = 0.072162° = 4'19.78"
+* Shol/Kaywell-Barycenter max separation: 3.2980° = 3°17'52.9"
+* Tyepolbynar (max): ((7500000*2)/(2.17597444e10-12566221139)) = 0.09348° = 5'36.54"
+* Tyepolbynar (min): ((7500000*2)/(2.17597444e10+12566221139)) = 0.025037° = 1'30.135"
 * Wers: 
 * Vizea: 
 * Wers/Vizea max separation: 
