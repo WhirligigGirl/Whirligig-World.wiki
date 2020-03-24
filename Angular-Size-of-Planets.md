@@ -1,7 +1,7 @@
 # Mesbin's Moons:
 
-* Statmun (from KSC):
-* Statmun (directly below): 
+* Statmun (from KSC): 3,000/1.17594×10^6 = 0.14617° x 0.29234°
+* Statmun (directly below): 3,000/275,968 = 0.623° x 1.246°
 * Thresomin: 
 * Graymun:
 * Troymin: 
