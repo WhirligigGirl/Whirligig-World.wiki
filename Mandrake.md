@@ -22,9 +22,9 @@ Rediscovery (Mesbin): Naked Eye Astronomy
 
 # Orbital Properties
 
-* Reference Body = Kaywell
+* Reference Body = Gememma
 * Semi Major Axis = 13,919,597,600 meters = (0.93 KAU)
-* Orbital Period = 6869677 Seconds = 79 days, 12 hours, 14 minutes, 37 seconds.
+* Orbital Period = 23,130,918 Seconds = 267 days, 17 hours, 15 minutes, 18 seconds.
 * Eccentricity = 0.162
 * Inclination = 1.2°
 * Argument of Periapsis = 67°
