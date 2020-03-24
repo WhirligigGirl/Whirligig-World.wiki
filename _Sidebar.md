@@ -64,7 +64,7 @@
   * **[Ollym](https://github.com/GregroxMun/Whirligig-World/wiki/Ollym)**
 * **Gannovar**
 * **G1 Gallant**
-* **Mandrake**
+* **[Mandrake](https://github.com/GregroxMun/Whirligig-World/wiki/Mandrake)**
   * **Rutherford**
   * **Lozon**
   * **Beagrid**
