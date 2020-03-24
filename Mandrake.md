@@ -50,3 +50,21 @@ Other:
 * Pressure: 15 atm
 * Atmosphere Limit: 258,000 meters
 * Temperature (Lowest): 97 K
+
+# Moons
+
+![https://i.imgur.com/uTEfgAf.jpg](https://i.imgur.com/uTEfgAf.jpg)
+
+Mandrake has a large binary companion and four small icy satellites.
+
+* Rutherford
+* Lozon
+* Beagrid
+* Jancy
+* Tatian
+
+Mandrake's tightly packed little satellites orbit just outside the region of instability caused by massive Rutherford. The orbits are very nearly circular and coplanar. Lozon, Beagrid, and Tatian are in an 11:9:6 orbital resonance. Beagrid and Tatian are in a simple 3:2 resonance. The circumbinary satellites are also near a 1:3:4:5:6 resonance with Rutherford. Jancy is left out of the resonance.
+
+As a result of the circumbinary orbit of these satellites, none of the worlds are tidally locked to Mandrake, instead making several rotations per orbit. It is suspected that the rotation periods are chaotic and unpredictable on longer timescales.
+
+*If any of these properties sound familiar, it's because they're the same properties found in the Pluto/Charon system. Mandrake is like a Saturn-mass Pluto, Rutherford:Mandrake is the same mass ratio and diameter ratio as is Charon:Pluto, about 12.2%. All of the circumbinary moons have mass ratios, orbital periods, orbital distances, and radii which represent Styx, Nix, Kerberos, and Hydra compared to Pluto.*
