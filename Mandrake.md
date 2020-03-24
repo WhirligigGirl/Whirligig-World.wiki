@@ -1,6 +1,6 @@
 ![https://i.imgur.com/FhYP10D.png](https://i.imgur.com/FhYP10D.png)
 
-*Mandrake & Rutherford with its four little moons, as seen from an observatory on Mesbin*
+*Mandrake & Rutherford with its four little moons, as seen from an observatory on Mesbin. Mandrake is the larger, leftwards blue object.*
 
 Name: Mandrake
 
