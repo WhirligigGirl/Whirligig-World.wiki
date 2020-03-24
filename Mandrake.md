@@ -10,7 +10,7 @@ Discovery (Kerbin): Radial Velocity
 
 Rediscovery (Mesbin): Naked Eye Astronomy
 
-* Mandrake and Rutherford are visible in the sky as a single dim blue star hanging around near Gememma. For a long time they were simply known as The Rodocer Planet, until they were finally observed extensively by conjoined-twin astronomers Mandrake and Rutherford at the Jonklin Equatorial Binocular Observatory--the only location where the two astronomers could work together practically. They observed that the planet was in fact two giant planets. Mandrake, the larger of the two, is a similar mass to Reander, but is smaller, implying it has a higher concentration of heavier elements within.*
+*Mandrake and Rutherford are visible in the sky as a single dim blue star hanging around near Gememma. For a long time they were simply known as The Rodocer Planet, until they were finally observed extensively by conjoined-twin astronomers Mandrake and Rutherford at the Jonklin Equatorial Binocular Observatory--the only location where the two astronomers could work together practically. They observed that the planet was in fact two giant planets. Mandrake, the larger of the two, is a similar mass to Reander, but is smaller, implying it has a higher concentration of heavier elements within.*
 
 # Physical Properties
 
