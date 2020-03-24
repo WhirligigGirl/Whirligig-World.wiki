@@ -12,9 +12,9 @@
 
 # Kaywell and Planets:
 
-* Kaywell:
-* Limnel:
-* Kaywell/Limnel max separation:
+* Kaywell: (89700000*2)/2.17597444e10 = 0.4724° = 28'21"
+* Limnel: (40400000*2)/2.17597444e10 = 0.2128° = 12'46"
+* Kaywell/Limnel max separation: 0.8779° = 52'41"
 * Shol: 
 * Tyepolbynar (max):
 * Tyepolbynar (min): 
