@@ -65,7 +65,7 @@
 * **Gannovar**
 * **G1 Gallant**
 * **[Mandrake](https://github.com/GregroxMun/Whirligig-World/wiki/Mandrake)**
-  * **Rutherford**
+  * **[Rutherford](https://github.com/GregroxMun/Whirligig-World/wiki/Rutherford)**
   * **Lozon**
   * **Beagrid**
   * **Jancy**
