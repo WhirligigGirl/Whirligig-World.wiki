@@ -4,11 +4,11 @@
 * Statmun (directly below): (3,000*2)/275,968 = 1.246° = 1°14'45"
 * Thresomin: (2,310*2)/3,131,067 = 0.08454° = 5'4"
 * Graymun: (180,000*2)/5,669,658 = 3.638° = 3°38'17"
-* Troymin: 
-* Kerbmun: 
-* Derbin:
-* Derminmus:
-* Derbin/Derminmus max separation:
+* Troymin: (6551*2)/42300481 = 0.01775° = 1'3.888"
+* Kerbmun: (582100*2)/42300481 = 1.577° = 1°34'36.85"
+* Derbin: (1267600*2)/259000000 = 0.5608° = 33'39"
+* Derminmus: (57000*2)/259000000 = 0.02522° = 1'30.79"
+* Derbin/Derminmus max separation: 2.479° = 2°28'43"
 
 # Kaywell and Planets:
 
