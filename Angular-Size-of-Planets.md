@@ -19,21 +19,21 @@
 * Shol/Kaywell-Barycenter max separation: 3.2980° = 3°17'52.9"
 * Tyepolbynar (max): ((7500000*2)/(2.17597444e10-12566221139)) = 0.09348° = 5'36.54"
 * Tyepolbynar (min): ((7500000*2)/(2.17597444e10+12566221139)) = 0.025037° = 1'30.135"
-* Wers: 
-* Vizea: 
-* Wers/Vizea max separation: 
-* Valyr (max):
-* Valyr (min): 
-* Egad (max):
-* Egad (min):
-* Reander: 
+* Wers: (50000*2)/(2.17597444e10) = 2.633e-4° = 0.9479"
+* Vizea: (33000*2)/(2.17597444e10) = 1.738e-4° = 0.6256"
+* Wers/Vizea max separation: 0.0048° = 17.2758"
+* Valyr (max): (1143300*2)/(35318231900-2.17597444e10) = 0.009663° = 34.786"
+* Valyr (min): (1143300*2)/(35318231900+2.17597444e10) = 0.002295° = 8.2632"
+* Egad (max): (450301*2)/(4.62799761e10-2.17597444e10) = 0.002104° = 7.5759"
+* Egad (min): (450301*2)/(4.62799761e10+2.17597444e10) = 7.583e-4° = 2.7302"
+* Reander: (6837800*2)/(1.59327161e11) = 0.00492° = 17.70442"
 
 # Gememma and Planets:
 
-* Gememma: 
-* Ammenon: 
-* Lowel: 
-* Ollym: 
+* Gememma: (13800000*2)/(4.92E+11) = 0.003214° = 11.57"
+* Ammenon: (95000*2)/(4.92E+11) = 2.213e-5° = 79.66 mas (milliarcseconds)
+* Lowel: (505635*2)/(4.92E+11) = 1.178e-4° = 424 mas
+* Ollym: (278000*2)/(4.92E+11) = 6.475e-5° = 233.1 mas
 * Lowel/Ollym Max Separation:
 * Lowel/Gememma Max Separation:
 * Gannovar
