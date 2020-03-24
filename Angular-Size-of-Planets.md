@@ -34,10 +34,10 @@
 * Ammenon: (95000*2)/(4.92E+11) = 2.213e-5° = 79.66 mas (milliarcseconds)
 * Lowel: (505635*2)/(4.92E+11) = 1.178e-4° = 424 mas
 * Ollym: (278000*2)/(4.92E+11) = 6.475e-5° = 233.1 mas
-* Lowel/Ollym Max Separation:
-* Lowel/Gememma Max Separation:
-* Gannovar
-* Gannovar/Gememma Max Separation:
-* Mandrake: 
-* Rutherford: 
-* Mandrake/Rutherford Max Separation:
+* Lowel/Ollym Max Separation: (2637703.6224)/(4.92E+11) = 3.072e-4° = 1.106"
+* Lowel/Gememma Max Separation: (598391483)/(4.92E+11) = 0.06969° (nice) = 4'10.88"
+* Gannovar: (497000*2)/(4.92E+11) = 1.158e-4° = 417 mas
+* Mandrake: (3536300*2)/(4.92E+11) = 8.236e-4° = 2.965"
+* Rutherford: (2197500*2)/(4.92E+11) = 5.118e-4° = 1.843"
+* Mandrake/Rutherford Max Separation: 0.006789° = 24.44"
+* Mandrake/Gememma Max Separation: 1.621° = 1°37'17"
