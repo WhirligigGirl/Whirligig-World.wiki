@@ -2975,3 +2975,341 @@ but I think its a much smaller effect
 Gregrox: yeah but they don't have enough detail to be useful, and when I exported Mesbin I didn't have the nice bathymetric heightmaps yet
 
 16807: Yeah.
+
+-----------------------
+
+# Discord Stuff: Volume 4
+
+*A collection of stuff from the Gregrox Mods discord*
+
+----------------------
+
+08/17/2019
+
+https://pastebin.com/BADWmimW Look at what I found from October 14th, 2017. That's before I even released WW on the forums!
+
+Kaywell's Star (SLIPPIST-60, CSO-6.32/568321) was recorded in a catalog several centuries ago by an astronomer named Kaywell Kerman. He noted that during an observation of the planet, its brightness decreased very slightly compared to a nearby star of similar magnitude. Kaywell's inclusion of this fact in his notes was considered frivolous, as he was not able to identify a definite decrease in star brightness later--not one that he could be sure of. Eventually writing it off as an illusion, it was another century until the SLIPPIST telescope detected a transit signal from the star. Running the records back it turns out Kaywell's first observation of the star was a double-transit of the two gas giants in the system. Prior to the Roadseeker Probe's mission in Y98 to Kaywell's Star, it was known to have three planets:
+ 
+Kaywell b
+* Detection: Transit, Y40
+* Radius: ~1.5 Rjool
+* Mass: ~2 Mjool (Radial Velocity)
+ 
+Kaywell d
+* Detection: Radial Velocity, Y112
+* Mass: ~70 Mkerbin (Radial Velocity)
+ 
+Kaywell c
+* Detection: Transit, Y120
+* Radius: ~1 Rjool
+* Mass: ~1 Rjool
+
+The Roadseeker Probe, during its flyby of the Kaywell system, noted first that Kaywell d was a binary planet, and that one of the worlds had an oxygen atmosphere (spectrum observed during a transit of the sun.) 
+
+Gregrox: omg it is called SLIPPIST-60 that's amazing.    
+This isn't canon, but I might take bits and pieces and canonize them.
+
+sdschildberg: is Kaywell D meserbin?
+
+Gregrox: yes
+
+SkyPhoenix999: I assume they saw the oxygen from Kerbmun and mistook it for Mesbin
+
+Gregrox: At that point that was the assumption. Though now I figure they did know of Mesbin, Derbin, and Kerbmun all by transit.
+-------------------
+
+08/22/2019
+
+Shamash_D: Had a bit of an idea for dealing with communications on future Gememma missions. I'm not sure its a plan I like, its expensive, its complex, and it cudgels the problem into submission rather than finessing around it, but the more I think about it, the more excuses I keep finding to justify it. Effectively, build a colossal, modular "deep space radio telescope" in high Mesbin orbit. Hexagonal modules supporting up to seven of the largest relay dish that can be honeycombed together as additional sensitivity is required, probably looking something like the Argus array from that one episode of TNG. With six of those modules, a receiving station around Gememma with a primary communications array of four RA-100s could receive reliable signal and distribute commands to other relays throughout the system. I assume in the crash, the crew of the Manifest Destiny probably lost the data on where the Kerbin system actually is in the sky (since apparently most everything else pertinent to space travel was also lost), so building a massive radio array that could search for that and also happens to be able to talk to the most distant of in-system missions as a secondary objective makes sense, doesn't it?
+
+Gregrox: That's a great idea, actually. That's consistent with WW lore and a good gameplay idea.
+
+-------------------
+
+08/25/2019
+
+Zaffre: So what's the story behind Reander and Tyepolbynar's development?
+
+Gregrox:     
+
+Reander was in the first version of the mod, and was named after the old development name for Jool, Meander. Egad (called Adgar at the time)  orbited it, like Egar around Meander. The other three moons were Yalthe and Lito, both variants on Laythe and Tylo. Yalthe was like an earth-mass Io and Lito had an absurdly low density. Then there was Yawer, which at the time was just a reshaped Eeloo.    
+Shol, a dark green hot jupiter, was also there in the first version, along with Yeerbor (no relation to the current Yeerbor) which was a tiny ball of salt and sand going between Shol's atmo edge and SOI edge    
+Yeerbor was removed for unrealism (but the name lives on as the moon of Egad)    
+Tyepolbynar and Valyr came in the same update, having been prototyped in Space Engine along with changes to the rest of the system, after i felt that the then existing planets weren't enough.    
+Tyepolybar was designed from the get-go as an example of how icy moons might fare with much higher temperature    
+Etrograd was added later, when i replaced Gramun (the basis for Etrograd) with Graymun (which had been named Dermun and had orbited Derbin)    
+
+Zaffre: Neato!  I thought I heard something about Meander some time ago and was curious about that.  So...  What's the story behind Tyepolbynar's name?
+
+Gregrox: t sounds cool    
+The story of its name comes in front, not behind, its name;  when some miserable fellow on reddit complained about my planet names, Tyepolbynar in particular, and others made fun of it for its difficulty in spelling and pronouncing it.    
+So i wrote up a long anecdote in its description about the guy who named the planet in- universe being mad at people who didn't like the name    
+
+Zaffre: I can't blame them.  I sometimes call it gesundheit.
+
+Gregrox: Typoball is the acceptable nickname   
+I like Snails' joke names for the planet too though    
+Can't think of anything in particular but something like typo ball yarn    
+Speaking of names, momma came up with "Kaywell" while we were on vacation the week before i made WW, for an unrelated worldbuilding project that got scrapped    
+
+-------------------
+
+08/27/2019
+
+SnailsAttack: ![Martian canals as depicted by Lowel](https://media.discordapp.net/attachments/609761229535445052/615846271042715668/image0.png?width=480&height=564)
+
+SnailsAttack: Source material identified 👀    
+Props to Lowell for conceiving a dope ass planet idea that he literally just made the fuck up from some red blur in the sky.
+
+Gregrox: It was the blood vessels in his retina that he mapped.
+
+SnailsAttack: Oh lol. Then props to his juice tubes as well.
+
+------------------
+
+09/20/2019
+
+http://www.projectrho.com/public_html/rocket/worldbuilding.php#mesbin
+
+!!!!!!!!!
+
+-----------------
+
+09/22/2019
+
+Gregrox: HEY BY THE WAY
+
+I miss doing lore dumps, so if anyone has any lore questions LET ME KNOW.
+
+TheAveragePxtseryu (TAP): I remember seeing something about the core of Mesbin being degenerate - is there possibly something exotic inside mesbin? A cold pulsar perhaps?
+
+Gregrox: nah, nothing like that. At worst it's similar to what's inside Jupiter and Saturn--ice held up by electron degeneracy in their case    
+in Mesbin's case, iron-nickel
+
+TAP: How did it get spinning so fast? Impact?
+
+Gregrox: That's already been recorded in the lore dumps.    
+It was hit by a giant impactor, similar to that which formed the Earth/Moon system, except both bodies are much larger    
+it was turned into a Synestia, and it formed some moons.    
+
+TAP: Ah. How did Kerbmun gain it's atmosphere? Did it form with Mesbin? This would mean the collision happened during the formation of Kaywell. If it didn't, then it's likely and probably true because I can't remember lore that it sucked up the atmosphere of Mesbin.
+
+Gregrox: Its atmosphere formed after Mesbin. It had a primordial hydrogen-rich atmosphere similar to what Earth had in the early days, except fed from the leak of gasses from the Mesbin atmosphere-disk instead of the solar nebula. Its initial atmosphere was lost to space (too lightweight) and, just as on Earth, volcanic gasses produced the second atmosphere which is currently undergoing a Great Oxygenation Event.
+
+TAP: Derbin always confused me. How did it gain the hellmosphere? From Mesbin flinging most of its atmosphere off? Was it forming into a gas giant?
+
+Gregrox: Derbin was formed before the other moons, while the solar nebula was still quite thick    
+Its atmosphere isn't actually that bad, there's habitable regions of the surface.    
+
+Gregrox: Some time after it [Mesbin] and Derbin's formation it was hit by a massive impactor that turned it into a synestia. Probably there had been two synestias though. Derbin may have been formed by the collision of something like two 35 Kerbin-mass objects that formed Mesbin and Derbin at the same time very early on.
+
+TAP: there were a lot of super kerbins weren't there lol
+
+Gregrox: Yeah the disk in the inner Kaywell system was PACKED.
+
+TAP: How'd the Hot Jupiter [Shol] get to its current position? Did it have any moons?
+
+Snails: I also want hot jupiter lore
+
+Gregrox: Shol formed above where it currently orbits but below where Tyepolbynar currently orbits. Gas giant core comparable to the mass of Mesbin formed out of rock and ice, and it accreted a huge volume of hydrogen/helium and just kept growing, and migrating inwards.    
+Meanwhile Tyepolbynar formed in the outer system and migrated inwards. As it did so it would have heavily disrupted the inner system's disk, implying that without Tyepolbynar ploughing through there would have been even more rocky planet mass.    
+
+TAP: Were there any intelligent civilizations in the Kaywell system before the kerbals?
+
+Gregrox: Not in the *Kaywell* system, no. 😉 
+
+-------------
+
+09/23/2019
+
+![Manifest Destiny, launch configuration. (And a kerb-Daedalus and kerb-Saturn-V for scale)](https://images-ext-2.discordapp.net/external/eSmZKrlV978iJELVUmoztv-c1oik0V3fihZEBIEZZAQ/%3Fwidth%3D619%26height%3D563/https/media.discordapp.net/attachments/619367576027267092/625583124847525888/20190923_024304.jpg)
+
+![Manifest Destiny final stage, as it was before it crashed into Mesbin.](https://images-ext-2.discordapp.net/external/mcY0ehE8Xwi9UliYNtui7v4UnWfiXp7T1sj3YrwwgfA/%3Fwidth%3D616%26height%3D563/https/media.discordapp.net/attachments/619367576027267092/625583125904359424/20190923_024338.jpg)
+
+Top picture: Manifest Destiny, launch configuration. (And a kerb-Daedalus and kerb-Saturn-V for scale)    
+Bottom picture: Manifest Destiny final stage, as it was before it crashed into Mesbin.
+
+U.S.C. Manifest Destiny was built in orbit around Dres, the main shipyards of the Kerbol system. Other interstellar ships had been built there and more would be built there since, including Daedalus-type ships. After Manifest Destiny's construction was completed, just enough Deuterium and Helium 3 was shipped down from Jool to get the MD up to Jool orbit, where it was parked and fully fueled.
+
+WarriorSabe: It was built around... Dres? Surely there's better places to build it? Like high Jool orbit? Maybe around Pol or Bop?
+
+Gregrox: Dres was turned into a quarry planet.
+
+WarriorSabe: Ah. Since no one cares about it?
+
+Gregrox: Yep. It became one of the most important planets in the Kerbol system! but at first it was considered "just a big asteroid"    
+Bop was left the fuck alone    
+Pol was too scientifically interesting
+
+WarriorSabe: Yeah, I can see why you'd leave Bop alone.
+
+Gregrox: Gilly was already developed as a spaceport and was poor in metales. Nowhere else makes as much sense, then, as a mining world, as Dres.
+
+WarriorSabe: What about Eeloo? It might have useful minerals under the ice.
+
+Gregrox: Too hard to access and too scientifically interesting    
+Mun is too culturally important for a massive, planet-scarring operation.    
+Moho's too close to the Sun (which does help for solar power, but fusion power made that not so important)
+
+WarriorSabe: Yeah, I wasn't thinking you'd make it lower    
+My thought was that higher would be better    
+That's why I mentioned Jool and Eeloo    
+
+Gregrox: The Outer Planets (OPM or whatever other mods), if they exist, simply weren't developed yet.
+
+WarriorSabe: What about Tylo with an orbital cannon?
+
+Gregrox: The gravity isn't worth it. Gravity doesn't just make launching harder, it also makes quarrying and mining harder. And there's basically no reason not to use Dres.when you're talking about interstellar delta-v, where you start doesn't matter that much. And Dres is pretty close to Jool already.
+
+GrandProtectorDark: Using ceres as spacecraft construction yard isn't uncommon in fiction. Technically speaking(although it's not like that ingame), dres should be within the asteroid belt. So that should be even more practically free resources?
+
+Gregrox: If there is an asteroid belt between Duna and Jool (and despite the game having the technology to add that, it isn't there) then it may also contain manufacturing sites, but Dres happens to be the one where USC Manifest Destiny was built.
+
+GPD: I meant it more like,    
+the asteroid belt could also pose as easy target to gather resources and get them to dres / bring the whole asteroid to dres to process them there.
+
+Snails: No point in dumping the asteroid into a gravity well.
+
+GPD: As in, you'd nudge them so they'll eventually intercept dres to capture them there, instead of dragging all the isru stuff and tankage with you (but only the smaller rocks)
+
+Gregrox: Well if you really want small stuff, there is the canonical dresteroid belt / diffuse ring
+If you want to imagine that the MD was built in a different way to what I proposed, that's fine. WW lore focusing on Kerbin is more malleable
+
+TAP: any other named destinations to which the ships were sent? Slippist, perhaps?
+
+Gregrox: there were laser sail probes and eventually daedalus-type probes sent out to the stars. SLIPPIST-1 will have been one of the destinations, though whether or not a colony ship (and there were several colony ships)  was launched there in particular i do not know.
+
+KAL_9000: Whirligig World has great lore.
+
+Gregrox: Thanks. I never really intended to write so much lore for it but it just kinda happened and it was a lot of fun.
+
+-----------------
+
+09/23/2019
+
+**WORLDBUILDING PROMPT FROM REDDIT: Pretty much everything in your world is flipped to its opposite. What is your world like now?**
+
+Mesbin is 65 times more massive than Earth, has no atmosphere except around North Pole, and rotates every 1.5 hours. It's a highly oblate shape as a result of its rotation.
+
+Antimesbin, rather than being oblate (think hamburger bun), is a prolate spheroid (think egg), deformed heavily due to tides from its parent body, a supermassive black hole about which it orbits and rotates every 16 days. It masses only slightly more than the Earth's Moon, with its gravity going between 0.26 gee at the rotational poles (which are points on the geographical equator of this world) and near zero gee at the geographical poles (the points furthest from the center). It has an atmosphere comparable in pressure to that of the Earth, made of dense gases like Sulfur Hexaflouride, which leech off into space near the poles resulting in regions of near vacuum. Gas enters orbit around the black hole and is unable to escape, so the atmosphere ends up falling back down to Antimesbin and is never lost entirely.
+
+Mesbin was settled by a starship, the U.S.C. Manifest Destiny, which was intending to settle Mesbin's Earth-like moon. The Manifest Destiny crashed into Mesbin instead, and its crew had to make do.
+
+Antimesbin was settled by the starship T.S.C. Indigenous Rights, which upon discovering that their intended target planet (which also orbited the black hole) was inhabited by native life forms, decided to honor their ship's title and settle the next best thing: Antimesbin itself.
+
+Mesbin is difficult to escape from but the Kaywell system is easy to fly around in
+
+Antimesbin is easy to escape from but the Black Hole system is ridiculously difficult to fly around in
+
+-------------------
+
+03/17/2020
+
+WarriorSabe: Hey, @Gregrox, I'm curious, from where does Tannor get its 99% albedo? Normal snow and ice doesn't quite cut it there.
+
+Gregrox: It shouldn't be 99%    
+I don't remember what i said it was but i could have sworn it wasn't so absurd    
+Enceladus, a moon of Saturn, has one of the highest known albedos of any body in the Solar System, with an albedo of 0.99. Another notable high-albedo body is Eris, with an albedo of 0.96.    
+Speaking of absurd...    
+
+WarriorSabe: I calculated that it would need a 99% albedo to stay frozen (keep in mind that the temperature to stay under in vacuum is not 273K but 175K, and you have to keep the maximum under that, not just the average). Enceladus has a bond albedo of 0.81
+
+Gregrox: wait are you telling me the freezing point of water in a vacuum is well below freezing in air?
+
+WarriorSabe: Yes    
+It stays pretty much constant u til the triple point    
+At which point the boilimg point line cuts into it    
+Going through it the exact same way it did through the liquid phase    
+
+Gregrox: Well fuck, Tannor is fake then.
+
+WarriorSabe: You could give it a thin atmosphere right at the triple point; that lowers the needed albedo a lot    
+Not even necessarily that much    
+
+Gregrox: hmm... could the atmosphere be water vapor?    
+since it'd be at the triple point?    
+
+WarriorSabe: It could be anything.
+
+Gregrox: I want it to be water vapor if it is there at all.
+
+WarriorSabe: Yeah, that would make sense. It boiled until the pressure was high enough
+
+Gregrox: I imagine that the atmosphere is constantly being lost to space but is being replenished by the surface sublimating    
+alright, time to move the very thin atmosphere out of etrograd and on to tannor    
+this is actually kind of cool    
+it's an excuse to put an atmosphere on a very tiny world.    
+although iirc Tannor's moon-sized    
+still cool    
+
+WarriorSabe: You could probably make it as thin as like 90 Pa or something
+
+Gregrox: I'd make the atmosphere just below the triple point    
+because I don't want any water    
+
+WarriorSabe: The triple point's 611 Pa    
+At 100 the boiling point's still 250K    
+
+Gregrox: what do you calculate the albedo of Tannor must be for it to have a maximum temperature of 0 celsius?
+
+WarriorSabe: About 0.94 based on peak temperature, though the atmosphere might help slightly to distribute the heat around. If you can somehow perfectly distribute the heat all over it, you could get that down to 0.74
+
+Gregrox: hmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm    
+bond albedo is measured over all phase angles    
+but the only phase angle that matters is full phase    
+because that's where the radiation is coming from    
+so the full spectrum geometric albedo of enceladus is actually greater than one    
+so maybe if i'm not full of shit, Tannor can be frozen due to opposition surge    
+
+```Because the Bond albedo accounts for all of the light scattered from a body at all wavelengths and all phase angles, it is a necessary quantity for determining how much energy a body absorbs. This, in turn, is crucial for determining the equilibrium temperature of a body.```
+
+yeah I'm probably full of shit.
+
+WarriorSabe: I thought geometric albedo was just measured in the visible eange?
+
+Gregrox: visual geometric albedo is.
+
+WarriorSabe: Besides, that 0.81 was the bond albedo of enceladus, so it probably is already accounting for that
+
+Gregrox: Eris has a bond albedo of 0.96, which is interesting.    
+wait a minute
+the infobar on Eris lists that as the geometric albedo. And it says we can't measure bond albedo without spaceships dammit.
+
+I thought I was soooooooooooooo clever making a frozen world with more sun than Venus.
+
+WarriorSabe: I have one with the same or so sunlight as Venus. It stays cool by rotating rapidly to distribute heat    
+Also a hPa level exosphere to get another 15K or so out of the boiling point    
+
+Gregrox: If I made it rotate once every 6 hours or so, how would that change the situation?
+
+WarriorSabe: Wwll, I'm not really sure how to actually calculate how much it would, but it would probably help a lot    
+You only really need to get the extremes about halfway to the equilibrium temperature    
+And with the still high albedo, water's high thermal mass, and a little bit of atmosphere, I'd bet that's enough    
+
+Gregrox: the problem is even Imterril has a >1 day long orbit    
+and tidal stresses from not being locked would probably ruin the benefit of a rapid rotation    
+
+WarriorSabe: Maybe you could swap their positions?
+
+----------------
+
+03/20/2020
+
+Tannor now has an atmosphere. 0.578 kPa.
+
+----------------
+
+03/24/2020
+
+![https://i.imgur.com/ACgf2hi.jpg](https://i.imgur.com/ACgf2hi.jpg)
+
+------------------
+
+03/24/2020
+
+![a bunch of balls](https://cdn.discordapp.com/attachments/609761229535445052/692031929955909712/WWAngularSizes.png)
+
+Angular sizes of planets (and Derminmus)
+
+And a new album of astrophotos: [https://imgur.com/a/5y2TYrn](https://imgur.com/a/5y2TYrn)
+
