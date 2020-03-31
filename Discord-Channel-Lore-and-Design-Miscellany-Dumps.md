@@ -3013,9 +3013,10 @@ sdschildberg: is Kaywell D meserbin?
 
 Gregrox: yes
 
-SkyPhoenix999: I assume they saw the oxygen from Kerbmun and mistook it for Mesbin
+SkyPhoenix999: I assume they saw the oxygen from Kerbmun and mistook it for Mesbin    
 
 Gregrox: At that point that was the assumption. Though now I figure they did know of Mesbin, Derbin, and Kerbmun all by transit.
+
 -------------------
 
 08/22/2019
