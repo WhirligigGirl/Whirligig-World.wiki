@@ -3203,6 +3203,406 @@ Antimesbin is easy to escape from but the Black Hole system is ridiculously diff
 
 -------------------
 
+09/25/2019
+
+PRESENTING THE VERY FIRST PIECE OF WHIRLIGIG WORLD MERCH...
+
+![Mesbin pop-socket](https://media.discordapp.net/attachments/609761229535445052/626520184974475274/IMG_20190925_164651_453.jpg?width=451&height=564)
+
+THE MESBIN POPSOCKET
+(Orders are limited to exactly one and i already got it)
+
+Custom ordered     
+I am now seriously considering selling Whirligig World T-shirts    
+Not for a profit or anything but just    
+Because inevitably I'm going to want to have a WW tee    
+And i might as well make it available as well.    
+
+---------------
+
+09/28/2019
+
+TAP: have there been any extinction events in the whirligig system
+
+Gregrox: yep
+
+---------------
+
+10/10/2019
+
+*During Shamash_D's livestream, he was trying to grab a mesbin moonlet with a claw to set up a mining station. Here's how it went*
+
+Shamash_D: "After 40 minutes and multiple passes attempting capture on asteroid OWV-135 by the unmanned Asteroid Mining Rig, the grapple unit confirmed a secure hold with the surface. Sixteen minutes later, the anomaly occurred. Last available telemetry indicated a high tumble rate, loss of pressure in main propellant tanks and habitation units, and unresponsiveness of several, mission critical on-board systems. Ground observation confirms and is tracking several previously unobserved objects on orbits that could have originated from OWV-135's position at the time of the anomaly, some with relative velocities in excess of 600 m/s. The exact cause of the anomaly is unknown at this time but based on available information, we have concluded the vehicle to have been lost beyond recovery. While we do not currently believe this or the prior two failures of surface mining infrastructure on Thresomin to be directly related to the ISRU equipment, space agency staff will be working closely with Kerbodyne engineers to identify possible faults and failure modes of the hardware they provide, so that we may ensure the highest degree of safety we can for our astronauts on future missions." -excerpt from the AMR-1 post mission press conference.
+
+WarriorSabe: The kraken get you?
+
+Gregrox: omg I gotta go find the vod. Hey he did capture the asteroid. 
+"the grapple unit confirmed a secure hold with the surface."    
+oh no it's gonna be the timewarp that does it isn't it?    
+yep    
+I really like that bit of fiction lol    
+I'm thinking about whether or not there's anything I can do to make the asteroids more stable    
+we do get some of these problems in stock    
+
+Shamash: If there is, that would be great, but I think the real solution in the mean time might be just to not target E-class asteroids and don't send the entire rig up at once. Instead send just an anchor module, get that in place, once its secure and I can validate its not likely to spontaneously combust (do some time warp, some scene transitions, wiggle it, that sort of stuff), then send other modules, preferably one at a time (and ensure nothing explodes at each step). I'm starting to wonder whether or not I'm ever going to have crew on one of my refining outposts, though. This is the third one out of four to have exploded. While the failures aren't strictly related to each other, that kind of streak makes me very hesitant to commit crew to these stations (I've already eliminated manned presence from the Thresomin architecture, though that was honestly as much a weight consideration as safety, given the new heavier ISRU and the 7 tonne payload limit imposed by AROS from LMO to Thresomin).
+
+Also worth noting, though I don't think I noticed it on stream: whatever happened to the mining rig was violent enough to give OWV-135 a 100 km kick to its AP. This is a 62 million tonne asteroid, the altitude increase would require a delta V of over 140 m/s at PE... what the heck!
+
+Gregrox: in-universe, there would have had to have been one hell of an explosion to produce that impulse
+
+Shamash: It now crosses Statmun's orbit.    
+Which probably rules out pressurized gas pocked agitated by our grapple attempts. Collisions with another object could plausibly supply that kind of impulse, but is far too random and coincidental for my liking as an explanation of the failure of the mining rig.
+
+Gregrox: Statmun may have large amounts of uranium    
+maybe if the asteroid also contains a bunch of radioactive metals, it could have been a nuclear explosion?    
+would be one hell of a fluke    
+ok let's imagine the ore combusted to produce an impulse of thrust with an Isp of 200 seconds    
+that would mean about 10% of the asteroid's mass would have had to explode    
+
+Shamash: We accidentally caused the asteroid to go supercritical from our efforts to grapple to it, that would be quite the amusing report. It was also a carbonaceous asteroid I think, based on the ore concentration (north of 80% of the thing was reported to be minable... how it got under Statmun's altitude is anyone's guess).
+
+---------------
+
+10/14/2019
+
+Shamash: So, turns out the object I thought was OWV-135 was in fact not. The game simply chose to label the front half of the mining rig after the asteroid and label it as a space object. The actual OWV-135 seems to have vanished. I don't know if this is an improvement.
+For context, OWV-135 was target of the asteroid mining rig that exploded last Wednesday. It was over 62 million tonnes of space rock under Statmun's orbit, about 80% of which was minable ore.
+
+Gregrox: oh my god    
+oh my god    
+62 million tonnes of material just fucking    
+exploded    
+
+Shamash: So it would seem.
+
+Gregrox: here's a clip of OWV-135 exploding during Shamash_D's livestream. https://clips.twitch.tv/SparklyTastyStarlingBudBlast
+
+Shamash: Funny thing is, the test probe for that that had been sent up earlier to investigate the mechanics of asteroid mining and was grappled to that same asteroid: perfectly OK. Not a scratch. Its in a six degree inclined orbit now, but other than that, pristine.    
+And yes, we're just going to glide over the fact this thing got roughly a 6 degree kick to its inclination in low Mesbin orbit.    
+
+Gregrox: ![drawing](https://media.discordapp.net/attachments/609761229535445052/633496078267973643/20191014_224651.jpg?width=752&height=564)
+
+conjectural composition of OWV-135     
+volatiles mistakenly identified as "ore" exist in vast pockets within the asteroid, with chunks of porous carbon separated out from some liquid oxidizer
+
+Shamash: Literally just a giant bomb in orbit.
+
+Gregrox: the original probe grabbed onto a region with thicker carbonaceous stone crust    
+the mining rig dug into the volatile rubble and a small spark generated by the drills caused the otherwise stable fuels to combust    
+if this hypothesis is accepted then it may be worth launch some cheap "suicide" vessels to test of destruction of this manner is inevitable, and if it can be avoided by seeking out only smaller asteroids or asteroids of different compositions    
+this hypothesis has however been laughed out of the planetary science department since such a "rubble pile bomb" scenario is highly unlikely    
+maybe there was just some kind of gas pocket pressurized at high pressure (perhaps related to the fact that Mesbin had at one point a dense atmosphere disk) and the mining rig ruptured the pocket like a balloon     
+
+Shamash: I've already got another target with an AP below 1,240 km lined up, asteroid QZI-988, so... chances are we're going to be sending a probe there tomorrow to scope it out as a potential refinery target. I still find some amusement in the nuclear idea, that there were some loose pockets of uranium under the surface of this carbonaceous asteroid, possibly deposited by impact with another asteroid, and which was teetering on the verge of criticality, and we jostled some of the uranium or carbon around enough during our efforts to grapple to push it into a configuration where it went supercritical (carbon moderator plus low grade uranium wrapped in a pressure vessel of rock that fused after the impact site that deposited the uranium cooled down). Probably not much more likely than pressurized gas (particularly now that we know that the OWV-135 was not actually blown to an altitude that crosses Statmun) or chemical explosion, but amusing to me none-the-less.
+
+Gregrox: yep.
+
+Shamash: I also suspect the people of Mesbin probably might not share the level of amusement in the revelation that any of the countless rocks wizzing about above their heads could in fact be nature's thermonuclear version of an improvised explosive device (with the possible exception of that one nuclear powerplant technician who sits wondering if a catastrophic reactor failure could impart sufficient impulse to the cover on the emergency overpressure vent shaft to make it hit Statmun, and whether or not this kind of energy could be applied to a form of spacecraft propulsion 😛).
+
+Gregrox: you know what    
+I bet the Mesbin media are so fucking onto that nuclear bomb explanation    
+like    
+the news outlets overhyped it as soon as the paper exploring the possibility was leaked    
+another reason for the space program to further investigate these things heh     
+
+Kal_9000: Watch out OWV-135 there's a mining probe coming    
+Oh no he has airpods in oh god oh fuck
+
+----------------
+
+10/15/2019
+
+A robotic locomotive used on Mesbin for task that are too dangerous for crewed trains
+
+![probodobodobodobodobodobodobodo...](https://media.discordapp.net/attachments/609761229535445052/633708037152178216/20191015_124825.png)
+
+for example, pulling trains across the surface of Mesbin.    
+or certain geothermal power plant applications    
+it also has a very short form factor, which can come in handy    
+the locomotive uses rechargeable Zappo batteries, and it can either be pre-programmed using the Kaputnik Electromechanical Computer or remotely controlled by wired connection.    
+
+Kal_9000: What sort of vehicles are used to retrieve returning crews from spaceflights?
+
+Gregrox: overland exploration tanks I guess.
+
+Snails: they just jump over and over and until the ground shifts below them enough that they wind up back at the ksc
+
+Kal_9000: hmm
+
+Snails: it's called the raviolis effect. you wouldn't understand
+
+---------------
+
+10/17/2019
+
+Kal_9000: why is Reander tidally locked to Lito? According to all known laws of aviation physics, there is no way a bee should be able to fly a gas giant should be tidally locked to a moon of that size.
+
+Gregrox: Lito is really close to Reander    
+the tides on Reander from Lito are pretty enormous    
+the mass ratio is similar to like if the Moon orbited proportionally that close to the Earth    
+and in that case they'd definitely be mutually locked    
+I think Reander and Lito probably initially formed as a binary with a much lower mass ratio    
+maybe 5 to 1    
+but Reander could hold onto hydrogen and gobbled up the hydrogen in the disk while Lito's atmosphere never got too thick and was eventually lost
+
+Kal_9000: Shol has no moons, which is sad    
+Shol is lonely    
+(Well, no moons except for some probes, I guess :V)
+
+Gregrox: I tested it    
+Shol can not support moons    
+
+KAL_9000: I imagine the tides from Kaywell that close in would throw the moons into interplanetary space or into Shol over geological timescales, right?
+
+Gregrox: exactly    
+hell    
+over geopolitical timescales    
+Wolda is Shol's moon tho    
+it just doesn't orbit Shol directly    
+but Wolda is definitely under the influence of Shol's gravity    
+it's in this mean motion resonance but the actual period and orbital properties vary wildly and regularly over time
+
+KAL_9000: In a KSP with N-body physics, my probes would leave Shol very quickly after they ran out of correction fuel. And Shol would be alone again.
+
+Gregrox: Probably you could use solar sails to maintain your orbit at Shol if it was irl
+
+Kal_9000: you'd still need attitude control fuel to orient the sail    
+Because real reaction wheels saturate    
+
+Gregrox: nah u can use solar sails to steer    
+real space probes do that to desaturate their reaction wheels    
+
+KAL_9000: Yes, exactly. RCS is used to desaturate the wheels
+
+Acer_Saccharum: solar radiation pressure can also be used to do that
+
+KAL_9000: oh yeah like kepler.
+
+Acer: It's just very slow.
+
+Gregrox: and at Shol the solar pressure is much much greater.
+
+Shamash: Any source of attitude control can desaturate a wheel. RCS, differential solar sails, magneto-torquers, and so on.
+
+----------------
+
+10/19/2019
+
+I'm just messing with Whirligig World clocks again
+with Kronometer.
+I'm making a patch for Kronometer to support "TATS scale" as I'm calling it: Two And Then Some.
+2.56 scale, exactly 1.60 delta-v and orbital periods
+because 2.5 and 2.7x scales are so popular especially among the BDB and JNSQ crowds
+Turns out that the Fortnight is kind of not a great unit to use for 2.56 scale though
+because it's very close to an integer + 0.5 hours
+anything close to x+0.5 hours where x is an integer will have a particularly bad second length
+I'm just looking into different historical lengths of time and their names
+for instance a Scruple, which is 1/60th of a day, or 24 minutes. Which is quite nice, since stock Mesbin's day length is close to that (28 minutes) and I'm thinking about renaming the "day" for the Mesbin clocks to that.
+QUINZIÈME
+*Quinzième literally means “fifteenth” in French, and in this sense the word was borrowed into English after the Norman Conquest of England as the name of a tax or duty equivalent to 15 pence in every pound. In the early 1400s, however, the word began to be used in religious contexts to refer to the day of a major church festival or holiday and the first two full weeks following it. As a result, a quinzième is a period of 15 days. *
+this one is slightly better than the Fortnight for TATS scale.
+a fortnight in TATS scale is 10.58400 hours
+which is also bad because 11 is a terrible number of hours to have in a day on account of it being prime
+a Quinzieme in TATS-WW would be 11.34, which results in a better second length but still has a length of roughly 11 hours
+NUNDINE
+*A nundina was a Roman market held every ninth day, which takes its name from the Latin word for “ninth,” novem (as in November, the ninth month of the Roman calendar). A nundine, ultimately, is a period of nine days—or, not counting inclusively, an eight-day gap between two dates. *
+a Nundine is pretty good because it's 6.8 hours in WW-TATS, close to an integer, but pretty bad because that integer is a prime number, 7
+
+aw man what if I'd called the day length of Mesbin a "whirl"
+
+----------------
+
+10/20/2019
+
+Snails: [recalling the story of Gabbal Fredrodi Kerbman, who thinks he owns Statmun]
+
+thought of an alt. version of this story    
+greg says that statmun would slowly drift across the surface as it latches onto random surface features in its nearly perfect geostationary orbit    
+and what if like    
+it floats out from above that guy's property and over to some other guy's property    
+that could either spark a war or a new religion    
+actually    
+almost definitely both    
+*i have been chosen by aetheris mons. kneel before me*
+---------------
+
+10/30/2019
+
+here's some Content™
+
+![mesbin and mesklin and stuff to scale](https://cdn.discordapp.com/attachments/609761229535445052/639286721544192021/20191030_221602.png)
+
+Rotation periods compared:
+
+* 0.1x Mesklin: 5 minutes, 37 seconds
+* Inaccessible: 7 minutes, 20 seconds
+* Mesklin: 17 minutes, 45 seconds
+* Mesbin: 28 minutes, 21 seconds
+* 10x Mesbin: 1 hour, 29 minutes, 39 seconds
+* Haumea: 3 hours, 54 minutes, 55 seconds
+* Jupiter: 9 hours, 55 minutes, 30 seconds
+
+---------------
+
+11/06/2019
+
+Mandrake & Rutherford drinking Mundrutherfor-tinis shortly after the announcement of the discovery of their binary planet (1301, colorized)
+
+![a photo of Batygin and Brown](https://media.discordapp.net/attachments/609761229535445052/641640808730066956/EIsZ8DLVAAIQV28.png?width=752&height=564)
+
+(Actually a photo of Konstantin Batygin and Mike Brown, the authors of the paper about the conjectural Planet Nine which they are looking for)
+
+---------------
+
+12/04/2019
+
+Let's look at some spaceship things
+
+U.S.C. Manifest Destiny
+
+![manystaged thing](https://media.discordapp.net/attachments/609761229535445052/651825660347547665/68747470733a2f2f6d656469612e646973636f72646170702e6e65742f6174746163686d656e74732f333636333234383037.png)
+
+This version was a many-staged Orion drive style rocket with either fusion or antimatter pulses.    
+then later KSP2 came along and now we know Daedalus are valid starships    
+here's a two-stage USCMD with a Daedalus and Saturn V to scale    
+
+![2stage uscmd](https://media.discordapp.net/attachments/609761229535445052/651825917504651296/20191204_113329.png)
+
+here's another with radiators!
+
+![radiators!](https://media.discordapp.net/attachments/609761229535445052/651826038594207750/20191204_113413.png)
+
+a three-stage USCMD.
+
+![3stageUSCMD](https://media.discordapp.net/attachments/609761229535445052/651826101836054564/20191204_113616.png)
+
+the final stage.
+
+![finalstage](https://media.discordapp.net/attachments/609761229535445052/651826128754835467/20191204_113650.png)
+
+so basically I haven't really settled on a canonical USCMD design.
+
+....
+
+So we know of the two homeworld settings available in WW:
+
+MESBIN SPACE PROGRAM:
+
+The Manifest Destiny, aiming for Kerbmun, crashes into Mesbin because they hadn't accounted for its equatorial bulge.
+
+KERBMUN SPACE PROGRAM:
+
+The Manifest Destiny crashes into Kerbmun instead of entering orbit and deploying the colony correctly.
+
+Possible future optional homeworld settings:
+
+DERBIN SPACE PROGRAM:
+
+The Manifest Destiny swings around Mesbin, narrowly missing it, and misses Kerbmun as well, before crashing into Derbin's highlands/mountains. All that could be done is to try and make do, just as on Mesbin.
+
+LOWEL SPACE PROGRAM:
+
+The Manifest Destiny is sent not to the Kaywell AC system, but the Kaywell B system to colonize Lowel. After a bad flyby of Ollym, the ship crashes into Lowel.
+
+STATMUN SPACE PROGRAM:
+
+The Manifest Destiny avoids crashing into Mesbin's surface, but they crash into Statmun instead, somehow?
+
+
+I feel like Derbin Space Program is the next logical step lore wise for an alternate timeline, while Lowel is the next logical step gameplay-wise for an alternate mod.
+
+----------------
+
+02/02/2020 (hey it's that special super-palindromic day!)
+
+Gregrox: What does the future of Whirligig World look like? In the past I've discussed what it might look in the next few hundreds of years, but what about further on? Much further on?
+
+Exo: Edge of Whirligigity [note: this is a reference to WarriorSabe's Edge of Eternity]
+
+Gregrox: Kaywell is showing its age.
+
+Kracc: 👴
+
+Gregrox: I wonder what would happen as Kaywell and Limnel interact as Kaywell fills up his roche lobe. Limnel will likely gain mass and its own life will be shortened.
+
+Kracc: Derbin must be slowing down Mesbin's rotation, right?
+
+Gregrox: That's a good point, Kracc. Mesbin is slowing down over time    
+But before it does    
+Derbin will escape    
+
+Snails: gememma & co gonn be chillin as the kaywell system loses its entire fuck
+
+Gregrox: Perhaps Derbin will somehow find stability as a trojan of Mesbin, or perhaps it will wreak havok in the inner system, or perhaps it will one day come back and collide with Mesbin or one of its moons.
+
+[oh btw i didn't show any of the development notes about it in this github dump just because of how stressful it was but Limnel is the new binary companion of kaywell in a low orbit that was added to balance the mass/luminosity of the sun]
+
+Gregrox: Kerbmun will one day become uninhabitable, a world much worse than Venus--it will have its oceans boiled off and turned into a thousand-or-so atmospheres of pressure envelope with surface temperatures hot enough to melt rock.
+
+Kracc: Wait, would mesbin pass through any instability regimes during its slowdown?
+
+Gregrox: Shouldn't do, since oblate spheroid is the only one it will experience    
+statmun and perhaps thresomin will move out as Mesbin slows down, until which point that it collides with graymun.    
+Graymun and Kerbmun will also move outwards, after derbin's gone they will be the primary tidal forces slowing down Mesbin.    
+Eventually Tyepolbynar's planets will become unstable as they are, and enormous cometary tails will be visible throughout the system from gases leaking out of Jifgif, Imterril, and Tannor. Imterril will no longer have liquid water, just a smooth transition between gas and red hot exotic ices, until it is either boiled away entirely or both stars turn into white dwarves and Imterril and Tannor both slowly freeze.    
+I'm not sure what the red giant phase of the system will be like.    
+But there's a good chance that Shol, Wolda, and Tyepolbynar & Moons will be swallowed    
+Mesbin and its moons will likely also be engulfed, but it depends heavily upon just how the complex dynamics of the very close-together binary system works    
+Mesbin might even make it out as an unrecognizable husk of a planet at the end    
+Valyr and Egad might be safe from being swallowed up, but their habitability is limited.    
+Even as Kaywell and Limnel become more luminous on the main sequence, distant Valyr will go greenhouse and become baked worse than Venus.    
+Egad and Oshan both have shots at quite terrific habitability.    
+for a time, anyway    
+and Egad will always be cursed by its chlorine    
+
+Reander won't ever have a good long time in the habitable zone I suspect. I don't think it would be in the habitable zone until after Kaywell becomes a red giant, and there will only be a narrow window of habitable insolation.     
+But its prospects for habitability isn't that interesting anyway--Lito would melt into a deep ocean world like a cooler Imterril, all the other worlds would be airless.    
+There would be a lot of time during which Gememma is in Kaywell's habitable zone    
+which is a problem    
+because the planets there which are already habitable will be receiving twice the light.    
+Lowel by this time might have no atmosphere anymore.    
+Gannovar might begin boiling during periapsis passes    
+Mandrake and Rutherford will warm up, but their moons will either remain frozen or be boiled away    
+
+These planets could have a second shot at habitability when Kaywell/Limnel become white dwarves. Gememma has a long time left. Even if the planets lose their atmospheres, they could still be replenished over billions of years due to tectonics and comets.    
+Derbin detaching from Mesbin is an interesting thing    
+I feel like the most likely case is it continually flies by Mesbin and fucks up the inner Mesbin system until one day there's a collision    
+maybe Derbin would get kicked onto an orbit which is affected by Tyepolbynar    
+maybe it gets kicked onto a Valyr crossing orbit, and that definitely means big trouble    
+it's plausible that Valyr and Derbin could both hit Mesbin at some point    
+
+---------------
+
+03/06/2020
+
+Gregrox: @SnailsAttack would you rather teleport to Mars with nothing but a SCUBA suit, or teleport to Derbin's continents with nothing but a SCUBA suit?
+
+Snails: derbin *i guess*
+
+Gregrox: that is the correct answer
+
+Snails: what's the temp there?
+
+Gregrox: I wish I could have it really represented in-game, but in my mind Derbin's continents are as habitable as some of the less favorable parts of Earth    
+there's places where it rains fairly often     
+
+WarriorSabe: Derbin's like boiling though
+
+Gregrox: Not on the continents.    
+actually the average temperature at the sea level is "only" 85 Celsius    
+you would definitely die in that temp    
+but    
+remember, Derbin's atmosphere is compressed by gravity so it's actually quite short    
+anyway I don't have the numbers but it can get chilly in the mountains and comfortable on the continents   
+It was clearly once covered in oceans, since plate tectonics like what we see on the oceanic rifts in Derbin's maria are only possible when well lubricated by water    
+Derbin would be an awesome steampunk setting in its more habitable form    
+vast seas which can only be crossed by airship    
+refrigerated submersibles subaeronauticals which brave the steamy sea in pursuit of fallen treasure    
+Clockwork orreries of the Mesbin system    
+The desperate failures of gunpowder rockets to launch anything useful into space, followed by the advent of fucking nuclear pulse rockets put together with steel and copper    
+
+---------------
+
 03/17/2020
 
 WarriorSabe: Hey, @Gregrox, I'm curious, from where does Tannor get its 99% albedo? Normal snow and ice doesn't quite cut it there.
@@ -3313,3 +3713,26 @@ Angular sizes of planets (and Derminmus)
 
 And a new album of astrophotos: [https://imgur.com/a/5y2TYrn](https://imgur.com/a/5y2TYrn)
 
+---------------
+
+03/28/2020
+
+Thinkin about calendars    
+Mesbinites and Kerbmunatics use calendars for different reasons than Earthlings.    
+Earthlings need to keep track of the calendar in large part because we have seasons which can drastically change how we live our lives.    
+Kerbin has no seasons, and both Mesbin and Kerbmun have very very little seasons. Mesbinites wouldn't care about seasons even if Mesbin had them anyway (except if they utilize solar power) since they live underground.    
+Now personally in my headcanon, Kerbin does have seasons, we just don't have axial tilt in-game to represent this.    
+Mesbinites and Kerbmunatics keep time in calendars for navigational and recordkeeping purposes.    
+While underground, Mesbinites used the Fortnight, split up into 6 hours, and counted time in 426-fortnight-long years (Kerbin has 426 days in a year)    
+when Mesbinites began exploring, the need for an astronomical-based calendar became apparent    
+since seasons aren't as important as timekeeping, it's likely that they would use a lunar calendar    
+or rather, either a Kerbmun or Derbin based calendar    
+Kerbmun orbits a little too short to replace months, while Derbin orbits plenty long enough to serve as a long span of time.    
+They therefore probably use a Derbin calendar with 8 Dermetrics ("months") in a Dermetric-Year    
+the Dermetric Year is shorter than the Kaywell Year    
+Kerbmunatics have reason to care about both the sun and the moons, however, since the diurnal cycle is more relevant to them and, at the highest latitudes, seasons do become at least a little bit relevant    
+Their day will be a Kerbmun-solar-day, which I believe is the same as the solar-Kerbmun-month as viewed from Mesbin
+The Kerbmun day is split into 5 sets of 6 hours or just 30 hours (depending upon how Kerbal sleep cycles work). They also keep track of the Derbin-solar month, although they can not do it quite as precisely since Kerbmun can be at any phase angle to Derbin while Mesbin sees Derbin full, so they may see a slight gibbous during any given full Derbin. However, on average the full-Derbin will always occur very near the start of a month, there is no drift in the long term.    
+Calendars will track the actual date of each phase of Derbin for every month.    
+Meanwhile Mesbin calendars track the phase of Kerbmun (Derbin's phases define the months to begin with so are not separately tracked)    
+Kerbmun calendars must be lunisolar, tracking both Kaywell and Derbin, using intercalary periods or ~~leap months~~ leap dermetrics to keep up    
