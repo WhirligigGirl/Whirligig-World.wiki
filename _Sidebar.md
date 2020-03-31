@@ -15,7 +15,7 @@
 * [Hal Clement's Whirligig World Essay](https://github.com/GregroxMun/Whirligig-World/wiki/Whirligig-World:-An-Essay-by-Hal-Clement-from-1953)
 * [Mandrake Kerman and Rutherford Kerman](https://github.com/GregroxMun/aWhirligigWorld/wiki/Mandrake-Kerman-and-Rutherford-Kerman)
 * [Miscellaneous Named Kerbals](https://github.com/GregroxMun/aWhirligigWorld/wiki/Miscellaneous-Named-Kerbals)
-
+* [Flags](https://github.com/GregroxMun/Whirligig-World/wiki/Flags)
 
 # Celestial Bodies:
 
