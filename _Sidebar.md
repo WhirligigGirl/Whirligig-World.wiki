@@ -59,7 +59,7 @@
   * **Yawer**
 
 ***[Gememma](https://github.com/GregroxMun/Whirligig-World/wiki/Gememma)***
-* **Ammenon**
+* **[Ammenon](https://github.com/GregroxMun/Whirligig-World/wiki/Ammenon)**
 * **[Lowel](https://github.com/GregroxMun/Whirligig-World/wiki/Lowel)**
   * **[Ollym](https://github.com/GregroxMun/Whirligig-World/wiki/Ollym)**
 * **Gannovar**
