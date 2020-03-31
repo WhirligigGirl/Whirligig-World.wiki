@@ -46,7 +46,7 @@
   * **[Oshan](https://github.com/GregroxMun/Whirligig-World/wiki/Oshan)**
   * **Manonam**
     * **Didd**
-* **Egad**
+* **[Egad](https://github.com/GregroxMun/Whirligig-World/wiki/Egad)**
   * **Yeerbor**
 * **3 Rik**
 * **[Reander](https://github.com/GregroxMun/aWhirligigWorld/wiki/Reander)**
