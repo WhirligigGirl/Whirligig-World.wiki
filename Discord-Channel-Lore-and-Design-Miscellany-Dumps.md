@@ -1,33 +1,4 @@
-_**This is a placeholder for some better formatted lore pages, this is just a paste of all the crap I've said about Mesbin and Whirligig World over the past year or so. But first, some stuff from the KSP forum thread.**_
-
-From the KSP Forum Thread, here is the basis of the lore:
-
-Two centuries ago, explorers from the far off planet Kerbin left their home to colonize other star systems. Preliminary transit data suggested the third planet of Kaywell's star had an oxygen atmosphere and water. It did not.
-
-Unable to correct their course due to piloting error, the U.S.C. Manifest Destiny crashed into the massive, 70 Kerbin Mass planet Mesbin. Luckily, Mesbin spins. Once every twenty eight minutes it spins, and the centripetal effect pushes the equator outwards and negates some of the gravity. The 13 gees of gravity at the poles is reduced to a tad over 1.2 gee at the equator.
-
-The payload of the ship survived, but the engines and fuel tanks were reduced to a lot of metal rubble along the surface. Unable to find somewhere else to go, they buried themselves underground and set up a stable ecosystem and environment down there. Eventually the colony was sufficiently industrialized to start looking up again.
-
-Welcome to Mesbin.
-
---------
-
-* Mesbin is an homage to Mesklin from Hal Clement's Mission of Gravity. Mesklin is 16 Jupiter masses of rock and ice with 700 (or 200 upon recalculation) gees at the poles and 3 gees at the equator. This is because the equator of the planet is both further from the center of gravity, and it has more centrifugal force. Mesklin rotates once every 18 minutes. Mission of Gravity is one of the best hard science books of all time and I can't recommend it enough! For a long time I've wanted to play on a planet like Mesklin, and so far Mesbin is as close as I've come to realizing that dream. One day, maybe, I'll be able to do nonspherical gravitation, higher terrain deformity, and nonspherical atmospheres and hydrospheres and I'll make a true Mesklin! But for now I've done the best I can do.
-* Mesbin's atmosphere exists as one atmosphere of pressure in the north polar lowlands. It's a hydrogen atmosphere, which makes it tall and puffy, but it's also under 13 G of gravity so it's very short. Rocket landing on Mesbin's pole is essentially impossible. I recommend using a combination rocket launch and rover. (Well... there is an atmosphere... maybe you could try a plane or parachutes?)
-* Statmun is extremely dense and nonetheless still below the roche limit. However, it's also a huge chunk of nearly monolithic iron, and spinning fast enough that its surface gravity across its equator is negative anyway, so that's hardly a problem. Statmun contains almost no volatiles, and thus can not be mined for ore.
-* Two of Mesbin's three minor moons, Thresomin and Troymin, are designed to exist as propellant mines for setting up infrastructure. Whirligig World rewards building infrastructure more than any other planet pack except possibly for Real Solar System. Thresomin is positioned in the 3:1 resonant orbit with Mesbin's rotation and Statmun's orbit. This puts it about halfway between Low Mesbin Orbit and Kerbmun/Troymin in terms of hohmann transfer orbits. (And about halfway between Statmun and Graymun by distance) Troymin is a trojan of Kerbmun and thus can be easily reached from Kerbmun, the reverse trip being easier still. While I do have a few specific ideas for how one might create infrastructure for interplanetary missions using these bodies, I'll leave it up to the player.
-* Tannor and Imterril are two variations on a theme. They're both ice worlds that have fallen with their parent planet into the inner system, and they now have to deal with more insolation (sunlight and heat) than even Venus or Eve gets. The two worlds responded differently. Imterril kept building an atmosphere of greenhouse gasses out of the material that melted and sublimated as it got warmer, resulting in a near boiling sea. Tannor's darker surface ice evaporated, revealing a very reflective lower layer that keeps it just below freezing.
-* Valyr and Oshan are an homage to Lyr and Oisin from [Chris Wayan's Planetocopia.](http://www.worlddreambank.org/P/PLANETS.HTM)
-* The sun, Kaywell's Star, is an F3V (hot white main sequence star), a little hot and puffy for its mass, but not out of the boundary for main sequence stars.  It is smaller than the stock Sun, but that's because the stock Sun is unrealistic and nowhere near close to a 1/10th scale analogue of a G2V star. It is larger than a 1/10th scale real Sol analogue, hotter, and more luminous. As a result, the planets orbit further out and on longer orbits, so transfer times take a little longer.
-* Mandrake and Rutherford and their moons are based upon a rescaled and repainted Pluto/Charon system. All of the rotation periods and diameters are rescaled from their real anlogues (no chaotic rotation for the small moons though!)﻿
-
-**Kaputnik Probe Core**
-
-[Video Link](https://www.youtube.com/watch?v=9ePYmgZk7to)
-
-Behold the Kaputnik Mk0 Electromechanical Program Executor and Four-Function Calculator! A start-level probe core designed by me and modeled by NovaSilisko that is 1.875m diameter (1.25m mounting points), very heavy, and contains all SAS levels. However, there's no transmitter/reciever, so the probe core can *only* use SAS for control until you unlock the antenna. Even when you do finally get the antenna and full control over the vehicle, and therefore have all the functionality of the top tier probe cores, you still have to lug that functionality around in a 1.2 ton mass of vacuum tubes, wires, and metal gears and cogs.
-
----------
+_**This is a placeholder for some better formatted lore pages, this is just a paste of all the crap I've said about Mesbin and Whirligig World over the past year or so.**_
 
 # Discord Stuff: Volume 1
 
