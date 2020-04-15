@@ -1,5 +1,12 @@
 _**This is a placeholder for some better formatted lore pages, this is just a paste of all the crap I've said about Mesbin and Whirligig World over the past year or so.**_
 
+See also: 
+
+* [Timeline](https://github.com/GregroxMun/Whirligig-World/wiki/Whirligig-World-Timeline:-A-non-exhaustive-history.)
+* [Mesbin](https://github.com/GregroxMun/Whirligig-World/wiki/Mesbin)
+* [Hal Clement's Whirligig World Essay](https://github.com/GregroxMun/Whirligig-World/wiki/Whirligig-World:-An-Essay-by-Hal-Clement-from-1953)
+
+
 # Discord Stuff: Volume 1
 
 **and now from discord:**
