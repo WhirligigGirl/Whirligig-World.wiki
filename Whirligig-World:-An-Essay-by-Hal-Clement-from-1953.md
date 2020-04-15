@@ -1,3 +1,5 @@
+*Disclaimer: Although Mesbin is inspired by Mesklin, it shares very little in common with it aside from its oblate shape, rapid rotation, and that it is much more massive than Kerbin. Still, the article and the book Mission of Gravity it is about is a phenomenal example of worldbuilding, and the introduction about the fun of science fiction is more or less my approach to worldbuilding.*
+
 # Whirligig World
 [1]    
 *[1]: This article originally appeared in Astounding Science Fiction, June 1953.*
