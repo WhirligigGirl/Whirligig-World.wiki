@@ -35,6 +35,8 @@ Rediscovered (Mesbin): Naked eye star. Discovered to be nearby by astronomer Gem
 
 * Parent Body = Kaywell
 * Semi Major Axis = 492,000,000,000 meters. (32.88 kau)
+* Apoapsis = 599,748,000,000 meters. (40.09 kau)
+* Periapsis = 384,252,000,000 meters. (25.69 kau)
 * Orbital Period = 1383853697.439 seconds. (43 years, 311 days, 9 hours, 51 minutes, 20 seconds)
 * Inclination = 3.22°
 * Eccentricity = 0.219
