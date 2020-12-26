@@ -29,6 +29,8 @@ Rediscovery (Mesbin): Homeworld. (Known since crash)
 
 * Parent Body = Kaywell
 * Semi Major Axis = 21,759,744,400 meters. (1.455 kau)
+* Apoapsis = 23,696,361,651.6 meters. (1.584 kau)
+* Periapsis = 19,823,127,148.4 meters. (1.325 kau)
 * Orbital Period = 155.423 earth days.
 * Eccentricity = 0.089
 * Inclination = 2.2° to equator.
