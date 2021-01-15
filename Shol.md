@@ -21,7 +21,7 @@ Rediscovery (Mesbin): Naked Eye Astronomy
 # Orbital Properties
 
 * Parent Body = Kaywell
-* Semi Major Axis = 1,252,524,214.6 meters. (0.00837 KAU.)
+* Semi Major Axis = 1,252,524,214.6 meters. (0.0837 KAU.)
 * Eccentricity = 0.00066
 * Inclination = 0.5°
 * Argument of Periapis = 21.6°
