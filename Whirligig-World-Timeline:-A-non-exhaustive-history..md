@@ -89,6 +89,8 @@ Year 365: Annie Kerman sets up a photometer to measure the light curve of Gememm
 
 Year 370: The telescope is invented, and was merely used as a novelty, an expensive toy. It didn't take long for astronomers to realize that it had potential--but it would be impossible to use on the surface of Mesbin, as the eyepiece couldn't reach the eye of observer through a space suit visor.
 
+Year 376: By this time, expeditions from Mesomesbin are sent to track down the crash site of the Manifest Destiny. Most were stopped by the high gravity, the rest by demoralization.
+
 Year 410: By this point many of the caves around Barlor-Refuge had been colonized. All of them up until now were connected by tunnels and trains to Barlor-Refuge. The population was nearly 100,000. The civlization has adopted a currency and is becoming increasingly hierarchical and capitalist. Vertical mobility has decreased and there is now a clear upper, middle, and lower class. The Mesbin Worker's Party claim to have figured out how to fix heirarchies, and are trying to change the system.
 
 Year 415: A part of the Mesbin Worker's Party do something quite radical: they decided to start from scratch. They packed up all the equipment they figured they'd need to start an entirely new colony, and left in a convoy of 40 exploration vehicles. Their destination was a modestly large lava tube near the southernmost edge of the known lands. 
@@ -116,6 +118,10 @@ Year 452: Photographs of the moons of Mesbin are becoming widely distributed.
 
 Year 453: A 10 meter wide asteroid impacts Mesbin within a few kilometers of a cave-city called Heebelstead. The cave collapses, killing 1,303 Kerbals. The investigation reveals that the origin of the impactor was from a ring of moonlets orbiting Mesbin. Astronomers begin to discover and track these moonlets.
 
+Year 456: The actual position of the Manifest Destiny is discovered. Most earlier treks hadn't gone far north enough, and the rest hadn't gone far west enough. Its cross section, which was once circular, now rests in a "D" shape as one side of it had flattened against the terrain.
+
+Year 459: Manifest Destiny becomes mostly a source of souvenirs- much of the revolutionary tech is either too damaged or too heavy to take home, and the rest is largely inapplicable to more than a specific case. A Southern expedition snakes around unclaimed equatorial territory to get a closer look. A small but useful amount of physical texts--fiction, nonfiction--is recovered from the wreckage, allowing for historians to piece together more about Kerbin culture and civilization.
+
 Year 475: Billy-Bobrik Kerman, certified Rich Man and head of the astronomy department at Barlor University, forms a group to start designing a safe public observatory to allow the general public to come and observe the planets, as well as some of the other objects of nebulous nature which are beginning to be discovered. The Southern city of Podbaston is incorporated, at that time the highest gravity environment ever sustained.
 
 Year 476: Two convoys of exploration vehicles from the Southern Communes and Mesomesbin respectively meet nearby a cave which had significant vital elements resources. When each team realized the value of the discovery, they scrambled back to their exploration vehicles. Except for one of the captains of the Mesomesbin vehicles, who takes a gun out and starts shooting at the enemy vehicles. The first true armed conflict in Mesbin's history begins. One of the Southern vehicles and three of the Mesomesbin vehicles made it back to their respective bases. Each side scrambled to retrofit their exploration vehicles into armed and armored tanks. The Mesomesbin tanks charged in and destroyed the airlocks to two of the Southern outposts that were nearby the contested resources, killing 730 mostly innocent Kerbals. The Southern tanks were already at the cave, and their higher power due to being designed for heavier environments resulted in them destroying all of the Mesomesbin tanks, but their lighter armor meant that they all took catastrophic damage. The First Mesbin War had begun.
@@ -126,7 +132,7 @@ Year 495: Mesomesbin, after having rebuilt their army, decide to take the cave b
 
 Year 496: Mesomesbin steals rocket technology from Gravelboro and uses it offensively to demolish the airlock of conflicted cave-city. Some of the colonies of the Southern Communes retaliate and launch an all-out invasion of Refuge and Barlor. Mesomesbin narrowly avoids a crippling defeat. Materials science developed during the war improves to the point that electric motors powerful enough to drive vehicles are developed. Mandrake and Rutherford Kerman, the first and only conjoined twins to be born on Mesbin, are born.
 
-Year 497: The Second War ends with a treaty drawing up the borders of all known nations. Border monitoring posts are established. The resulting damage from the war resulted in many connected settlements becoming disconnected, and deciding that rather than rejoin the volatile Mesomesbin, they would remain their own powers.
+Year 497: The Second War ends with a treaty drawing up the borders of all known nations. Border monitoring posts are established. The resulting damage from the war resulted in many connected settlements becoming disconnected, and deciding that rather than rejoin the volatile Mesomesbin, they would remain their own powers. Several of these former Mesomesbin states adopt communism. One distant outpost, Nulphrid Basin, adopts anarchocommunism and later formally aligns itself with the southern communes.
 
 Year 498: Electric-motor powered train runs between Barlor and Refuge for the first time. Engineers and inventors experiment with the new rocket technology for more peaceful means. The moment the technology fell into public hands, Kerbals remembered why they loved them so much in the first place. Many an inventor tried their hand at building flying machines with the solid propelled rockets, and many a test pilot died for the cause. 
 
@@ -150,6 +156,10 @@ Year 519: Giovan Kerman discovers the planet "Desch," and is sued by Lowel Kerma
 
 Year 533: Mandrake and Rutherford take job at Donklan Equatorial Binocular Observatory. Newfort Kerman discovers Pragnik and debunks his own Gememman Aether theory.
 
+Year 534: While Mesomesbin expeditions to the Manifest Destitiny devolve generally to looting, expeditions staged from Nulphrid take on a more archaeological nature. Bodies are properly buried, and attempts at deciphering both written notes and computer systems go into force. 
+
+Year 537: Early rocket experimenter Delcan Kerman treks to the Manifest Destiny's crash site, using surplus liquid fuel rockets he acquired through semilegal means.
+
 Year 544: Mandrake and Rutherford discover the binary nature of the blue Gememma planet, and the planet is named after the two.
 
 Year 545: Gannovar is discovered orbiting Gememma. 
@@ -157,5 +167,7 @@ Year 545: Gannovar is discovered orbiting Gememma.
 Year 549: A Southern Communist Space Program announces plans to put a Kerbal in Mesbin orbit using rockets. Ollym is discovered orbiting Gememma. Podbaston City is tragically vented into space due to a faulty barometer network. 90,000 Kerbals died suffocating.
 
 Year 550: Mesomesbin assembles the greatest minds in astronomy, engineering, and rocketry to establish the Mesbin Space Probe Commission. A new vehicle assembly building, research and development department, office, and launchpad begins construction at the site of the Mesomesbin Moonlet Tracking and Defense Center.
+
+Year 555: Southern reverse-engineering efforts and computer-making efforts finally produce something capable of talking to the intact data storage devices on the Manifest Destiny. The influx of information is so great that an InterCommunal StudyNetwork is established between computers in communes across Mesbin. Mesomesbin tries to negotiate for the release of this information, meanwhile their spies are sent to recover the information, and their own archaeologists work at the ancient site.
 
 Year 556: On the first day of the Mesbin year 1330, the Mesbin Space Probe Complex was officially opened.
