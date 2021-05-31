@@ -148,7 +148,7 @@ Year 507: Overland Hotel and Resort destroyed by a "stragler" moonlet, shortly b
 
 Year 508: Mesomesbin Moonlet Tracking and Defense Program is established. A tracking station was built to track and continually monitor all moonlets, as well as other potentially threatening asteroids. First successful nuclear reactor test.
 
-Year 509: New fleets of all-electric exploration and utility vehicles are being developed as battery technology improves. Vacuum tube circuitry is invented.
+Year 509: New fleets of all-electric exploration and utility vehicles are being developed as battery technology improves. Vacuum tube circuitry is invented. Astronomers using the Moonlet Tracking and Defense Program's antennas attempt to track down signs of electronic civilization from Kerbol... and they hear nothing.
 
 Year 515: Ammenon is discovered by Crimmenon Kerman by analyzing Annie Kerman's Gememma photometry data. Lowel Kerman, perhaps wanting to ride on the planet hype, announces a spurious claim of having discovered a planet of his own around Gememma.
 
@@ -160,11 +160,13 @@ Year 534: While Mesomesbin expeditions to the Manifest Destitiny devolve general
 
 Year 537: Early rocket experimenter Delcan Kerman treks to the Manifest Destiny's crash site, using surplus liquid fuel rockets he acquired through semilegal means.
 
+Year 539: Mesomesbin creates the SMKIP the Search/Messaging Kerbin Intelligence Program, with the goal of contacting Kerbin and figuring out why they're not talking much anymore.
+
 Year 544: Mandrake and Rutherford discover the binary nature of the blue Gememma planet, and the planet is named after the two.
 
 Year 545: Gannovar is discovered orbiting Gememma. 
 
-Year 548: Southern reverse-engineering efforts and computer-making efforts finally produce something capable of talking to the intact data storage devices on the Manifest Destiny. The influx of information is so great that an InterCommunal StudyNetwork is established between computers in communes across Mesbin. Mesomesbin tries to negotiate for the release of this information, meanwhile their spies are sent to recover the information, and their own archaeologists work at the ancient site.
+Year 548: Southern reverse-engineering efforts and computer-making efforts finally produce something capable of talking to the intact data storage devices on the Manifest Destiny. As of yet, only small chunks of several kilobytes at a time can be read, but there are plans to build a railroad to ferry data tapes between the crash site and the computer research institute at Archan Well. The influx of information is so great that an internet is established between computers in communes across Mesbin. Mesomesbin tries to negotiate for the release of this information, meanwhile their spies are sent to recover the information, and their own archaeologists work at the ancient site.
 
 Year 549: A Southern Communist Space Program announces plans to put a Kerbal in Mesbin orbit using rockets. Ollym is discovered orbiting Gememma. Podbaston City is tragically vented into space due to a faulty barometer network, 90,000 Kerbals died suffocating.
 
