@@ -164,10 +164,10 @@ Year 544: Mandrake and Rutherford discover the binary nature of the blue Gememma
 
 Year 545: Gannovar is discovered orbiting Gememma. 
 
-Year 549: A Southern Communist Space Program announces plans to put a Kerbal in Mesbin orbit using rockets. Ollym is discovered orbiting Gememma. Podbaston City is tragically vented into space due to a faulty barometer network. 90,000 Kerbals died suffocating.
+Year 548: Southern reverse-engineering efforts and computer-making efforts finally produce something capable of talking to the intact data storage devices on the Manifest Destiny. The influx of information is so great that an InterCommunal StudyNetwork is established between computers in communes across Mesbin. Mesomesbin tries to negotiate for the release of this information, meanwhile their spies are sent to recover the information, and their own archaeologists work at the ancient site.
+
+Year 549: A Southern Communist Space Program announces plans to put a Kerbal in Mesbin orbit using rockets. Ollym is discovered orbiting Gememma. Podbaston City is tragically vented into space due to a faulty barometer network, 90,000 Kerbals died suffocating.
 
 Year 550: Mesomesbin assembles the greatest minds in astronomy, engineering, and rocketry to establish the Mesbin Space Probe Commission. A new vehicle assembly building, research and development department, office, and launchpad begins construction at the site of the Mesomesbin Moonlet Tracking and Defense Center.
-
-Year 555: Southern reverse-engineering efforts and computer-making efforts finally produce something capable of talking to the intact data storage devices on the Manifest Destiny. The influx of information is so great that an InterCommunal StudyNetwork is established between computers in communes across Mesbin. Mesomesbin tries to negotiate for the release of this information, meanwhile their spies are sent to recover the information, and their own archaeologists work at the ancient site.
 
 Year 556: On the first day of the Mesbin year 1330, the Mesbin Space Probe Complex was officially opened.
