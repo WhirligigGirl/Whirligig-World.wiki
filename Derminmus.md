@@ -21,6 +21,7 @@ Discovery (Mesbin): Naked Eye Object.
 
 * Parent Body = Derbin.
 * Semi Major Axis = 9,644,600 meters.
+* Orbital Period = 32210.2 seconds = 8 hours, 56 minutes, 50.2 seconds
 * Eccentricity = 0.03
 * Inclination = 0.2°
 * Argument of Periapsis = 332°
