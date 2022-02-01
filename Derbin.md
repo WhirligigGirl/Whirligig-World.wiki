@@ -1,6 +1,6 @@
 ![https://i.imgur.com/6Lee3fB.png](https://i.imgur.com/6Lee3fB.png)
 
-*Derbin and its (sub)satellite, Derminmus, seen from an observatory on the surface of Mesbin*.
+*Derbin and one of its (sub)satellites, Derminmus, seen from an observatory on the surface of Mesbin*.
 
 Name: Derbin
 
@@ -30,6 +30,16 @@ Rediscovery (Mesbin): Folklore/General Knowledge and Naked Eye Object.
 * Longitude of Ascending Node = 73°
 * Argument of Periapsis = 2°
 * Mean Anomaly At Epoch = 289°
+
+# Moons
+
+![Image depicts a white planet with two thin circles around it, depicting Derbin and the orbits of its two satellites.](https://i.imgur.com/HCB1U6G.png)
+
+Derbin has two subsatellites or "moonmoons." (Or arguably just, satellites and moons).
+
+* Derminmus: The small chocolate-minty satellite of Derbin, and again quite rich in volatiles.
+* Dermun: The larger, dryer, and more geologically complex of the two satellites.
+
 
 # Atmospheric Properties
 
