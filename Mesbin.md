@@ -84,6 +84,8 @@ Mesbin has a complex and rich satellite system, the entire system containing eig
 
 * **Derminmus**: The small chocolate-minty satellite of Derbin, and again quite rich in volatiles.
 
+* **Dermun**: The larger and dryer and more geologically complex of the two satellites of Derbin.
+
 *The moonlet system of Mesbin, when (too) many asteroids are tracked*
 
 ![https://media.discordapp.net/attachments/366324807832305675/512790464290881565/unknown.png](https://media.discordapp.net/attachments/366324807832305675/512790464290881565/unknown.png)
