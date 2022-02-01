@@ -1,3 +1,5 @@
+As of v0.13.0, Pythania's artwork is no longer included in Whirligig World.
+
 The beautiful artwork of Pythania, known on reddit as /u/BradleyTheRadley, is used in Whirligig World's loading screens. Here's the original versions for use as desktop backgrounds, or just to admire or reference.
 
 ![https://i.imgur.com/6QjwDQw.png](https://i.imgur.com/6QjwDQw.png)
