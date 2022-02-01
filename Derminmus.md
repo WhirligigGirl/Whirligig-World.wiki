@@ -15,7 +15,7 @@ Discovery (Mesbin): Naked Eye Object.
 * Radius = 57,000 meters = 0.095 Kerbin radii = 0.008947 Earth radii.
 * Mass = 4.302 x 10^19 kg.
 * Surface Gravity = 0.09 Gee.
-* Rotation Period = 40318.28 seconds (11 hours, 11 minutes, 58 seconds.)
+* Orbital Period = 32210.2 seconds = 8 hours, 56 minutes, 50.2 seconds
 
 # Orbital Properties
 
