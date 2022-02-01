@@ -172,3 +172,7 @@ A lot has happened since release and I've skipped over a lot of things. I haven'
 Whirligig World is, as I type this, getting closer and closer to a 1.0 release. 0.9 will likely be released before the end of March, and it won't be too long after that before 1.0 is ready.
 
 I've recently started to play Whirligig World in a sandbox save (I've played a lot of early career mode off and on since the beginning of the mod's development), and I can't help but feel *really proud* of what I've built. I never really played it very much before now because I was tired of playing KSP. But Whirligig World breathed new life into KSP for me. It's really a different way of playing the game, and it's so much fun.
+
+------
+
+As of February 2022, Dermun has been re-added. I hadn't realized just how much moving the original Dermun to become Graymun had made the system worse. When I first played Whirligig World with a basic Mesbin System layout, I had had a lot of fun flying between the moons of the binary planets Mesbin and Derbin. But since removing Dermun, I rarely found the need to travel out to Derminmus, and Derbin was often too hard. Now that Derbin has two satellites, I think we'll find much more reason to visit it. The new Dermun is superficially similar to Graymun, but has its own weird geological history. Graymun is also like a Mun-sized Mercury--quite dense--whereas Dermun is a slightly smaller The Moon.
