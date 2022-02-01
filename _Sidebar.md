@@ -11,7 +11,6 @@
 *Just for fun* 😉 
 * [Discord Channel Lore and Design Miscellany Dumps](https://github.com/GregroxMun/aWhirligigWorld/wiki/Discord-Channel-Lore-and-Design-Miscellany-Dumps)
 * [Whirligig World History/Timeline](https://github.com/GregroxMun/Whirligig-World/wiki/Whirligig-World-Timeline:-A-non-exhaustive-history.)
-* [Pythania's Loading Screen Art](https://github.com/GregroxMun/Whirligig-World/wiki/Loading-Screen-Art)
 * [Hal Clement's Whirligig World Essay](https://github.com/GregroxMun/Whirligig-World/wiki/Whirligig-World:-An-Essay-by-Hal-Clement-from-1953)
 * [Mandrake Kerman and Rutherford Kerman](https://github.com/GregroxMun/aWhirligigWorld/wiki/Mandrake-Kerman-and-Rutherford-Kerman)
 * [Miscellaneous Named Kerbals](https://github.com/GregroxMun/aWhirligigWorld/wiki/Miscellaneous-Named-Kerbals)
