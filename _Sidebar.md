@@ -1,7 +1,7 @@
 # Miscellaneous Articles:
 
 * [Settings.cfg](https://github.com/GregroxMun/aWhirligigWorld/wiki/Settings.cfg-File-and-Options)
-* [Delta-V Table and List](https://github.com/GregroxMun/aWhirligigWorld/wiki/Delta-V-Table)
+* [Delta-V Maps, Tables, and Lists](https://github.com/GregroxMun/Whirligig-World/wiki/Delta-V-Map-&-Tables)
 * [Asteroid Changes](https://github.com/GregroxMun/aWhirligigWorld/wiki/Asteroids)
 * [Kronometer Calendar/Clock](https://github.com/GregroxMun/aWhirligigWorld/wiki/Kronometer-Support)
 * [Name Pronounciation Guide](https://github.com/GregroxMun/aWhirligigWorld/wiki/Pronounciation-Guide)
