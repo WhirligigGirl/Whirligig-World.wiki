@@ -9,7 +9,7 @@
 # Lore Articles:
 
 *Just for fun* 😉 
-* [Discord Channel Lore and Design Miscellany Dumps](https://github.com/WhirligigGirl/WhirligigWorld/wiki/Discord-Channel-Lore-and-Design-Miscellany-Dumps)
+* [Discord Channel Lore and Design Miscellany Dumps](https://github.com/WhirligigGirl/Whirligig-World/wiki/Discord-Channel-Lore-and-Design-Miscellany-Dumps)
 * [Whirligig World History/Timeline](https://github.com/WhirligigGirl/Whirligig-World/wiki/Whirligig-World-Timeline:-A-non-exhaustive-history.)
 * [Hal Clement's Whirligig World Essay](https://github.com/WhirligigGirl/Whirligig-World/wiki/Whirligig-World:-An-Essay-by-Hal-Clement-from-1953)
 * [Mandrake Kerman and Rutherford Kerman](https://github.com/WhirligigGirl/Whirligig-World/wiki/Mandrake-Kerman-and-Rutherford-Kerman)
