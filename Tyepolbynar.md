@@ -2,6 +2,11 @@
 
 *Tyepolbynar, and moons Imterril and Tannor, as seen from one of Mesbin's observatories*
 
+![SPOILER_unknown](https://github.com/WhirligigGirl/Whirligig-World/assets/9667986/ea267fd1-697d-4fbd-a5fb-609fcb9e0984)
+
+*Images returned by an early Tyepolbynar probe.*
+
+
 Name: Tyepolbynar (or Typoball)
 
 Pronounciation: Tie Eh Pol By Nar (or Tie po ball.)
