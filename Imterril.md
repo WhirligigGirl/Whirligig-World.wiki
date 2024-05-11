@@ -1,4 +1,4 @@
-![https://camo.githubusercontent.com/e3ea18a3cb5176c65c8f9f5895f862632ca75b83/68747470733a2f2f692e696d6775722e636f6d2f337778676d6f772e706e67](https://camo.githubusercontent.com/e3ea18a3cb5176c65c8f9f5895f862632ca75b83/68747470733a2f2f692e696d6775722e636f6d2f337778676d6f772e706e67)
+![68747470733a2f2f692e696d6775722e636f6d2f337778676d6f772e706e67](https://github.com/WhirligigGirl/Whirligig-World/assets/9667986/176e1ea8-a3ef-4e1d-90f6-0e1009cd6300)
 
 *Tyepolbynar and its two largest moons as seen from one of Mesbin's observatories. Imterril is on the far left.*
 
