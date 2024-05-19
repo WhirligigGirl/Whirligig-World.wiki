@@ -8,12 +8,12 @@ Year 100: By this time, the data from the first few interstellar probes launched
 
 Year 200: By this time, The solar system has begun to be properly colonized. Eve, Duna, Laythe, and Tylo are all distinct powers from Kerbin. During this century the first crewed interstellar mission will be launched. Colony ships are being built, mining Dres for construction materials, and scooping Jool for fusion fuel.
 
-Year 304: Launch of the *U.S.C. Manifest Destiny*
+Year 304: Launch of the *U.S.C. Magnificent Desolation*
 
 Year 325 or...    
-Year 0: *Manifest Destiny* arrives and crashes at Mesbin. This is Mesbin-Year 0. (Still counting in Earth years though)
+Year 0: *Magnificent Desolation* arrives and crashes at Mesbin. This is Mesbin-Year 0. (Still counting in Earth years though)
 
-Year 1: Survivors of the *Manifest Destiny* crash have finished setting up their first base, cobbled together from the remains of the ship. The crew decide not to try to use the existing shuttles to make it to Kerbmun (a longshot plan that no one felt ready to take on), and instead begin to move their base to the equator to avoid the painful gravity at the latitude they crashed at.
+Year 1: Survivors of the *Magnificent Desolation* crash have finished setting up their first base, cobbled together from the remains of the ship. The crew decide not to try to use the existing shuttles to make it to Kerbmun (a longshot plan that no one felt ready to take on), and instead begin to move their base to the equator to avoid the painful gravity at the latitude they crashed at.
 
 Year 2: The base is successfully moved into a cave on the equator called Refuge. The population is 492 Kerbals.
 
@@ -29,9 +29,9 @@ Year 61: As the solar panels powering Refuge begin to diminish in power output a
 
 Year 62: Drilling to harness Mesbin's geothermal energy begins.
 
-Year 79: The last surviving member of the original *Manifest Destiny* mission has died. Two generations have been born on Mesbin, but due to Mesbin's natural deficiency in vital elements, the population has only grown to 502 Kerbals.
+Year 79: The last surviving member of the original *Magnificent Desolation* mission has died. Two generations have been born on Mesbin, but due to Mesbin's natural deficiency in vital elements, the population has only grown to 502 Kerbals.
 
-Year 85: The last piece of equipment from the original *Manifest Destiny* has failed, an electric motor being used as a ventilation fan, formerly a wheel from one of the rovers that had long since failed. First generation of Mesbin-born kerbals, are dying off and, after being recycled, a new generation of children can be born.
+Year 85: The last piece of equipment from the original *Magnificent Desolation* has failed, an electric motor being used as a ventilation fan, formerly a wheel from one of the rovers that had long since failed. First generation of Mesbin-born kerbals, are dying off and, after being recycled, a new generation of children can be born.
 
 Year 86: The Separatist's Party is formed, a small group of colonists who wish to split off and form their own settlement. Refuge is now 70% geothermal powered.
 
@@ -89,7 +89,7 @@ Year 365: Annie Kerman sets up a photometer to measure the light curve of Gememm
 
 Year 370: The telescope is invented, and was merely used as a novelty, an expensive toy. It didn't take long for astronomers to realize that it had potential--but it would be impossible to use on the surface of Mesbin, as the eyepiece couldn't reach the eye of observer through a space suit visor.
 
-Year 376: By this time, expeditions from Mesomesbin are sent to track down the crash site of the Manifest Destiny. Most were stopped by the high gravity, the rest by demoralization.
+Year 376: By this time, expeditions from Mesomesbin are sent to track down the crash site of the Magnificent Desolation. Most were stopped by the high gravity, the rest by demoralization.
 
 Year 410: By this point many of the caves around Barlor-Refuge had been colonized. All of them up until now were connected by tunnels and trains to Barlor-Refuge. The population was nearly 100,000. The civlization has adopted a currency and is becoming increasingly hierarchical and capitalist. Vertical mobility has decreased and there is now a clear upper, middle, and lower class. The Mesbin Worker's Party claim to have figured out how to fix heirarchies, and are trying to change the system.
 
@@ -118,9 +118,9 @@ Year 452: Photographs of the moons of Mesbin are becoming widely distributed.
 
 Year 453: A 10 meter wide asteroid impacts Mesbin within a few kilometers of a cave-city called Heebelstead. The cave collapses, killing 1,303 Kerbals. The investigation reveals that the origin of the impactor was from a ring of moonlets orbiting Mesbin. Astronomers begin to discover and track these moonlets.
 
-Year 456: The actual position of the Manifest Destiny is discovered. Most earlier treks hadn't gone far north enough, and the rest hadn't gone far west enough. Its cross section, which was once circular, now rests in a "D" shape as one side of it had flattened against the terrain.
+Year 456: The actual position of the Magnificent Desolation is discovered. Most earlier treks hadn't gone far north enough, and the rest hadn't gone far west enough. Its cross section, which was once circular, now rests in a "D" shape as one side of it had flattened against the terrain.
 
-Year 459: Manifest Destiny becomes mostly a source of souvenirs- much of the revolutionary tech is either too damaged or too heavy to take home, and the rest is largely inapplicable to more than a specific case. A Southern expedition snakes around unclaimed equatorial territory to get a closer look. A small but useful amount of physical texts--fiction, nonfiction--is recovered from the wreckage, allowing for historians to piece together more about Kerbin culture and civilization.
+Year 459: Magnificent Desolation becomes mostly a source of souvenirs- much of the revolutionary tech is either too damaged or too heavy to take home, and the rest is largely inapplicable to more than a specific case. A Southern expedition snakes around unclaimed equatorial territory to get a closer look. A small but useful amount of physical texts--fiction, nonfiction--is recovered from the wreckage, allowing for historians to piece together more about Kerbin culture and civilization.
 
 Year 475: Billy-Bobrik Kerman, certified Rich Man and head of the astronomy department at Barlor University, forms a group to start designing a safe public observatory to allow the general public to come and observe the planets, as well as some of the other objects of nebulous nature which are beginning to be discovered. The Southern city of Podbaston is incorporated, at that time the highest gravity environment ever sustained.
 
@@ -156,9 +156,9 @@ Year 519: Giovan Kerman discovers the planet "Desch," and is sued by Lowel Kerma
 
 Year 533: Mandrake and Rutherford take job at Donklan Equatorial Binocular Observatory. Newfort Kerman discovers Pragnik and debunks his own Gememman Aether theory.
 
-Year 534: While Mesomesbin expeditions to the Manifest Destitiny devolve generally to looting, expeditions staged from Nulphrid take on a more archaeological nature. Bodies are properly buried, and attempts at deciphering both written notes and computer systems go into force. 
+Year 534: While Mesomesbin expeditions to the Magnificent Desolation devolve generally to looting, expeditions staged from Nulphrid take on a more archaeological nature. Bodies are properly buried, and attempts at deciphering both written notes and computer systems go into force. 
 
-Year 537: Early rocket experimenter Delcan Kerman treks to the Manifest Destiny's crash site, using surplus liquid fuel rockets he acquired through semilegal means.
+Year 537: Early rocket experimenter Delcan Kerman treks to the Magnificent Desolation's crash site, using surplus liquid fuel rockets he acquired through semilegal means.
 
 Year 539: Mesomesbin creates the SMKIP the Search/Messaging Kerbin Intelligence Program, with the goal of contacting Kerbin and figuring out why they're not talking much anymore.
 
@@ -166,7 +166,7 @@ Year 544: Mandrake and Rutherford discover the binary nature of the blue Gememma
 
 Year 545: Gannovar is discovered orbiting Gememma. 
 
-Year 548: Southern reverse-engineering efforts and computer-making efforts finally produce something capable of talking to the intact data storage devices on the Manifest Destiny. As of yet, only small chunks of several kilobytes at a time can be read, but there are plans to build a railroad to ferry data tapes between the crash site and the computer research institute at Archan Well. The influx of information is so great that an internet is established between computers in communes across Mesbin. Mesomesbin tries to negotiate for the release of this information, meanwhile their spies are sent to recover the information, and their own archaeologists work at the ancient site.
+Year 548: Southern reverse-engineering efforts and computer-making efforts finally produce something capable of talking to the intact data storage devices on the Magnificent Desolation. As of yet, only small chunks of several kilobytes at a time can be read, but there are plans to build a railroad to ferry data tapes between the crash site and the computer research institute at Archan Well. The influx of information is so great that an internet is established between computers in communes across Mesbin. Mesomesbin tries to negotiate for the release of this information, meanwhile their spies are sent to recover the information, and their own archaeologists work at the ancient site.
 
 Year 549: A Southern Communist Space Program announces plans to put a Kerbal in Mesbin orbit using rockets. Ollym is discovered orbiting Gememma. Podbaston City is tragically vented into space due to a faulty barometer network, 90,000 Kerbals died suffocating.
 
