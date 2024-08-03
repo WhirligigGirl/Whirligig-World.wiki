@@ -10,9 +10,9 @@ Discovery (Mesbin): Folklore/General Knowledge and Naked Eye Object.
 
 # Physical Properties
 
-* Equatorial Radius = 1810 km
-* Polar Radius = 1800 km
-* Mean Radius = 1805 km
+* Equatorial Radius = 190 km
+* Polar Radius = 180 km
+* Mean Radius = 185 km
 * Mass = 1.26 x 10^21 kg = 0.00021153 Earth Masses = 0.02387 Kerbin Masses.
 * Surface Gravity = 0.265 Gee
 * Rotation Period = 9017.94 seconds (2 hours 30 minutes 18 seconds)
