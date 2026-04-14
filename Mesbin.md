@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/94f801d1-039c-44cb-93c2-9778ab7dad13" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/75392c83-521a-4598-9f43-1089e452c112" />
 
 *The Mesbin System*
 
