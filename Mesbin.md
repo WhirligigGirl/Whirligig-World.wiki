@@ -1,4 +1,4 @@
-![An image showing the Mesbin system](https://i.imgur.com/AgHmSAl.png)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/94f801d1-039c-44cb-93c2-9778ab7dad13" />
 
 *The Mesbin System*
 
