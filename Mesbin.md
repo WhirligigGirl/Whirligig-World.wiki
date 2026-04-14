@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/75392c83-521a-4598-9f43-1089e452c112" />
+![A Mesbin family portrait](https://i.imgur.com/MvOLpPh.png)
 
 *The Mesbin System*
 
